@@ -49,6 +49,38 @@ CPDLC may be used in the Area Control Service for aircraft above FL 95 (excludin
 
 Controllers providing CPDLC put the following information in their controller’s text ATIS: “CPDLC/DCL FL95+ [LOGON]”, where [LOGON] is replaced by the LOGON code from the table above.
 
+## Coordination between ACC sectors
+
+### Transfer of control
+
+Transfer of control shall take place no sooner than 20 NM or 3000 ft from AoR boundary.
+
+#### Transfer between LOW / MIDDLE / HIGH sectors
+
+:::warning
+
+This is a temporary procedure that is subject to change in the future
+
+:::
+
+The sector exercising control over the aircraft shall initially clear it to climb or descend to the last available flight level within its own Area of Responsibility (AoR).
+
+Further climb or descent shall be coordinated with the receiving sector by means of an XFL proposal.
+
+Once the XFL proposal has been accepted, the transferring sector shall transfer the aircraft either in level flight at, or climbing or descending to, the last available flight level within its own AoR.
+
+Unless otherwise coordinated, the transfer of control and communication includes a release for further climb or descent by the receiving sector.
+
+#### Arrivals to FIR EPWW
+
+Arriving traffic shall be transferred to the elementary sector, in which the destination aerodrome is located, shall be made at the highest available level of that elementary sector.
+
+### Shortcut coordination
+
+Shortcuts for aircraft departing or arriving to FIR EPWW shall be initiated by:
+- Low sector, for aircraft descending to arrival aerodromes,
+- High sector, for aircraft climbing from departure aerodromes.
+
 ## Coordination with APP
 
 Unless otherwise agreed, ACC controllers initiate the initial descent of aircraft approaching the TMA in accordance with the guidelines of Letters of Agreement to ensure coordinated entry levels into the TMA and facilitate the work of APP controllers in providing an appropriate descent profile (depending on the STAR procedure).
