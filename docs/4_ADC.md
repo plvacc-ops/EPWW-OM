@@ -41,6 +41,10 @@ In FIR Warszawa surveillance systems are available at the following positions:
 
  \* Only within CTR Rzeszów to use as assistance for VFR flights. In absence of APP Kraków after leaving CTR Rzeszów TWR controller must terminate radar service.
 
+Tower controllers from above mentioned airports identify all VFR traffic in the CTR, except traffic performing traffic circuits. Identification is marked by assuming the aircraft track in EuroScope.
+
+Tower controllers from those airports accept transfers of aircraft established on final from the controller providing approach control service for this airport.
+
 ## Tower control procedures
 
 **Runway in use selection**

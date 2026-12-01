@@ -122,6 +122,8 @@ communication with the next controller,
 
 Use of “REFUSE” function shall make controllers to contact with each other to explain reason for initiating this function.
 
+The above mentioned procedure is also used when transferring aircraft established on final approach to a Tower controller that is using surveillance systems for aircraft identification. 
+
 ## Traffic release in vFIR Warszawa
 
 Traffic release allows controller to change current flight path of an aircraft before it gets into their airspace. 
