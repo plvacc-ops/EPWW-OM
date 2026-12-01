@@ -7,12 +7,13 @@ slug: /controller_pack
 # PLvACC Controller Pack - EuroScope AeroGNG Sector Manual
 
 ## Chaneolog
-|Change number|Chapter number|Change description|Changed by|Date|
-|-|-|-|-|-|
-|1||Initial release|Jan ACCPL23, Karol R.|02.10.2025|
-|2||Added GRP and TopSky manual, updated lists description, editorial changes|Karol ACCPL21, Jan ACCPL23, Bartosz ACCPL15|04.11.2025|
-|2.1||COR update: list functionality|Karol ACCPL21|06.11.2025|
-|3||Initial release on web and content verification|Mateusz ACCPL30|17.09.2026|
+| Change number | Chapter number | Change description                                                        | Changed by                                  | Date       |
+| ------------- | -------------- | ------------------------------------------------------------------------- | ------------------------------------------- | ---------- |
+| 1             |                | Initial release                                                           | Jan ACCPL23, Karol R.                       | 02.10.2025 |
+| 2             |                | Added GRP and TopSky manual, updated lists description, editorial changes | Karol ACCPL21, Jan ACCPL23, Bartosz ACCPL15 | 04.11.2025 |
+| 2.1           |                | COR update: list functionality                                            | Karol ACCPL21                               | 06.11.2025 |
+| 3             |                | Initial release on web and content verification                           | Mateusz ACCPL30                             | 17.09.2026 |
+| 4             |                | Mandatory voice communication software                                    | Dawid ACCPL5                                | 24.12.2026 |
 
 ## Installation
 
@@ -132,106 +133,106 @@ ASR files are responsible for the display on the screen. They have been prepared
 
 ![dep](/assets/dep_list.png)
 
-| List item | Description | Left click | Right click |
-|---|---|---|---|
-| STS | Ground status | Ground state menu (GRP) | - |
-| C/S | Callsign | - | Draw flight route |
-| R | Communication type | Communication type popup | - |
-| ATYP | Aircraft type | - | - |
-| R | Flight rules | - | - |
-| ADEP | Departure aerodrome | Flight plan | Flight plan |
-| EOBT | Estimated Off-Block Time | Edit EOBT (CDM) | - |
-| CTOT | Calculated Take-Off Time | CTOT Options (CDM) | - |
-| ADES | Destination aerodrome | Flight plan | Flight plan |
-| RWY | Assigned departure runway | Runway list | - |
-| SID | Departure procedure | SID list | - |
-| CFL | Temporary altitude | Altitude list | Add to CFL (Initial Climb) |
-| ASSR | Assigned squawk | ASSR Window (TopSky) | - |
-| C | Clearance received flag | Set clearance received flag | DCL Window (TopSky) |
-| RFL | Requested altitude | Final altitude list | - |
-| STND | Departure stand | - | - |
-| REQ | Pending request | Request menu (VCH) | - |
-| RQT | Pending request time | - | - |
-| FREE TEXT | Scratch pad | Open scratchpad | Open scratchpad |
+| List item | Description               | Left click                  | Right click                |
+| --------- | ------------------------- | --------------------------- | -------------------------- |
+| STS       | Ground status             | Ground state menu (GRP)     | -                          |
+| C/S       | Callsign                  | -                           | Draw flight route          |
+| R         | Communication type        | Communication type popup    | -                          |
+| ATYP      | Aircraft type             | -                           | -                          |
+| R         | Flight rules              | -                           | -                          |
+| ADEP      | Departure aerodrome       | Flight plan                 | Flight plan                |
+| EOBT      | Estimated Off-Block Time  | Edit EOBT (CDM)             | -                          |
+| CTOT      | Calculated Take-Off Time  | CTOT Options (CDM)          | -                          |
+| ADES      | Destination aerodrome     | Flight plan                 | Flight plan                |
+| RWY       | Assigned departure runway | Runway list                 | -                          |
+| SID       | Departure procedure       | SID list                    | -                          |
+| CFL       | Temporary altitude        | Altitude list               | Add to CFL (Initial Climb) |
+| ASSR      | Assigned squawk           | ASSR Window (TopSky)        | -                          |
+| C         | Clearance received flag   | Set clearance received flag | DCL Window (TopSky)        |
+| RFL       | Requested altitude        | Final altitude list         | -                          |
+| STND      | Departure stand           | -                           | -                          |
+| REQ       | Pending request           | Request menu (VCH)          | -                          |
+| RQT       | Pending request time      | -                           | -                          |
+| FREE TEXT | Scratch pad               | Open scratchpad             | Open scratchpad            |
 
 #### Arrival list
 
 ![arr](/assets/arr_list.png)
 
-| List item | Description | Left click | Right click |
-|---|---|---|---|
-| C/S | Callsign | - | Draw flight route |
-| R | Communication type | Communication type popup | - |
-| ATYP/W | Aircraft type / Wake Turbulence Category | - | - |
-| ADEP | Departure aerodrome | Flight plan | Flight plan |
-| ETA | Estimated arrival time | - | - |
-| CTL | Cleared to Land flag | CTL status change (VCH) | - |
-| STND | Arrival stand | Stand menu (GRP) | - |
-| FREE TEXT | Scratch pad | Open scratchpad | Open scratchpad |
+| List item | Description                              | Left click               | Right click       |
+| --------- | ---------------------------------------- | ------------------------ | ----------------- |
+| C/S       | Callsign                                 | -                        | Draw flight route |
+| R         | Communication type                       | Communication type popup | -                 |
+| ATYP/W    | Aircraft type / Wake Turbulence Category | -                        | -                 |
+| ADEP      | Departure aerodrome                      | Flight plan              | Flight plan       |
+| ETA       | Estimated arrival time                   | -                        | -                 |
+| CTL       | Cleared to Land flag                     | CTL status change (VCH)  | -                 |
+| STND      | Arrival stand                            | Stand menu (GRP)         | -                 |
+| FREE TEXT | Scratch pad                              | Open scratchpad          | Open scratchpad   |
 
 #### Startup list
 
 ![stup](/assets/stup_list.png)
 
-| List item | Description | Left click | Right click |
-|---|---|---|---|
-| STS | Ground status | Ground state menu (GRP) | - |
-| C/S | Callsign | - | Draw flight route |
-| R | Communication type | Communication type popup | - |
-| ATYP | Aircraft type | - | - |
-| R | Flight rules | - | - |
-| ADEP | Departure aerodrome | Flight plan | Flight plan |
-| EOBT | Estimated Off-Block Time | Edit EOBT (CDM) | - |
-| TOBT | Target Off Block Time | Edit TOBT (CDM) | Set TOBT to current time (CDM) |
-| TSAT | Target Startup Approval Time | - | - |
-| ASRT | Actual Startup Approval Time | Set ASRT to current time (CDM) | - |
-| RSTUP | Ready Startup | Toggle Ready for startup status (CDM) | - |
-| DEICE | DE-ICE | DE-ICE Options (CDM)||
-| TTOT | Target Take Off Time | - | - |
-| CTOT | Calculated Take-Off Time | CTOT Options (CDM) | Transfer EvCTOT to Manual CTOT |
-| eCTOT | Event CTOT | Transfer EvCTOT to Manual CTOT | EvCTOT Options |
-| ADES | Destination aerodrome | Flight plan | Flight plan |
-| RWY | Assigned departure runway | Runway list | - |
-| SID | Departure procedure | SID list | - |
-| CFL | Temporary altitude | Altitude list | Add to CFL (Initial Climb) |
-| ASSR | Assigned squawk | ASSR Window (TopSky) | - |
-| C | Clearance received flag | DCL Window (TopSky) | Set clearance received flag |
-| RFL | Requested altitude | Final altitude list | - |
-| STND | Departure stand | - | - |
-| NSTS | Network status | Network Status Options (CDM) | Get FM as text (CDM)|
-| REQ | Pending request | Request menu (VCH) | - |
-| RQT | Pending request time | - | - |
-| FREE TEXT | Scratch pad | Open scratchpad | Open scratchpad |
+| List item | Description                  | Left click                            | Right click                    |
+| --------- | ---------------------------- | ------------------------------------- | ------------------------------ |
+| STS       | Ground status                | Ground state menu (GRP)               | -                              |
+| C/S       | Callsign                     | -                                     | Draw flight route              |
+| R         | Communication type           | Communication type popup              | -                              |
+| ATYP      | Aircraft type                | -                                     | -                              |
+| R         | Flight rules                 | -                                     | -                              |
+| ADEP      | Departure aerodrome          | Flight plan                           | Flight plan                    |
+| EOBT      | Estimated Off-Block Time     | Edit EOBT (CDM)                       | -                              |
+| TOBT      | Target Off Block Time        | Edit TOBT (CDM)                       | Set TOBT to current time (CDM) |
+| TSAT      | Target Startup Approval Time | -                                     | -                              |
+| ASRT      | Actual Startup Approval Time | Set ASRT to current time (CDM)        | -                              |
+| RSTUP     | Ready Startup                | Toggle Ready for startup status (CDM) | -                              |
+| DEICE     | DE-ICE                       | DE-ICE Options (CDM)                  |                                |
+| TTOT      | Target Take Off Time         | -                                     | -                              |
+| CTOT      | Calculated Take-Off Time     | CTOT Options (CDM)                    | Transfer EvCTOT to Manual CTOT |
+| eCTOT     | Event CTOT                   | Transfer EvCTOT to Manual CTOT        | EvCTOT Options                 |
+| ADES      | Destination aerodrome        | Flight plan                           | Flight plan                    |
+| RWY       | Assigned departure runway    | Runway list                           | -                              |
+| SID       | Departure procedure          | SID list                              | -                              |
+| CFL       | Temporary altitude           | Altitude list                         | Add to CFL (Initial Climb)     |
+| ASSR      | Assigned squawk              | ASSR Window (TopSky)                  | -                              |
+| C         | Clearance received flag      | DCL Window (TopSky)                   | Set clearance received flag    |
+| RFL       | Requested altitude           | Final altitude list                   | -                              |
+| STND      | Departure stand              | -                                     | -                              |
+| NSTS      | Network status               | Network Status Options (CDM)          | Get FM as text (CDM)           |
+| REQ       | Pending request              | Request menu (VCH)                    | -                              |
+| RQT       | Pending request time         | -                                     | -                              |
+| FREE TEXT | Scratch pad                  | Open scratchpad                       | Open scratchpad                |
 
 #### RADAR configuration lists
 
 ![radar combined](/assets/inbd_exit_dep.png)
 
-| List item | Description |
-|---|---|
-| C/S | Callsign |
-| R | Communication type |
-| RFL | Requested Flight Level |
-| CFL | Cleared Flight Level |
-| SSR | Current squawk |
-| ASSR | Assigned squawk |
-| ATYP | Aircraft type |
-| S/R | Flight rules |
-| ADEP | Departure aerodrome |
-| ADES | Destination aerodrome |
+| List item | Description            |
+| --------- | ---------------------- |
+| C/S       | Callsign               |
+| R         | Communication type     |
+| RFL       | Requested Flight Level |
+| CFL       | Cleared Flight Level   |
+| SSR       | Current squawk         |
+| ASSR      | Assigned squawk        |
+| ATYP      | Aircraft type          |
+| S/R       | Flight rules           |
+| ADEP      | Departure aerodrome    |
+| ADES      | Destination aerodrome  |
 
-| SECT ENTRY/EXIT item | Description |
-|---|---|
-| ONT/OXT | Coordination Time |
-| ONP/OXP | Coordination Point |
-| ONF/OXF | Coordination Flight Level |
-| OXC | Coordination Controller |
-| FREETEXT | Scratchpad |
-| SI | Sector Indicator |
-| EOBT | Estimated Off Block Time |
-| RWY | Runway |
-| STS | Ground status |
-| C | Clearance received flag |
+| SECT ENTRY/EXIT item | Description               |
+| -------------------- | ------------------------- |
+| ONT/OXT              | Coordination Time         |
+| ONP/OXP              | Coordination Point        |
+| ONF/OXF              | Coordination Flight Level |
+| OXC                  | Coordination Controller   |
+| FREETEXT             | Scratchpad                |
+| SI                   | Sector Indicator          |
+| EOBT                 | Estimated Off Block Time  |
+| RWY                  | Runway                    |
+| STS                  | Ground status             |
+| C                    | Clearance received flag   |
 
 ## Tower Controller Manual
 
@@ -580,23 +581,23 @@ The default TAG Family for APP/ACC configuration is named P21-APP. It has been u
 ![LOT1234 1](/assets/LOT1234.png)
 ![LOT1234 2](/assets//LOT1234_1.png)
 
-| Tag item | Description | Left click | Right click |
-|---|---|---|---|
-| ERROR INDICATOR | Shows alert messages (eg. SQ, EMER, MTCD) | - | (SQ error) Open ASSR Menu |
-| SI | Sector Indicator - shows current or next sector ID/freq | Open handoff popup menu | Toggle sector ID/freq |
-| CALLSIGN | - | Open Callsign menu | Toggle route draw |
-| /RT | Communication type (r - receive, t - text, none - voice) | - | Open communication type popup |
-| GS/ROC | Ground speed / Rate of Climb indicator | Toggle route prediction points draw | GS/ROC Cycle |
-| AFL | Actual Flight Level | Toggle Route draw with conflict prediction | Open temporary altitude popup list |
-| CFL | Cleared Flight Level (displayed if CFL =/= AFL) | Open CFL menu | Open temporary altitude popup list |
-| XFL | Coordinated Level (displayed if XFL =/= CFL) | Open COPN/COPX altitude coordination list | Open COPN/COPX altitude coordination list |
-| ATYP/SSR | Aircraft type / Squawk code | Toggle route draw | ACTYPE/SSR Cycle |
-| LAST POINT | Displays destination / FIR COPX point | Open flight plan dialog box | Open next points popup list |
-| h | Assigned heading / Direct | Open AHDG menu | Open Waypoint menu |
-| s | Assigned speed | Open ASP menu | Open assigned speed popup list |
-| r | Assigned rate | Open ARC menu | Edit scratch pad string |
-| RFL | Requested Flight Level (2 digits) | Open final altitude popup list | - |
-| FREE TEXT | Scratch pad (if not empty) | Edit scratch pad string | Edit scratch pad string |
+| Tag item        | Description                                              | Left click                                 | Right click                               |
+| --------------- | -------------------------------------------------------- | ------------------------------------------ | ----------------------------------------- |
+| ERROR INDICATOR | Shows alert messages (eg. SQ, EMER, MTCD)                | -                                          | (SQ error) Open ASSR Menu                 |
+| SI              | Sector Indicator - shows current or next sector ID/freq  | Open handoff popup menu                    | Toggle sector ID/freq                     |
+| CALLSIGN        | -                                                        | Open Callsign menu                         | Toggle route draw                         |
+| /RT             | Communication type (r - receive, t - text, none - voice) | -                                          | Open communication type popup             |
+| GS/ROC          | Ground speed / Rate of Climb indicator                   | Toggle route prediction points draw        | GS/ROC Cycle                              |
+| AFL             | Actual Flight Level                                      | Toggle Route draw with conflict prediction | Open temporary altitude popup list        |
+| CFL             | Cleared Flight Level (displayed if CFL =/= AFL)          | Open CFL menu                              | Open temporary altitude popup list        |
+| XFL             | Coordinated Level (displayed if XFL =/= CFL)             | Open COPN/COPX altitude coordination list  | Open COPN/COPX altitude coordination list |
+| ATYP/SSR        | Aircraft type / Squawk code                              | Toggle route draw                          | ACTYPE/SSR Cycle                          |
+| LAST POINT      | Displays destination / FIR COPX point                    | Open flight plan dialog box                | Open next points popup list               |
+| h               | Assigned heading / Direct                                | Open AHDG menu                             | Open Waypoint menu                        |
+| s               | Assigned speed                                           | Open ASP menu                              | Open assigned speed popup list            |
+| r               | Assigned rate                                            | Open ARC menu                              | Edit scratch pad string                   |
+| RFL             | Requested Flight Level (2 digits)                        | Open final altitude popup list             | -                                         |
+| FREE TEXT       | Scratch pad (if not empty)                               | Edit scratch pad string                    | Edit scratch pad string                   |
 
 :::note
 Heading drawing function is also implemented from TopSky plugin. To assign heading via the vector, left-click on the Radar Target Symbol. To temporarily disable the known points functionality, keep the `<ALT>` key pressed while using the vector.
@@ -631,3 +632,24 @@ InitialClimbPlugin (by Roger Puig) sets the cleared altitude to the initial clim
 ### Virtual Controller Helper (VCH)
 
 The VCH plugin (author: DrFreas) is a tool to help controllers. It allows you to easily and simply record pilot requests in the REQ (Request) column, where you can select the type of pilot request, and in the RQT (Request Time) column, a stopwatch will automatically measure the time from when the request was made. Additionally, thanks to the plugin, there is a landing clearance flag on the Arrival List – an indicator of whether landing clearance has been granted.
+
+# Mandatory Voice Communication Software
+
+All controllers providing air traffic services within Polish VACC shall use the following software for operational voice communication.
+
+## Controller-to-pilot communication
+
+Controllers shall use one of the following applications for voice communication with pilots over ATC frequencies:
+
+- [Audio for VATSIM (AFV)](https://audio.vatsim.net/)
+- [TrackAudio](https://github.com/pierr3/TrackAudio)
+
+## Controller-to-controller communication
+
+Controllers shall use [VACS](https://vacs.network/) as the primary means of voice communication and verbal operational coordination between ATC positions within Polish VACC.
+
+Controllers shall ensure that VACS is properly configured and operational before commencing the provision of air traffic services and shall remain connected and available to receive coordination calls throughout their ATC session.
+
+In the event of VACS unavailability or technical failure, alternative means of communication shall be used to ensure continuity of operational coordination.
+
+The mandatory use of VACS does not supersede established silent coordination procedures or modify coordination requirements specified in this Operations Manual or applicable Letters of Agreement.
