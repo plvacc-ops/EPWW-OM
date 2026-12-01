@@ -633,18 +633,18 @@ InitialClimbPlugin (by Roger Puig) sets the cleared altitude to the initial clim
 
 The VCH plugin (author: DrFreas) is a tool to help controllers. It allows you to easily and simply record pilot requests in the REQ (Request) column, where you can select the type of pilot request, and in the RQT (Request Time) column, a stopwatch will automatically measure the time from when the request was made. Additionally, thanks to the plugin, there is a landing clearance flag on the Arrival List – an indicator of whether landing clearance has been granted.
 
-# Mandatory Voice Communication Software
+## Mandatory Voice Communication Software
 
 All controllers providing air traffic services within Polish VACC shall use the following software for operational voice communication.
 
-## Controller-to-pilot communication
+### Controller-to-pilot communication
 
 Controllers shall use one of the following applications for voice communication with pilots over ATC frequencies:
 
 - [Audio for VATSIM (AFV)](https://audio.vatsim.net/)
 - [TrackAudio](https://github.com/pierr3/TrackAudio)
 
-## Controller-to-controller communication
+### Controller-to-controller communication
 
 Controllers shall use [VACS](https://vacs.network/) as the primary means of voice communication and verbal operational coordination between ATC positions within Polish VACC.
 
