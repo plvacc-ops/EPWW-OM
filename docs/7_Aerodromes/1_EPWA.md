@@ -10,60 +10,60 @@ slug: /epwa
 
 ## Aerodrome general information
 
-|ARP|Localization|Elevation|
-|-|-|-|
-|52° 09' 57'' N 020° 58' 02'’ E|4.3 NM south-west of city centre|362 ft|
+| ARP                            | Localization                     | Elevation |
+| ------------------------------ | -------------------------------- | --------- |
+| 52° 09' 57'' N 020° 58' 02'’ E | 4.3 NM south-west of city centre | 362 ft    |
 
 Aerodrome category for firefighting: CAT 9 ICAO
 
 ## Runway characteristics
 
-|Designations|True bearing|Magnetic bearing|Runway dimensions (m)|SWY dimensions (m)|Strip dimensions (m)|RESA (m)|
-|-|-|-|-|-|-|-|
-|11|115°|108°|2800 x 50|261 x 50|2860x300|240 x 100|
-|15|295°|146°|3690 x 60|NIL|3810 x 300|90 x 120|
-|29|152°|288°|2800 x 50|NIL|2860x300|90 x 100|
-|33|332°|326°|3690 x 60|NIL|3810 x 300|90 x 120|
+| Designations | True bearing | Magnetic bearing | Runway dimensions (m) | SWY dimensions (m) | Strip dimensions (m) | RESA (m)  |
+| ------------ | ------------ | ---------------- | --------------------- | ------------------ | -------------------- | --------- |
+| 11           | 115°         | 108°             | 2800 x 50             | 261 x 50           | 2860x300             | 240 x 100 |
+| 15           | 295°         | 146°             | 3690 x 60             | NIL                | 3810 x 300           | 90 x 120  |
+| 29           | 152°         | 288°             | 2800 x 50             | NIL                | 2860x300             | 90 x 100  |
+| 33           | 332°         | 326°             | 3690 x 60             | NIL                | 3810 x 300           | 90 x 120  |
 
 ### Declared distances
 
-|Runway|TORA (m)|TODA (m)|ASDA (m)|LDA (m)|Remarks|
-|-|-|-|-|-|-|
-|11|2299|2299|2560|2560|NIL|
-|11|1644|1644|1905|NIL|INTERSECTION TAKE OFF TWY D3|
-|||||||
-|15|3690|3690|3690|3690|NIL|
-|15|3193|3193|3193|NIL|INTERSECTION TAKE OFF TWY D2|
-|15|3133|3133|3133|NIL|INTERSECTION TAKE OFF TWY D3|
-|15|2630|2630|2630|NIL|INTERSECTION TAKE OFF TWY O1|
-|||||||
-|29|2800|2800|2800|2299|DTHR: 501 m|
-|29|2301|2301|2301|NIL|INTERSECTION TAKE OFF TWY R|
-|29|2706|2706|2706|NIL|INTERSECTION TAKE OFF TWY E3|
-|29|1918|1918|1918|NIL|INTERSECTION TAKE OFF TWY A4|
-|||||||
-|33|3690|3690|3690|3029|DTHR: 661 m|
-|33|3661|3661|3661|NIL|INTERSECTION TAKE OFF TWY A8|
-|33|3010|3010|3010|NIL|INTERSECTION TAKE OFF TWY H2|
+| Runway | TORA (m) | TODA (m) | ASDA (m) | LDA (m) | Remarks                      |
+| ------ | -------- | -------- | -------- | ------- | ---------------------------- |
+| 11     | 2299     | 2299     | 2560     | 2560    | NIL                          |
+| 11     | 1644     | 1644     | 1905     | NIL     | INTERSECTION TAKE OFF TWY D3 |
+|        |          |          |          |         |                              |
+| 15     | 3690     | 3690     | 3690     | 3690    | NIL                          |
+| 15     | 3193     | 3193     | 3193     | NIL     | INTERSECTION TAKE OFF TWY D2 |
+| 15     | 3133     | 3133     | 3133     | NIL     | INTERSECTION TAKE OFF TWY D3 |
+| 15     | 2630     | 2630     | 2630     | NIL     | INTERSECTION TAKE OFF TWY O1 |
+|        |          |          |          |         |                              |
+| 29     | 2800     | 2800     | 2800     | 2299    | DTHR: 501 m                  |
+| 29     | 2301     | 2301     | 2301     | NIL     | INTERSECTION TAKE OFF TWY R  |
+| 29     | 2706     | 2706     | 2706     | NIL     | INTERSECTION TAKE OFF TWY E3 |
+| 29     | 1918     | 1918     | 1918     | NIL     | INTERSECTION TAKE OFF TWY A4 |
+|        |          |          |          |         |                              |
+| 33     | 3690     | 3690     | 3690     | 3029    | DTHR: 661 m                  |
+| 33     | 3661     | 3661     | 3661     | NIL     | INTERSECTION TAKE OFF TWY A8 |
+| 33     | 3010     | 3010     | 3010     | NIL     | INTERSECTION TAKE OFF TWY H2 |
 
 ## Air traffic services airspace
 
-|Airspace designations|Vertical limits|Airspace classification|ATS unit|Transition altitude|
-|-|-|-|-|-|
-|WARSZAWA/Okęcie CTR|GND - 2000 ft|D|Okęcie TOWER (118.305 MHz)|6500 ft|
+| Airspace designations | Vertical limits | Airspace classification | ATS unit                   | Transition altitude |
+| --------------------- | --------------- | ----------------------- | -------------------------- | ------------------- |
+| WARSZAWA/Okęcie CTR   | GND - 2000 ft   | D                       | Okęcie TOWER (118.305 MHz) | 6500 ft             |
 
 ## Radio navigation and landing aids
 
-|Type|ID|Frequency/channel|
-|-|-|-|
-|DME 11|WAS|CH 36X|
-|DME 33|WA|CH 40X|
-|DVOR/DME|OKC|113.450 MHz / CH 81Y|
-|DVOR/DME|WAR|114.900 MHz / CH 96X|
-|ILS GP 11|-|333.800 MHz|
-|ILS GP 33|-|335.000 MHz|
-|ILS LOC 11 CAT II|WAS|109.900 MHz|
-|ILS LOC 33 CAT IIIA|WA|110.300 MHz|
+| Type                | ID  | Frequency/channel    |
+| ------------------- | --- | -------------------- |
+| DME 11              | WAS | CH 36X               |
+| DME 33              | WA  | CH 40X               |
+| DVOR/DME            | OKC | 113.450 MHz / CH 81Y |
+| DVOR/DME            | WAR | 114.900 MHz / CH 96X |
+| ILS GP 11           | -   | 333.800 MHz          |
+| ILS GP 33           | -   | 335.000 MHz          |
+| ILS LOC 11 CAT II   | WAS | 109.900 MHz          |
+| ILS LOC 33 CAT IIIA | WA  | 110.300 MHz          |
 
 ## Local aerodrome regulations
 
@@ -96,12 +96,12 @@ If the taxi distance between the parking stand and holding position is short, it
 Wake vortex separation is applied by ATC services in accordance with the published requirements. If more separation than the prescribed minima is requested, pilots shall notify ATC before entering the runway.
 Pilots shall prepare and be ready to accept the following intersection take-off runs:
 
-|RWY|LIGHT|MEDIUM TURBOPROP|MEDIUM JET|HEAVY|SUPER HEAVY|
-|-|-|-|-|-|-|
-|11|D|-|-|-|-|
-|15|D2, S2, O1, D3|D2, S2, O1, D3|D2, S2, O1, D3|D2||
-|29|E3, R, A4|E3, R, A4|E3, R, A4|-|-|
-|33|H2, A8|H2, A8|H2, A8|H2, A8|-|
+| RWY | LIGHT          | MEDIUM TURBOPROP | MEDIUM JET     | HEAVY  | SUPER HEAVY |
+| --- | -------------- | ---------------- | -------------- | ------ | ----------- |
+| 11  | D              | -                | -              | -      | -           |
+| 15  | D2, S2, O1, D3 | D2, S2, O1, D3   | D2, S2, O1, D3 | D2     |             |
+| 29  | E3, R, A4      | E3, R, A4        | E3, R, A4      | -      | -           |
+| 33  | H2, A8         | H2, A8           | H2, A8         | H2, A8 | -           |
 
 To increase runway capacity and to comply with slot times, ATC may reorder departure sequence at any time.
 
@@ -133,13 +133,13 @@ Entry to stands on Apron 5A, 5B and 7A should be performed from TWY M, facing to
 
 Alternate stands on Apron 7A and Apron 7B are limited to category C aircraft.
 
-|STAND NO|RESTRICTION|
-|-|-|
-|1|26 m|
-|2-8|36 m|
-|55L, 55R, 56-59|36 m|
-|3A, 5A, 7A|61 m|
-|55|65 m|
+| STAND NO        | RESTRICTION |
+| --------------- | ----------- |
+| 1               | 26 m        |
+| 2-8             | 36 m        |
+| 55L, 55R, 56-59 | 36 m        |
+| 3A, 5A, 7A      | 61 m        |
+| 55              | 65 m        |
 
 When stand 3A is used, STD 3 and STD 4 are not available.
 
@@ -153,13 +153,13 @@ Taxiway UO (Uniform Orange) allow taxi into stands 3A, 5A and 7A for ACFT with w
 
 **During aircraft taxiing on TWY Z - TWY Z Orange and TWY Z Blue are closed for taxiing of other aircraft.**
 
-|TWY|RESTRICTION|REMARKS|
-|-|-|-|
-|A2-A8, E1-E4, J, L, M1-M3, O2, U1, Z1-Z2, LINK3, LINK4|65 m|NIL|
-|UO|61 m|NIL|
-|E2 between TWY E1 and TWY R|52 m|FOLLOW ME car required for aircraft with wingspan above 52 m|
-|ZO and ZB|36 m|used for simultaneous taxi in opposite directions|
-|A0-A1, G, H2, U2-U3, V, W, Z3-Z5, P|36 m|NIL|
+| TWY                                                    | RESTRICTION | REMARKS                                                      |
+| ------------------------------------------------------ | ----------- | ------------------------------------------------------------ |
+| A2-A8, E1-E4, J, L, M1-M3, O2, U1, Z1-Z2, LINK3, LINK4 | 65 m        | NIL                                                          |
+| UO                                                     | 61 m        | NIL                                                          |
+| E2 between TWY E1 and TWY R                            | 52 m        | FOLLOW ME car required for aircraft with wingspan above 52 m |
+| ZO and ZB                                              | 36 m        | used for simultaneous taxi in opposite directions            |
+| A0-A1, G, H2, U2-U3, V, W, Z3-Z5, P                    | 36 m        | NIL                                                          |
 
 ### A380-800, AN124-100, B747-8, C5B Galaxy operations:
 
@@ -230,11 +230,11 @@ At EPWA radar service is provided for airborne traffic. Traffic is controlled ac
 LVP operations will be commenced when any of the RVR falls below 550 m and/or the cloud ceiling falls below 200 ft. LVP will be terminated when all of the RVR increase over 550 m and the cloud ceiling reaches 200 ft or more and a continuing improvement is anticipated. Pilots are informed about LVP being in operation via ATIS or by radio, with use of following
 phraseology: *“Low visibility procedures in operation.”*
 
-|Phase|RVR|Cloud ceiling or VV|
-|-|-|-|
-|Preparation|≤ 800 m|≤ 300 ft (90m)|
-|LVP|< 550 m|< 200 ft (60m)|
-|Suspension|≥ 550 m|≥ 200 ft (60m)*|
+| Phase       | RVR     | Cloud ceiling or VV |
+| ----------- | ------- | ------------------- |
+| Preparation | ≤ 800 m | ≤ 300 ft (90m)      |
+| LVP         | < 550 m | < 200 ft (60m)      |
+| Suspension  | ≥ 550 m | ≥ 200 ft (60m)*     |
 
 *continuing improvement is anticipated
 
@@ -244,20 +244,16 @@ In accordance with NOTAM A2490/26, effective from **28 Sep 2026** to **30 Dec 20
 - LVP will be terminated when RVR TDZ ARR RWY increase to 800 m or more and/or all of the RVR increase to 550 m or more and the cloud ceiling reaches 300 ft or more and a continuing improvement is anticipated.
 :::
 
+Departing aircraft may line up:
+- **RWY 11** via TWY C1;
+- **RWY 15** via TWY A0, or TWY D2 for valid operational reasons;
+- **RWY 29** via TWY E4 and TWY L, or TWY R for valid operational reasons;
+- **RWY 33** via TWY A8, or TWY H2 for valid operational reasons.
+
 During LVP some taxiways cannot be used by arriving traffic:
+- **RWY 11**: TWYs A4, A5, D3, E3;
+- **RWY 33**: TWY D3, O1.
 
-|RWY|AVAIL TWY|NOT-AVAIL TWY|
-|-|-|-|
-|11|N1, N2, N3, R|A4, A5, D3, E3|
-|33|S2, S3, D2, A0|S1, O1, D3|
-
-During LVP **TWY Z Orange** and **TWY Z Blue** may be used with **RVR above 300 m**.
-
-During LVP take-offs and landings are available on all RWY 11/29 and RWY 15/33 directions.
-
-:::caution
-In accordance with NOTAM A2863/26, effective from **01 Oct 2026** to **24 Oct 2026**:
-During LVP procedure take-off from RWY 15 is prohibited.
-:::
+During LVP, take-offs are permitted from all runways, whereas landings are permitted on RWY 11 and RWY 33 only.
 
 Take-offs are prohibited if any of the RVR values is less than 125 m.
