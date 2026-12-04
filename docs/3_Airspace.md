@@ -30,10 +30,6 @@ In this airspace, the minimum vertical separation is:
   - aircraft not authorized for RVSM operations,
   - formation of aircraft and other aircraft.
 
-### Transition level
-If the QNH at one of the controlled airports in the vFIR Warszawa is below **995 hPa**, the transition level in the Warsaw FIR is set at **FL 90**.
-If the QNH at all controlled airports in the vFIR Warszawa is equal to or greater than **995 hPa**, the transition level in the vFIR Warszawa is set at **FL 80**.
-
 ## Provided services
 Within vFIR Warszawa the following Air Traffic Services are provided:
 ### Air Traffic Control (ATC) Service
@@ -65,3 +61,35 @@ The default code for VFR flights is 7000. An aircraft flying with this code may 
 identification (no other traffic with the same transponder code within 20 NM). If there is no such certainty, the controller may assign a transponder code from the pool of FIS units 7401 - 7477, or use other methods of identification. The individually assigned unique transponder code should not be changed regardless of the aircraft's future route. 
 
 For flights with HEMS status controllers should use code 0001, for LPR IFR training flights codes from the pool are used and for VFR training flights code 7000 or from the FIS pool.
+
+## Altimeter setting procedure
+The transition altitude (TA) throughout the Warszawa vFIR is 6500 ft AMSL. Aircraft operating at or below the transition altitude shall use the applicable QNH.
+
+Altimeter setting values shall be expressed in hectopascals (hPa).
+### Transition level
+If the QNH at one of the controlled airports in the vFIR Warszawa is below **995 hPa**, the transition level in the Warsaw FIR is set at **FL 90**.
+
+If the QNH at all controlled airports in the vFIR Warszawa is equal to or greater than **995 hPa**, the transition level in the vFIR Warszawa is set at **FL 80**.
+### Terminal control areas (TMA)
+Aircraft operating within a TMA/MTMA at or below the transition altitude shall use the common QNH of the designated reference aerodrome.
+
+The applicable QNH shall be provided by the relevant ATC unit or via ATIS.
+
+The reference aerodromes for individual terminal control areas are specified in the table below.
+
+| TMA                       | QNH reference aerodrome |
+| ------------------------- | ----------------------- |
+| TMA Bydgoszcz             | EPBY                    |
+| TMA Gdańsk                | EPGD                    |
+| TMA Lublin                | EPLB                    |
+| TMA Łódź                  | EPLL                    |
+| LTMA Kraków - EPKK sector | EPKK                    |
+| LTMA Kraków - EPKT sector | EPKT                    |
+| TMA Olsztyn               | EPSY                    |
+| TMA Poznań North          | EPPO                    |
+| TMA Poznań South          | EPWR                    |
+| TMA Radom                 | EPRA                    |
+| TMA Rzeszów               | EPRZ                    |
+| TMA Szczecin              | EPSC                    |
+| TMA Warszawa              | EPWA                    |
+| TMA Zielona Góra          | EPZG                    |
