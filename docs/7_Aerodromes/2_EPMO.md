@@ -8,42 +8,42 @@ slug: /epmo
 
 ## Aerodrome general information
 
-|ARP|Localization|Elevation|
-|-|-|-|
-|52° 27' 04'' N 020° 39' 07'' E|3.2 NM from Nowy Dwór Mazowiecki 18.4 NM from Warszawa city centre|344 ft|
+| ARP                            | Localization                                                       | Elevation |
+| ------------------------------ | ------------------------------------------------------------------ | --------- |
+| 52° 27' 04'' N 020° 39' 07'' E | 3.2 NM from Nowy Dwór Mazowiecki 18.4 NM from Warszawa city centre | 344 ft    |
 
 Aerodrome category for firefighting: CAT 7 ICAO
 
 ## Runway characteristics
 
-|Designations|True bearing|Magnetic bearing|Runway dimensions (m)|SWY dimensions (m)|Strip dimensions (m)|RESA (m)|
-|-|-|-|-|-|-|-|
-|08|081°|076°|2500 x 45|NIL|2920 x 300|230 x 90|
-|26|261°|256°|2500 x 45|NIL|2920 x 300|90 x 90|
+| Designations | True bearing | Magnetic bearing | Runway dimensions (m) | SWY dimensions (m) | Strip dimensions (m) | RESA (m) |
+| ------------ | ------------ | ---------------- | --------------------- | ------------------ | -------------------- | -------- |
+| 08           | 081°         | 076°             | 2500 x 45             | NIL                | 2920 x 300           | 230 x 90 |
+| 26           | 261°         | 256°             | 2500 x 45             | NIL                | 2920 x 300           | 90 x 90  |
 
 ### Declared distances
 
-|Runway|TORA (m)|TODA (m)|ASDA (m)|LDA (m)|Remarks|
-|-|-|-|-|-|-|
-|08|2500|2500|2500|2500|NIL|
-|08|1805|1805|1805|NIL|INTERSECTION TAKE OFF TWY D|
-|26|2500|2500|2500|2500|NIL|
-|26|1810|1810|1810|NIL|INTERSECTION TAKE OFF TWY C|
+| Runway | TORA (m) | TODA (m) | ASDA (m) | LDA (m) | Remarks                     |
+| ------ | -------- | -------- | -------- | ------- | --------------------------- |
+| 08     | 2500     | 2500     | 2500     | 2500    | NIL                         |
+| 08     | 1805     | 1805     | 1805     | NIL     | INTERSECTION TAKE OFF TWY D |
+| 26     | 2500     | 2500     | 2500     | 2500    | NIL                         |
+| 26     | 1810     | 1810     | 1810     | NIL     | INTERSECTION TAKE OFF TWY C |
 
 ## Air traffic services airspace
 
-|Airspace designations|Vertical limits|Airspace classification|ATS unit|Transition altitude|
-|-|-|-|-|-|
-|WARSZAWA/Modlin CTR|GND - 2000 ft|D|MODLIN TOWER (123.930 MHz)|6500 ft|
+| Airspace designations | Vertical limits | Airspace classification | ATS unit                   | Transition altitude |
+| --------------------- | --------------- | ----------------------- | -------------------------- | ------------------- |
+| WARSZAWA/Modlin CTR   | GND - 2000 ft   | D                       | MODLIN TOWER (123.930 MHz) | 6500 ft             |
 
 ## Radio navigation and landing aids
 
-|Type|ID|Frequency/channel|
-|-|-|-|
-|DME 08|IMDX|CH 20X|
-|DVOR/DME|MOL|116.600 MHz / CH 113X|
-|ILS GP 08|-|334.100 MHz|
-|ILS LOC 08|IMDX|108.300 MHz|
+| Type       | ID   | Frequency/channel     |
+| ---------- | ---- | --------------------- |
+| DME 08     | IMDX | CH 20X                |
+| DVOR/DME   | MOL  | 116.600 MHz / CH 113X |
+| ILS GP 08  | -    | 334.100 MHz           |
+| ILS LOC 08 | IMDX | 108.300 MHz           |
 
 ## Local aerodrome regulations
 
@@ -62,6 +62,12 @@ Omnidirectional departures for the purpose of airport capacity enhancement are n
 *times indicated in parentheses refer to the central european summer time.
 
 ATC clearance to execute an omnidirectional departure may be issued only upon initiative of the ATC and accepted by the pilot.
+
+### Non-standard departures
+
+Modlin TWR may use a non-standard departure — **runway heading, climb 4000 ft** — as the default departure instead of SID departures.
+
+Use of non-standard departures requires prior coordination with APP Warszawa. This coordination may be done in advance for the whole duration of the vATC session.
 
 ### Datalink clearance
 
@@ -100,11 +106,11 @@ If weather conditions does not allow CAT II approaches the following phraseology
 
 LVP will be terminated when all of the RVR increase over 600 m and the cloud ceiling reaches 200 ft or more and a continuing improvement is anticipated.
 
-|Phase|RVR|Cloud ceiling or VV|
-|-|-|-|
-|Preparation|≤ 800 m|≤ 300 ft (90m)|
-|LVP|< 550 m|< 200 ft (60m)|
-|Suspension|≥ 600 m|≥ 200 ft (60m)*|
+| Phase       | RVR     | Cloud ceiling or VV |
+| ----------- | ------- | ------------------- |
+| Preparation | ≤ 800 m | ≤ 300 ft (90m)      |
+| LVP         | < 550 m | < 200 ft (60m)      |
+| Suspension  | ≥ 600 m | ≥ 200 ft (60m)*     |
 
 
 *continuing improvement is anticipated
@@ -113,7 +119,7 @@ During LVP both RWY 08 and RWY 26 can be used for departure. After landing pilot
 
 Minimum RVR for departure is 150 m.
 
-|Operation|RVR|
-|-|-|
-|Departure|≥ 150 m|
-|Arrival (RWY 08)|≥ 300 m (CAT II)|
+| Operation        | RVR              |
+| ---------------- | ---------------- |
+| Departure        | ≥ 150 m          |
+| Arrival (RWY 08) | ≥ 300 m (CAT II) |
