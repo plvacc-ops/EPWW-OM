@@ -93,3 +93,56 @@ The reference aerodromes for individual terminal control areas are specified in 
 | TMA Szczecin              | EPSC                    |
 | TMA Warszawa              | EPWA                    |
 | TMA Zielona Góra          | EPZG                    |
+
+## Traffic priority
+
+### General principle
+vATC provides service on a first-come, first-served basis unless one of the
+rules below applies. Priority never relieves the controller of the obligation
+to maintain separation.
+
+### Priority order
+When several aircraft need service at the same time, the following order applies:
+
+| #   | Category                                     | Identification                      |
+| --- | -------------------------------------------- | ----------------------------------- |
+| 1   | Aircraft in distress                         | MAYDAY, squawk 7700                 |
+| 2   | Aircraft in urgency, including radio failure | PAN PAN, squawk 7600                |
+| 3   | Search and rescue flights                    | STS/SAR                             |
+| 4   | Medical flights                              | STS/HOSP, STS/MEDEVAC, HEMS flights |
+| 5   | Flights exempt from ATFM measures            | STS/ATFMX                           |
+| 6   | All other traffic                            | first come, first served            |
+
+
+:::note
+
+An aircraft landing or in the final stages of an approach normally has
+priority over an aircraft intending to depart. This does not mean departures
+should be held indefinitely: TWR and APP shall coordinate arrival spacing so
+that departing traffic can leave the aerodrome without excessive delay.
+
+When TWR requests a specific spacing on final (e.g. to fit a departure between
+arrivals), APP shall deliver the requested spacing until TWR cancels or amends
+the request.
+
+:::
+
+### Departure sequencing
+Within the same priority category, departures should be sequenced to make the
+best use of runway capacity:
+
+1. Aircraft subject to a CTOT shall depart within their slot window.
+2. Where possible, alternate departures on diverging SIDs to reduce spacing.
+3. On the same SID or route, a faster aircraft should depart before a slower one.
+4. On the same SID or route with similar performance, an aircraft climbing to a
+   higher level should depart first.
+
+These are guidelines. The controller may change the sequence when safety or
+efficiency requires it.
+
+### Simulated emergencies
+Pilots may declare an emergency only while receiving an ATC service. The
+controller may ask the pilot to end a simulated emergency at any time, without
+giving a reason, for example during high traffic or events. The pilot shall
+either resume normal operations immediately or disconnect from the network,
+and continue simulating the emergency off the network.
