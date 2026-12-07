@@ -70,7 +70,7 @@ Aerodrome category for firefighting: CAT 9 ICAO
 Initial climb in EPWA is 6000 ft and the value is published on the charts.
 Information about it does not have to be issued with departure clearance, but it is highly recommended, especially for newbie pilots.
 
-Okęcie TWR controller does not require clearance from APP Warszawa for takeoff permission (the “departure release” is not required).
+Okęcie TWR controller does not require a release from APP Warszawa for departing aircraft.
 
 Runway 11 and 33, which are mostly used for arrivals, are equipped with rapid exit taxiways (S1, S2, S3, N1, N2, N3). They have been created to reduce runway occupancy time and traffic vacating via rapid exit taxiway should have priority in further taxi instructions to not block the taxiway for another traffic.
 
@@ -89,12 +89,7 @@ ATC will consider every aircraft at the holding point as able to commence line u
 
 Pilots not ready before reaching the holding point (no aircraft in front on the same taxiway) shall advise ATC as early as possible.
 
-Where possible, cockpit checks and cabin readiness shall be completed before line-up and any actions requiring completion on the runway shall be minimised.
-
-If the taxi distance between the parking stand and holding position is short, it is suggested to finish the passenger cabin safety procedures demo before vacating the parking stand.
-
-Wake vortex separation is applied by ATC services in accordance with the published requirements. If more separation than the prescribed minima is requested, pilots shall notify ATC before entering the runway.
-Pilots shall prepare and be ready to accept the following intersection take-off runs:
+ATC assumes that pilots are prepared and ready to accept the following intersection take-off departures:
 
 | RWY | LIGHT          | MEDIUM TURBOPROP | MEDIUM JET     | HEAVY  | SUPER HEAVY |
 | --- | -------------- | ---------------- | -------------- | ------ | ----------- |
@@ -113,7 +108,7 @@ Ground movement instructions are issued by OKĘCIE GROUND, frequency 121.905 MHz
 
 Power-back operations are allowed at all ACFT stands excluding stands 1-11 and 13-25 (APN 3).
 
-Delivery controller may, after coordination with Ground controller, issue a startup clearance for aircraft not requiring push-back, General Aviation traffic and for traffic on stands, which donot require push-back:
+Delivery controller may, after coordination with Ground controller, issue a startup clearance for aircraft not requiring push-back, General Aviation traffic and for traffic on stands, which do not require push-back:
 - 31 - 42,
 - 71 - 74,
 - 101 - 105,
@@ -193,9 +188,7 @@ The de-icing time shall not be taken into consideration when the TOBT is defined
 
 De-icing of ACFT allowed only on aprons 7A, 10 (stands 55L, 55, 55R) and 13.
 
-Report the necessity for de-icing when requesting ATC clearance to OKĘCIE DELIVERY – FREQ 121.605 MHz.
-
-For start-up/push back contact OKĘCIE GROUND – FREQ 121.905 MHz – only when completely ready (all passengers on board, doors closed, tug connected if required).
+Aircraft shall report the necessity for de-icing when requesting ATC clearance to OKĘCIE DELIVERY – FREQ 121.605 MHz.
 
 De-icing position will be assigned depending on air traffic flow and ACFT type, taxi according to ATC instructions.
 
