@@ -25,7 +25,7 @@ Procedural control is provided in airspace, where using radar service is not pos
 
 In procedural airspace, flight can only be performed according to published procedures. It is prohibited to use vectoring in procedural airspace. This does not preclude using directs and other navigation methods (i.e. radials) for ATC.
 
-**Procedural separation**
+### Procedural separation
 
 **Vertical separation:** 1000 ft
 
@@ -42,6 +42,12 @@ In procedural airspace, flight can only be performed according to published proc
 The approach clearance for proceeding traffic can be given, when:
 - preceding traffic is seen by controller from TWR and there is reasonable certainty that a normal landing can be made, or
 - approaches occur after each other and the preceding traffic has passed a specified point towards the airport and there is reasonable assurance that a normal landing can be made.
+
+### IFR training flights during top-down coverage
+
+To establish a baseline capacity for IFR training flights, if no other operational limitations apply, during top-down coverage the vATC is expected to be able to handle **1 IFR training flight** in procedural airspace. vATC are encouraged to handle more IFR training flights, workload permitting.
+
+During high workload, vATC may delay or deny IFR training approaches. Priority shall be given to aircraft arriving to or departing from the airport.
 
 ## Approach Surveillance Control procedures
 
