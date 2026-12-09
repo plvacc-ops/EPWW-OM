@@ -53,11 +53,11 @@ Runway selection is performed according to the following Runway Selection Prefer
 
 - based on wind direction
 
-|Wind direction |Runway |
-|-|-|
-|0 - 10 kts |Runway selected regardless of wind direction|
-|10 - 20 kts |Runway selected closer to “against the wind” direction, unless other conditions determine otherwise*|
-|> 20 kts<br/>> G25 kts|Runway selected “against the wind” direction regardless of other weather conditions and preferred RWY**|
+| Wind direction         | Runway                                                                                                  |
+| ---------------------- | ------------------------------------------------------------------------------------------------------- |
+| 0 - 10 kts             | Runway selected regardless of wind direction                                                            |
+| 10 - 20 kts            | Runway selected closer to “against the wind” direction, unless other conditions determine otherwise*    |
+| > 20 kts<br/>> G25 kts | Runway selected “against the wind” direction regardless of other weather conditions and preferred RWY** |
 
 \* at EPWA, two runways are selected for use in accordance with the preference system.
 
@@ -105,25 +105,25 @@ In addition to standard established separations, an important factor is the cons
 
 - The same starting point of the take-off run:
 
-|Preceding|Suceeding|Separation|
-|-|-|-|
-|SUPER (J)|HEAVY (H)|2 min|
-|SUPER (J)|MEDIUM (M)|3 min|
-|HEAVY (H)|MEDIUM (M)|2 min|
-|SUPER (J)|LIGHT (L)|3 min|
-|HEAVY (H)|LIGHT (L)|2 min|
-|MEDIUM (M)|LIGHT (L)|2 min|
+| Preceding  | Suceeding  | Separation |
+| ---------- | ---------- | ---------- |
+| SUPER (J)  | HEAVY (H)  | 2 min      |
+| SUPER (J)  | MEDIUM (M) | 3 min      |
+| HEAVY (H)  | MEDIUM (M) | 2 min      |
+| SUPER (J)  | LIGHT (L)  | 3 min      |
+| HEAVY (H)  | LIGHT (L)  | 2 min      |
+| MEDIUM (M) | LIGHT (L)  | 2 min      |
 
 - Succeeding aircraft commences take-off from an intermediate part of the runway
   
-|Preceding|Suceeding|Separation|
-|-|-|-|
-|SUPER (J)|HEAVY (H)|3 min|
-|SUPER (J)|MEDIUM (M)|4 min|
-|HEAVY (H)|MEDIUM (M)|3 min|
-|SUPER (J)|LIGHT (L)|4 min|
-|HEAVY (H)|LIGHT (L)|3 min|
-|MEDIUM (M)|LIGHT (L)|3 min|
+| Preceding  | Suceeding  | Separation |
+| ---------- | ---------- | ---------- |
+| SUPER (J)  | HEAVY (H)  | 3 min      |
+| SUPER (J)  | MEDIUM (M) | 4 min      |
+| HEAVY (H)  | MEDIUM (M) | 3 min      |
+| SUPER (J)  | LIGHT (L)  | 4 min      |
+| HEAVY (H)  | LIGHT (L)  | 3 min      |
+| MEDIUM (M) | LIGHT (L)  | 3 min      |
 
 **Landing clearance**
 
@@ -133,14 +133,14 @@ All operations must receive clearance as soon as possible, no later than 2 NM fr
 
 In addition to standard established separations, an important factor is the consideration of wake turbulence of arriving aircraft of different categories:
 
-|Preceding|Suceeding|Separation|
-|-|-|-|
-|SUPER (J)|HEAVY (H)|2 min|
-|SUPER (J)|MEDIUM (M)|3 min|
-|HEAVY (H)|MEDIUM (M)|2 min|
-|SUPER (J)|LIGHT (L)|4 min|
-|HEAVY (H)|LIGHT (L)|3 min|
-|MEDIUM (M)|LIGHT (L)|3 min|
+| Preceding  | Suceeding  | Separation |
+| ---------- | ---------- | ---------- |
+| SUPER (J)  | HEAVY (H)  | 2 min      |
+| SUPER (J)  | MEDIUM (M) | 3 min      |
+| HEAVY (H)  | MEDIUM (M) | 2 min      |
+| SUPER (J)  | LIGHT (L)  | 4 min      |
+| HEAVY (H)  | LIGHT (L)  | 3 min      |
+| MEDIUM (M) | LIGHT (L)  | 3 min      |
 
 If the succeeding aircraft is flying VFR, it is possible to order the pilot to maintain his own separation with caution to wake turbulence. It is then mandatory to specify the wake turbulence category of the preceding aircraft.
 
@@ -202,3 +202,30 @@ The following airports have the capability to issue clearances via Datalink Depa
 The use of such clearances can be conducted through appropriate software (EuroScope plug-in) or in the form of a private message as follows:
 
 ` CLD (time) (date) (departure airport) PDC (number) (callsign) CLRD TO (destination) OFF (runway) VIA (departure instruction) SQUAWK (squawk code) NEXT FREQ (next frequency) (atis) SID INITIAL CLIMB ALTITUDE (initial climb) AIRBORNE FREQUENCY (departure frequency) (remarks) `
+
+## Ground state
+
+The Ground state field of the EuroScope lists is used to indicate the current phase of ground operations of the flight. The Ground state menu includes the default and custom ground states:
+
+| Departure | Description                                                                |
+| --------- | -------------------------------------------------------------------------- |
+| SHOW      | Sets the custom "On Freq" state                                            |
+| DICE      | Sets the custom "De-Ice" state                                             |
+| STUP      | Sets the default or custom "Start-Up" state depending on EuroScope version |
+| PUSH      | Sets the default "Push" state                                              |
+| TAXI      | Sets the default "Taxi Out" state                                          |
+| LIUP      | Sets the custom "Line Up" state                                            |
+| DEPA      | Sets the default "Depa" state                                              |
+| (empty)   | Clears the ground state                                                    |
+
+| Arrival | Description                      |
+| ------- | -------------------------------- |
+| ARRV    | Sets the default "Taxi In" state |
+| PARK    | Sets the default "Parked" state  |
+| (empty) | Clears the ground state          |
+
+DEL / GND / TWR controllers shall update the ground state of the flight accordingly.
+
+**SHOW status**
+
+The SHOW status is not meant to indicate that the flight has received its ATC clearance - the clearance flag shall be used for this purpose. The SHOW status shall be set when the flight is released by DEL for push and start. It helps to keep the scope clean and to keep an eye on the ground operations.
