@@ -70,6 +70,14 @@ Runway selection is performed according to the following Runway Selection Prefer
 - runway condition,
 - safety reasons.
 
+**Runway in use selection by DEL or GND**
+
+The runway in use is decided by the TWR controller, who also sets the ATIS. In the absence of TWR, the responsibility for setting the ATIS passes to the GND controller and, in the absence of GND, to the DEL controller. However, the runway in use set by DEL or GND is advisory only, and aircraft crews are not obliged to comply with it.
+
+ATC clearances should be issued in accordance with the runway in use. However, in this situation, if a crew requests a clearance from a runway other than the runway in use, DEL/GND shall issue a reclearance from the runway chosen by the crew.
+
+GND may delay the taxi of an aircraft departing from a runway other than the runway in use if its taxi would adversely affect departures or taxiing of other aircraft complying with the advisory runway in use.
+
 **Departure separation**
 
 Clearance for take-off may only be issued when no other aircraft is in front of the departing aircraft on the runway. Final positions that must be reached by arriving aircraft (A) or departing aircraft (B or C) before an arriving aircraft can be cleared to land of a runway in use or a departing aircraft can be cleared for take-off: 
