@@ -11,7 +11,7 @@ slug: /changelog
 | 2609/1        | Initial release on web                                                                                        | Karol - ACCPL1; Mateusz - ACCPL30 | 03.09.2026 |
 | 2610/1        | Update according with AIRAC 2610 changes                                                                      | Mateusz - ACCPL30                 | 01.10.2026 |
 | 2612/1        | TWR EPKK - clarified engine run-up rules                                                                      | Dawid - ACCPL5                    | 26.11.2026 |
-| 2613/1        | Procedures update: Airspace, ADC, APC, ACC, EPWA, EPMO, FIS, Controller Package Manual (see [2613/1](#26131)) | Dawid - ACCPL5                    | 24.12.2026 |
+| 2613/1        | Procedures update: Airspace, ADC, APC, ACC, EPWA, EPMO, FIS, Voice Coordination, Controller Package Manual (see [2613/1](#26131)) | Dawid - ACCPL5                    | 24.12.2026 |
 
 ## 2609/1
 
@@ -27,5 +27,6 @@ slug: /changelog
 - **EPWA** – Removed information concerning only the pilot; Silent coordination with APP Warszawa (RNAV SID spacing 3 NM / 4 NM, no 2-minute departure interval, initial climb restriction for faster aircraft behind slower ones); LVO updated (line-up taxiways, taxiways unavailable for arrivals, landings on RWY 11 and 33 only).
 - **EPMO** – Non-standard departures (runway heading, climb 4000 ft) after coordination with APP Warszawa.
 - **FIS** – Air traffic management in ATZ: list of director of flights positions extended and presented as a table; ATZ activation through vLARA airspace reservations (replaces activation by logging in).
+- **Voice Coordination** – New chapter: general principles of voice coordination (call structure, unit identification, standard words, readback) and standard coordination phraseology (direct routing, level, release, departure release, non-standard transfer, missed approach, point-out, holding, estimates, VFR, airspace delegation, emergencies).
 - **Controller Package Manual** – Mandatory voice communication software (AFV / TrackAudio, VACS connection requirements and contingency procedures).
 - Editorial: tables reformatted, heading levels corrected.
