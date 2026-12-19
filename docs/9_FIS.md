@@ -77,10 +77,10 @@ established:
 - RMZ Łódź (EPLL),
 - RMZ Poznań (EPPO),
 - RMZ Rzeszów (EPRZ),
-   RMZ Szczecin (EPSC),
+- RMZ Szczecin (EPSC),
 - RMZ Olsztyn-Mazury (EPSY),
 - RMZ Warszawa (EPWA/EPMO),
--  RMZ Wrocław (EPWR),
+- RMZ Wrocław (EPWR),
 - RMZ Zielona Góra (EPZG),
 - RMZ DORSZ*.
 
