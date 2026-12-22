@@ -45,7 +45,7 @@ The approach clearance for proceeding traffic can be given, when:
 
 ### IFR training flights during top-down coverage
 
-To establish a baseline capacity for IFR training flights, if no other operational limitations apply, during top-down coverage the vATC is expected to be able to handle **1 IFR training flight** in procedural airspace. vATC are encouraged to handle more IFR training flights, workload permitting.
+To establish a baseline capacity for IFR training flights, if no other operational limitations apply, during top-down coverage the vATC is expected to be able to handle **1 IFR training flight per each procedural TMA** covered top-down (e.g. a vATC covering two procedural TMAs top-down is expected to handle 1 IFR training flight in each of them). vATC are encouraged to handle more IFR training flights, workload permitting.
 
 During high workload, vATC may delay or deny IFR training approaches. Priority shall be given to aircraft arriving to or departing from the airport.
 
