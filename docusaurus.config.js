@@ -51,7 +51,7 @@ const config = {
         docs: {
           routeBasePath: 'docs',
                     // DODAJ LUB ZMIEŃ TE LINIE:
-          lastVersion: '2612', // Wersja, która będzie domyślnie wyświetlana
+          lastVersion: '2613', // Wersja, która będzie domyślnie wyświetlana
           
           versions: {
             '2609': {
@@ -67,6 +67,11 @@ const config = {
             '2612': {
               label: '2612',
               path: '2612', // Dostępne pod /docs/2612/ lub /docs/
+              banner: 'none', // Brak baneru dla stabilnej wersji
+            },
+            '2613': {
+              label: '2613',
+              path: '2613', // Dostępne pod /docs/2613/ lub /docs/
               banner: 'none', // Brak baneru dla stabilnej wersji
             },
             current: {

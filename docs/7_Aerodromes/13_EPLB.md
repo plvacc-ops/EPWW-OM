@@ -59,7 +59,7 @@ Stand 10 is used for deicing.
 |TWY|RESTRICTION|REMARKS|
 |-|-|-|
 |A, B|-|TWY width 23 m|
-|C|-|TWY width 10 m|
+|C|-|TWY width 10.5 m|
 
 ### Aircraft DE-ICING
 
