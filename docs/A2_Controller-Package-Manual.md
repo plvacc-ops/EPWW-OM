@@ -440,7 +440,7 @@ The departure clearance functionality is built into the Departure List and Start
 
 ![CPDLC SETTINGS](/assets/cpdlc_setup.png)
 
-Login is replaced by the LOGON code from the table in INOP (for ACC sectors using CPDLC) or airport ICAO code (for TWR/GND/DEL). If personal Logon Code is pasted in `TopSkyCPDLChoppieCode.txt`, it will be pre-filled.
+Login is replaced by the LOGON code from the CPDLC table in the [Area Control Service](./acc) chapter of this manual (for ACC sectors using CPDLC) or airport ICAO code (for TWR/GND/DEL). If personal Logon Code is pasted in `TopSkyCPDLChoppieCode.txt`, it will be pre-filled.
 
 **Departure Clearance window**
 
@@ -567,7 +567,7 @@ After logging onto the position and selecting primary frequency (which should oc
 
 ![CPDLC MENU](/assets/cpdlc_setup.png)
 
-Login is replaced by the LOGON code from the table in INOP (for ACC sectors using CPDLC) or airport ICAO code (for TWR/GND/DEL). If personal Logon Code is pasted in `TopSkyCPDLChoppieCode.txt`, it will be pre-filled according to selected Prim Freq.
+Login is replaced by the LOGON code from the CPDLC table in the [Area Control Service](./acc) chapter of this manual (for ACC sectors using CPDLC) or airport ICAO code (for TWR/GND/DEL). If personal Logon Code is pasted in `TopSkyCPDLChoppieCode.txt`, it will be pre-filled according to selected Prim Freq.
 
 CPDLC messages will appear in the CPDLC Message window.
 

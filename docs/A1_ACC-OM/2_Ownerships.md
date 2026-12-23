@@ -71,7 +71,7 @@ online together with EPWW_ALL_CTR, still covers three levels of D sector.
 **Frequency:** 127.025 MHz
 
 **Description:** Covers DB+T sectors in LOW and MID parts. When no other station online (EPWW_N_CTR,
-EPWW_N_CTR, EPWW_S_CTR, EPWW_ALH_CTR) also covers HIGH part of these
+EPWW_S_CTR, EPWW_ALH_CTR) also covers HIGH part of these
 sectors. EPWW_DBT_CTR is not superior position in T sector.
 
 ## EPWW_DBF_CTR

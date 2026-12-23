@@ -10,7 +10,7 @@ slug: /epsy
 
 |ARP|Localization|Elevation|
 |-|-|-|
-|51° 14' 21'' N 022° 42' 51'' E|40 NM southeast from city centre|465 ft|
+|53° 28' 55'' N 020° 56' 16'' E|40 NM southeast from city centre|465 ft|
 
 Aerodrome category for firefighting: CAT 5 ICAO
 
@@ -85,7 +85,7 @@ LVP will be terminated when all of the RVR values increase over 600 m and the cl
 
 *continuing improvement is anticipated
 
-During LVP both RWY 01 and RWY 19 can be used for departure. Pilots are required to report runway vacation upon doing so.
+During LVP both RWY 01 and RWY 19 can be used for departure. The TWR controller shall obtain a runway vacated report from each landing aircraft.
 
 Minimum RVR for departure is 150 m.
 

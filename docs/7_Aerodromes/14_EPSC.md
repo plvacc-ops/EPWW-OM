@@ -76,7 +76,7 @@ During LVP operations RWY 13/31, TWYs B, C, H, R, J are available.
 
 Minimum RVR for departure is 125 m.
 
-Minima for landing depend on the approach type chosen by PIC. After vacating the runway, the pilot is obliged to report it to TWR controller. 
+Landing minima depend on the approach type and are determined by the PIC, not by ATC. During LVP the TWR controller shall obtain a runway vacated report from each landing aircraft.
 
 |Operation|RVR|
 |-|-|

@@ -57,11 +57,11 @@ The Ground/Tower Controller provides information about the initial climb, which 
 ### Datalink clearance
 
 In addition to clearances issued via radio, ATS has an option to issue ATC clearance via Datalink Departure Clearance (DCL).
-Departure Clearance Request (RCD) should be initiated:
+Departure Clearance Requests (RCD) should be accepted:
 - no earlier than **30 minutes** prior to EOBT or CTOT (if CTOT is assigned), 
 - no later than **5 minutes** prior to EOBT or CTOT (if CTOT is assigned).
 
-After initiating the datalink process, crews shall continuously monitor the frequency given in ATIS in the data exchange process in case of any changes.
+Once a crew has initiated the datalink process, they are expected to monitor the frequency given in ATIS. The controller shall use that frequency to inform the crew of any changes.
 
 ATC clearance can be issued by ATC via radio even after initiating the Departure Clearance Request (RCD) via datalink.
 
@@ -69,18 +69,16 @@ ATC clearance can be issued by ATC via radio even after initiating the Departure
 
 ATC will consider every aircraft at the holding point as able to commence line up and take-off roll after clearance issued with no delay.
 
-If the taxi distance between the parking stand and holding position is short, it is suggested to finish the passenger cabin safety procedures demo before vacating the parking stand.
-
-Flight crews should be prepared and ready to accept intersection take-off:
+ATC may expect crews to accept the following intersection take-offs:
 
 |RWY|LIGHT|MEDIUM TURBOPROP|
 |-|-|-|
 |09|C1 / D1|C1|
 |27|C1 / D1|D1|
 
-Crews unable to accept the reduced take-off intersection shall inform ATC no later than before startup.
+If a crew reports being unable to accept an intersection take-off (expected before startup), the controller should plan the departure from the full runway length.
 
-Unless otherwise specified by ATC, arriving crews should vacate the RWY as soon as possible, via the nearest TWY.
+ATC may expect arriving aircraft to vacate the RWY as soon as possible via the nearest TWY. If a different TWY is required, the controller shall specify it.
 
 ### Ground movement procedures
 
@@ -90,7 +88,7 @@ Taxiing via TWY G and Z between 30 minutes after sunset to 30 minutes before sun
 
 De-icing is performed on APR 3 (STD 7).
 
-Crews should inform ATC about the requirement for de-icing no later than before startup.
+The controller should establish whether an aircraft requires de-icing before issuing startup clearance.
 
 ### VFR traffic
 

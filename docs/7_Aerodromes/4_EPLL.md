@@ -10,7 +10,7 @@ slug: /epll
 
 |ARP|Localization|Elevation|
 |-|-|-|
-|52° 09' 57'' N 020° 58' 02'' E|3.2 NM from city centre|607 ft|
+|51° 43' 19'' N 019° 23' 53'' E|3.2 NM from city centre|607 ft|
 
 Aerodrome category for firefighting: CAT 7 ICAO
 

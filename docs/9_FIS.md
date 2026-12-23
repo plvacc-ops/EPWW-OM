@@ -68,7 +68,7 @@ Radar service provided by the FIS officer is terminated when:
 
 **Radio Communication Mandatory Zone (RMZ)**
 
-In the vFIR Warszawa 12 Radio Communication Mandatory Zones (RMZ) have been
+In the vFIR Warszawa 13 Radio Communication Mandatory Zones (RMZ) have been
 established:
 - RMZ Bydgoszcz (EPBY),
 - RMZ Gdańsk (EPGD),
@@ -108,7 +108,7 @@ All RMZ:
 
 **Transponder Mandatory Zone [TMZ]**
 
-In vFIR Warszawa 4 Transponder Mandatory Zones have been established:
+In vFIR Warszawa 5 Transponder Mandatory Zones have been established:
 - TMZ Gdańsk (EPGD),
 - TMZ Poznań North (EPPO),
 - TMZ Poznań South (EPWR),
@@ -123,7 +123,7 @@ TMZs coincide with controlled airspace boundaries and therefore do not apply in 
 
 **Flight Plan Mandatory Areas (FPL)**
 
-In vFIR Warszawa 5 Flight Plan Mandatory Zones have been established:
+In vFIR Warszawa 6 Flight Plan Mandatory Zones have been established:
 - FPL Gdańsk (CTR/TMA Gdańsk),
 - FPL Kraków (CTR/TMA Kraków and CTR Katowice),
 - FPL Poznań (CTR Poznań and TMA Poznań North),

@@ -65,10 +65,10 @@ In each of above stated configuration **AKRZ** position can be opened.
 
 |EPKK DEP RWY|SID|Initial Climb|Sector order|
 |-|-|-|-|
-|07|OMFOL, LUDVE|FL200|AKKE -> AKK|
+|07|OMFOL, LUMVE|FL200|AKKE -> AKK|
 |07|BABKO, ADADO, TUSIN|FL100|AKKE|
 |07|REGTO, LUXAR, POBOK, NAVUR|---|AKKE|
-|25|TUSIN, ADADO, BABKO, OMFOL, LUDVE|---|AKK|
+|25|TUSIN, ADADO, BABKO, OMFOL, LUMVE|---|AKK|
 |25|REGTO, LUXAR, POBOK, NAVUR|FL100|AKK -> AKKE|
 
 |EPKT DEP RWY|SID|Initial Climb|Sector order|

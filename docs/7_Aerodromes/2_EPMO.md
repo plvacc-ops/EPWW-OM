@@ -72,15 +72,13 @@ Use of non-standard departures requires prior coordination with APP Warszawa. Th
 ### Datalink clearance
 
 In addition to clearances issued via radio, ATS has an option to issue ATC clearance via Datalink Departure Clearance (DCL).
-Departure Clearance Request (RCD) should be initiated no earlier than **30 minutes** prior to EOBT or CTOT (if CTOT is assigned).
+Departure Clearance Requests (RCD) should be accepted no earlier than **30 minutes** prior to EOBT or CTOT (if CTOT is assigned).
 
 ### Minimum runway occupancy time
 
 ATC will consider every aircraft at the holding point as able to commence line up and take-off roll after clearance issued with no delay.
 
-Where possible, cockpit checks and cabin readiness shall be completed before line-up and any actions requiring completion on the runway shall be minimised.
-
-If the taxi distance between the parking stand and holding position is short, it is suggested to finish the passenger cabin safety procedures demo before vacating the parking stand.
+ATC may expect crews to have completed cockpit checks and cabin preparation before line-up. An aircraft whose crew has reported not being ready should not be cleared to line up.
 
 ### Aircraft DE-ICING
 

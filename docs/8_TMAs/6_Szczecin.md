@@ -18,7 +18,7 @@ The TWR Szczecin controller is responsible for ensuring separation between aircr
 
 Arrivals are initially descended by ACC Warszawa according to the [LoA](./loa).
 
-For NON-RNAV arrivals, where the aircraft is unable to perform RNAV 1 navigation accuracy, the crew should be authorized to fly directly over SCZ VOR and then receive non-standard approach instructions using Instrument Approach Procedures (IAP) for the runway in use.
+For NON-RNAV arrivals, where the aircraft is unable to perform RNAV 1 navigation accuracy, the crew should be authorized to fly directly over SCE VOR and then receive non-standard approach instructions using Instrument Approach Procedures (IAP) for the runway in use.
 
 RNAV arrivals to Szczecin (EPSC) airport have only one possible configuration (one STAR identifier) for each runway.
 

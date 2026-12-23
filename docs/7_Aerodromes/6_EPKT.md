@@ -54,11 +54,11 @@ Katowice TWR controller does not require clearance from APP Kraków for takeoff 
 ### Datalink clearance
 
 In addition to clearances issued via radio, ATS has an option to issue ATC clearance via Datalink Departure Clearance (DCL).
-Departure Clearance Request (RCD) should be initiated:
+Departure Clearance Requests (RCD) should be accepted:
 - no earlier than **30 minutes** prior to EOBT or CTOT (if CTOT is assigned), 
 - no later than **5 minutes** prior to EOBT or CTOT (if CTOT is assigned).
 
-After initiating the datalink process, crews shall continuously monitor the frequency given in ATIS in the data exchange process in case of any changes.
+Once a crew has initiated the datalink process, they are expected to monitor the frequency given in ATIS. The controller shall use that frequency to inform the crew of any changes.
 
 ATC clearance can be issued by ATC via radio even after initiating the Departure Clearance Request (RCD) via datalink.
 

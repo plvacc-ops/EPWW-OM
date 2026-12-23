@@ -19,8 +19,8 @@ Aerodrome category for firefighting: CAT 9 ICAO
 | Designations | True bearing | Magnetic bearing | Runway dimensions (m) | SWY dimensions (m) | Strip dimensions (m) | RESA (m)  |
 | ------------ | ------------ | ---------------- | --------------------- | ------------------ | -------------------- | --------- |
 | 11           | 115°         | 108°             | 2800 x 50             | 261 x 50           | 2860x300             | 240 x 100 |
-| 15           | 295°         | 146°             | 3690 x 60             | NIL                | 3810 x 300           | 90 x 120  |
-| 29           | 152°         | 288°             | 2800 x 50             | NIL                | 2860x300             | 90 x 100  |
+| 15           | 152°         | 146°             | 3690 x 60             | NIL                | 3810 x 300           | 90 x 120  |
+| 29           | 295°         | 288°             | 2800 x 50             | NIL                | 2860x300             | 90 x 100  |
 | 33           | 332°         | 326°             | 3690 x 60             | NIL                | 3810 x 300           | 90 x 120  |
 
 ### Declared distances
@@ -93,13 +93,13 @@ The TWR controller is responsible for maintaining the conditions described above
 ### Datalink clearance
 
 In addition to clearances issued via radio, ATS has an option to issue ATC clearance via Datalink Departure Clearance (DCL).
-Departure Clearance Request (RCD) should be initiated no earlier than **30 minutes** prior to EOBT or CTOT (if CTOT is assigned).
+Departure Clearance Requests (RCD) should be accepted no earlier than **30 minutes** prior to EOBT or CTOT (if CTOT is assigned).
 
 ### Minimum runway occupancy time
 
 ATC will consider every aircraft at the holding point as able to commence line up and take-off roll after clearance issued with no delay.
 
-Pilots not ready before reaching the holding point (no aircraft in front on the same taxiway) shall advise ATC as early as possible.
+Unless the crew has advised otherwise before reaching the holding point (no aircraft in front on the same taxiway), the controller may assume that the aircraft is ready for departure.
 
 ATC assumes that pilots are prepared and ready to accept the following intersection take-off departures:
 
@@ -112,7 +112,7 @@ ATC assumes that pilots are prepared and ready to accept the following intersect
 
 To increase runway capacity and to comply with slot times, ATC may reorder departure sequence at any time.
 
-Pilots unable to accept the reduced take-off runs from the assigned or above mentioned intersections shall inform ATC no later than upon start-up.
+If a crew reports being unable to accept a reduced take-off run from the assigned or above mentioned intersections (expected no later than upon start-up), the controller should plan the departure from another intersection or from the full runway length.
 
 ### Ground movement procedures
 
@@ -190,26 +190,26 @@ Available stands:
 
 Warszawa-Okęcie Airport is equipped with a ground traffic surveillance system using mode S.
 
-Departing aircraft shall select the assigned code (squawk) and activate Mode S before commencing push-back at the latest or, when push-back is not necessary, before commencing taxi. TCAS shall not be activated before obtaining a line-up clearance.
+Controllers should expect departing aircraft to have the assigned code (squawk) set and Mode S active before push-back or, when push-back is not necessary, before taxi. If the aircraft is not correctly displayed by then, the controller should instruct the crew to check the transponder. TCAS is not expected to be active before line-up clearance is issued.
 
-The transponder of a landing aircraft shall be turned on until the aircraft stops at the parking position. TCAS shall be deactivated immediately upon vacating the RWY.
+Landing aircraft should remain visible to the system until they stop at the parking position. If the track is lost earlier, the controller should ask the crew to keep the transponder on. TCAS is expected to be switched off once the aircraft has vacated the RWY.
 
 ### Aircraft DE-ICING
 
-The de-icing time shall not be taken into consideration when the TOBT is defined. It is, however, considered in the TSAT calculation based on the request for de-icing. Due to the influence of de-icing on sequencing, it is highly recommended to request de-icing before the TSAT is issued (40 minutes before TOBT).
+The de-icing time shall not be taken into consideration when the TOBT is defined. It is, however, considered in the TSAT calculation based on the request for de-icing. Due to the influence of de-icing on sequencing, the controller should, where possible, enter the de-icing request before the TSAT is issued (40 minutes before TOBT).
 
 De-icing of ACFT is allowed only on aprons 7A, 10 (stands 55L, 55, 55R) and 13.
 
-Aircraft shall report the necessity for de-icing when requesting ATC clearance to OKĘCIE DELIVERY – FREQ 121.605 MHz.
+OKĘCIE DELIVERY (121.605 MHz) should expect crews to report the need for de-icing when requesting ATC clearance. If de-icing is likely and has not been mentioned, the controller should ask the crew.
 
-De-icing position will be assigned depending on air traffic flow and ACFT type, taxi according to ATC instructions.
+The de-icing position is assigned depending on air traffic flow and ACFT type, and taxi instructions are issued accordingly.
 
 
 #### Ice shedding
 
-Aircraft engine ice shedding is a procedure used to remove ice accumulated on engine fan blades and other inlet components during operation in icing conditions. It typically involves temporarily increasing engine thrust to a specified level, allowing centrifugal forces and airflow to dislodge accumulated ice. The procedure helps prevent excessive engine vibration, performance degradation and potential engine damage. The required thrust setting, duration and frequency are aircraft- and engine-specific and are defined by the manufacturer's operating procedures.
+Ice shedding is a procedure in which the crew temporarily increases engine thrust to remove ice accumulated on the engine fan blades. The required thrust, duration and frequency depend on the aircraft and engine type, so the controller should expect that some aircraft will need to repeat it.
 
-During taxi crews shall inform ATC when ice shedding is required, either due to weather conditions or after the obligatory time interval has elapsed. Ground controller assigns ice shedding position based on the operational situation at the aerodrome. Ice shedding procedure on taxiways may only be carried out in designated locations. On a taxiway, crews may use up to 70% engine power. On the runway, the ice shedding procedure is allowed without N1 limitation but only after request to ATC expressed **before** line-up.
+When a crew reports during taxi that ice shedding is required, the Ground controller assigns an ice shedding position based on the operational situation at the aerodrome. On taxiways the procedure may only be carried out in designated locations and with up to 70% engine power. On the runway it is allowed without N1 limitation, but only if the crew requested it **before** line-up. The TWR controller should then allow for a longer runway occupancy time.
 A temporary ice shedding position may be designated only in exceptional circumstances and with ATC clearance.
 
 Designated ice shedding positions are marked on the additional map layer.

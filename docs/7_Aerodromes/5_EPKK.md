@@ -57,11 +57,11 @@ Visual approaches are prohibited at the aerodrome between 2100-0500 (2000-0400) 
 ### Datalink clearance
 
 In addition to clearances issued via radio, ATS has an option to issue ATC clearance via Datalink Departure Clearance (DCL).
-Departure Clearance Request (RCD) should be initiated:
+Departure Clearance Requests (RCD) should be accepted:
 - no earlier than **30 minutes** prior to EOBT or CTOT (if CTOT is assigned), 
 - no later than **5 minutes** prior to EOBT or CTOT (if CTOT is assigned).
 
-After initiating the datalink process, crews shall continuously monitor the frequency given in ATIS in the data exchange process in case of any changes.
+Once a crew has initiated the datalink process, they are expected to monitor the frequency given in ATIS. The controller shall use that frequency to inform the crew of any changes.
 
 ATC clearance can be issued by ATC via radio even after initiating the Departure Clearance Request (RCD) via datalink.
 
@@ -93,7 +93,7 @@ Between 2100-0500 (2000-0400) UTC* engine tests are completely prohibited at the
 De-icing of aircraft ICAO Code A, B and C is designated on stands 22 and 26-30.
 De-icing of aircraft ICAO Code D and E is possible on TWY W1.
 
-Crews requiring de-icing should report that request prior to startup or pushback clearance.
+The controller should establish whether an aircraft requires de-icing before issuing startup or pushback clearance.
 
 ### VFR traffic
 
@@ -134,7 +134,7 @@ Take-offs, landings and movement of skid-based helicopters on the movement area 
 
 Minimum RVR for departure is 350 m.
 
-Minima for landing depend on the approach type chosen by PIC. After vacating the runway, the pilot is obliged to report it to TWR controller. 
+Landing minima depend on the approach type and are determined by the PIC, not by ATC. During LVP the TWR controller shall obtain a runway vacated report from each landing aircraft.
 
 |Operation|RVR|
 |-|-|

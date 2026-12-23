@@ -10,7 +10,7 @@ slug: /eppo
 
 |ARP|Localization|Elevation|
 |-|-|-|
-|52° 25' 16'' N 016° 49' 35'' E|2.7 NM east from city centre|309 ft|
+|52° 25' 16'' N 016° 49' 35'' E|2.7 NM west from city centre|309 ft|
 
 Aerodrome category for firefighting: CAT 7 ICAO
 
@@ -49,7 +49,7 @@ The Aerodrome Controller provides information about the initial climb, which is 
 
 Poznań TWR controller does not require clearance from APP Poznań for takeoff permission (the “departure release” is not required).
 
-Unless otherwise instructed by the TWR, aircrews of all departing aircraft shall as soon as possible after departure contact POZNAŃ APP on frequency 128.925 MHz.
+Departing aircraft are expected to contact POZNAŃ APP (128.925 MHz) as soon as possible after departure without a separate instruction. If an aircraft is to remain on the TWR frequency, the TWR controller shall instruct the crew accordingly.
 
 It is not recommended to perform take-offs from RWY 10 between 2100-0500 (2000-0400) UTC*.
 
@@ -58,11 +58,11 @@ It is not recommended to perform take-offs from RWY 10 between 2100-0500 (2000-0
 ### Datalink clearance
 
 In addition to clearances issued via radio, ATS has an option to issue ATC clearance via Datalink Departure Clearance (DCL).
-Departure Clearance Request (RCD) should be initiated:
+Departure Clearance Requests (RCD) should be accepted:
 - no earlier than **30 minutes** prior to EOBT or CTOT (if CTOT is assigned), 
 - no later than **5 minutes** prior to EOBT or CTOT (if CTOT is assigned).
 
-After initiating the datalink process, crews shall continuously monitor the frequency given in ATIS in the data exchange process in case of any changes.
+Once a crew has initiated the datalink process, they are expected to monitor the frequency given in ATIS. The controller shall use that frequency to inform the crew of any changes.
 
 ATC clearance can be issued by ATC via radio even after initiating the Departure Clearance Request (RCD) via datalink.
 
@@ -70,7 +70,7 @@ ATC clearance can be issued by ATC via radio even after initiating the Departure
 
 ATC services assume each aircraft having received clearance to line up the runway to be ready for immediate take-off.
 
-Aircrews unable to comply with these requirements shall inform ATC services as soon as possible.
+If a crew reports being unable to comply, the TWR controller should adjust the departure sequence accordingly.
 
 ### Ground movement procedures
 
@@ -110,7 +110,7 @@ Code F aeroplanes shall park on APN 1 stands 18R or 20L or (if push-back procedu
 
 De-icing of Code A, B, and C aircraft is carried out on parking stands 40 and 40A. De-icing of Code A, B, C and D aircraft is carried out on the de-icing pad (stands 1A and 1B). De-icing of Code D aircraft and Code E aircraft is allowed on stands 41-42. Taxiing to stand 1B is possible via TWYs D1 and H1 or TWYs A and H1.
 
-It is advised that aircraft engines be switched off during de-icing.
+If a crew wishes to shut down the engines for de-icing, the controller should allow additional time for engine start-up before the aircraft continues taxiing.
 
 Aircraft push-back for de-icing on stands No 40 and 40A is carried out with the handling agent’s assistance. Other aircraft are pushed back for de-icing on stands No 40 and 40A with marshaller assistance.
 

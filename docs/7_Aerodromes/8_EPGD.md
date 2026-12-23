@@ -55,11 +55,11 @@ Gdańsk TWR controller does not require clearance from APP Gdańsk for takeoff p
 ### Datalink clearance
 
 In addition to clearances issued via radio, ATS has an option to issue ATC clearance via Datalink Departure Clearance (DCL).
-Departure Clearance Request (RCD) should be initiated:
+Departure Clearance Requests (RCD) should be accepted:
 - no earlier than **30 minutes** prior to EOBT or CTOT (if CTOT is assigned), 
 - no later than **5 minutes** prior to EOBT or CTOT (if CTOT is assigned).
 
-After initiating the datalink process, crews shall continuously monitor the frequency given in ATIS in the data exchange process in case of any changes.
+Once a crew has initiated the datalink process, they are expected to monitor the frequency given in ATIS. The controller shall use that frequency to inform the crew of any changes.
 
 ATC clearance can be issued by ATC via radio even after initiating the Departure Clearance Request (RCD) via datalink.
 
@@ -67,9 +67,7 @@ ATC clearance can be issued by ATC via radio even after initiating the Departure
 
 ATC will consider every aircraft at the holding point as able to commence line up and take-off roll after clearance issued with no delay.
 
-Where possible, cockpit checks and cabin readiness shall be completed before line-up and any actions requiring completion on the runway shall be minimised.
-
-If the taxi distance between the parking stand and holding position is short, it is suggested to finish the passenger cabin safety procedures demo before vacating the parking stand.
+ATC may expect crews to have completed cockpit checks and cabin preparation before line-up. An aircraft whose crew has reported not being ready should not be cleared to line up.
 
 ### Ground movement procedures
 
@@ -98,9 +96,9 @@ Stands: 5-13, 20-28  - the turning of aircraft on its own thrust is prohibited.
 
 Gdańsk Airport is equipped with a ground traffic surveillance system using mode S.
 
-Departing aircraft shall select the assigned code (squawk) and activate Mode S before commencing push-back at the latest or, when push-back is not necessary, before commencing taxi. TCAS shall not be activated before obtaining a line-up clearance.
+Controllers should expect departing aircraft to have the assigned code (squawk) set and Mode S active before push-back or, when push-back is not necessary, before taxi. If the aircraft is not correctly displayed by then, the controller should instruct the crew to check the transponder. TCAS is not expected to be active before line-up clearance is issued.
 
-The transponder of a landing aircraft shall be turned on until the aircraft stops at the parking position. TCAS shall be deactivated immediately upon vacating the RWY.
+Landing aircraft should remain visible to the system until they stop at the parking position. If the track is lost earlier, the controller should ask the crew to keep the transponder on. TCAS is expected to be switched off once the aircraft has vacated the RWY.
 
 ### Aircraft DE-ICING
 

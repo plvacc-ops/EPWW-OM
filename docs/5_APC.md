@@ -68,8 +68,8 @@ Horizontal separation: 5 NM
 
 Vertical separation:
 
-- below FL280: 1000 ft
-- above FL280: 2000 ft*
+- below FL285: 1000 ft
+- above FL285: 2000 ft*
   
 \* except for RVSM airspace, mentioned in [this section](./airspace).
 

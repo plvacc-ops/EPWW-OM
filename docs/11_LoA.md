@@ -405,7 +405,7 @@ For successive traffic on the same route and at the same flight level, the trans
 
 **General information**
 
-LoA signed between on
+LoA signed between Polish VACC and VACC-CZ on 3 September 2026
 
 Areas of responsibility:
 - Warszawa FIR [GND-FL660]
