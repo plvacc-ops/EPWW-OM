@@ -43,9 +43,9 @@ The minimum meteorological conditions for conducting VFR flights in MTMA are:
 |below FL100 <br/> above 3000 ft|5 km|300 m/1000 ft|1500 m|not required|
 |below 3000 ft|5 km|N/A|N/A|required|
 
-- during night
+- during night:
 
-|Flight level|Visibility|Horizontal distance from clouds|Vertical distance from clouds|Clouds ceiling|
+|Flight level|Visibility|Horizontal distance from clouds|Vertical distance from clouds|Cloud ceiling|
 |-|-|-|-|-|
 |above FL100|8 km|300 m/1000 ft|1500 m|1500 ft|
 |below FL100 <br/> above 3000 ft|5 km|300 m/1000 ft|1500 m|1500 ft|
@@ -55,7 +55,7 @@ The minimum meteorological conditions for conducting VFR flights in MTMA are:
 
 The minimum meteorological conditions for conducting VFR flights in MCTR are:
 
-|Time of day|Aircraft type|Aircraft ownership|Visibility|Clouds ceiling|
+|Time of day|Aircraft type|Aircraft ownership|Visibility|Cloud ceiling|
 |-|-|-|-|-|
 |day|airplane|civil|1500 m|180 m/600 ft|
 |day|airplane|military|2000 m|150 m/500 ft|
@@ -106,7 +106,7 @@ If the overhead pattern cannot be executed or for separation from other air traf
 
 |Full name|ARP|Localization|Elevation|
 |-|-|-|-|
-|Deblin Military Airport|51°33'04''N 021°53'31''E|1.2 NM from Deblin city|394 ft|
+|Dęblin Military Airport|51°33'04''N 021°53'31''E|1.2 NM from Dęblin city|394 ft|
 
 **Aerodrome control service positions**
 
@@ -182,7 +182,7 @@ As a standard, all maneuvers in the CLOSED PATTERN should be performed northward
 
 Taxi instructions for landing aircraft are issued not to a specific stand but to the apron.
 
-Departures and arrivals of helicopters can be performed on helipad between taxiways A and F.
+Departures and arrivals of helicopters can be performed on the helipad between taxiways A and F.
 
 **VFR traffic**
 

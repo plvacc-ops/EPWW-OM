@@ -103,7 +103,7 @@ TWR Łódź provides procedural control for Łódź/Lublinek Airport [EPLL].
 
 The TMA EPLL Sector E, along with CTA03 (5500 ft – FL95), may be delegated to the APP Warszawa controller, where APP WAW provides radar control.
 
-When traffic is transfered to TWR Łódź, radar service must be terminated.
+When traffic is transferred to TWR Łódź, radar service must be terminated.
 
 **TMA entry and exit altitudes**
 
@@ -121,7 +121,7 @@ TWR Radom provides procedural control for Warszawa-Radom Airport [EPRA].
 
 The TMA Radom airspace within CTA08 (FL95 – FL115) is delegated to the APP Warszawa controller, where APP WAW provides radar control.
 
-When traffic is transfered to TWR Radom, radar service must be terminated.
+When traffic is transferred to TWR Radom, radar service must be terminated.
 
 **TMA exit altitudes**
 
@@ -145,7 +145,7 @@ TWR Radom transfers aircraft to the area of responsibility of ACC Warszawa/APP W
 | **IFRAL** | 100 |
 | **VADOL** | 140 / 120* |
 
-\* applies when aircraft is transfered from TWR Lublin to TWR Radom
+\* applies when aircraft is transferred from TWR Lublin to TWR Radom
 
 ### TMA Kraków (FL245/FL285)
 
@@ -181,11 +181,11 @@ These arriving aircraft are handed over directly to APP Kraków for communicatio
 
 TWR Rzeszów provides procedural control for Rzeszów/Jasionka Airport [EPRZ].
 
-The CTA09 (up to FL145) airspace, is delegated to the APP Kraków controller, where APP KRK provides radar control.
+The CTA09 (up to FL145) airspace is delegated to the APP Kraków controller, where APP KRK provides radar control.
 
 If TWR Rzeszów is online and APP Kraków is offline, ACC Warszawa controller does not provide radar control in CTA09 (as top-down rule). TWR Rzeszów provides procedural control service in TMA Rzeszów.
 
-When traffic is transfered to TWR Rzeszów, radar service must be terminated.
+When traffic is transferred to TWR Rzeszów, radar service must be terminated.
 
 Traffic transferred to TWR Rzeszów must be procedurally separated.
 
@@ -225,7 +225,7 @@ TWR Bydgoszcz provides procedural control for Bydgoszcz Airport [EPBY].
 
 Bydgoszcz Airport has published STAR and RNAV STAR arrival procedures.
 
-When traffic is transfered to TWR Bydgoszcz, radar service must be terminated.
+When traffic is transferred to TWR Bydgoszcz, radar service must be terminated.
 
 Traffic transferred to TWR Bydgoszcz must be procedurally separated.
 
@@ -291,7 +291,7 @@ TWR Lublin provides procedural control for Lublin Airport [EPLB].
 
 Lublin Airport has published STAR and RNAV STAR arrival procedures.
 
-When traffic is transfered to TWR Lublin, radar service must be terminated.
+When traffic is transferred to TWR Lublin, radar service must be terminated.
 
 Traffic transferred to TWR Lublin must be procedurally separated.
 
@@ -307,7 +307,7 @@ Traffic transferred to TWR Lublin must be procedurally separated.
 
 TWR Szczecin provides procedural control for Szczecin/Goleniów Airport [EPSC].
 
-When traffic is transfered to TWR Szczecin, radar service must be terminated.
+When traffic is transferred to TWR Szczecin, radar service must be terminated.
 
 Traffic transferred to TWR Szczecin must be procedurally separated.
 
@@ -325,7 +325,7 @@ Traffic transferred to TWR Szczecin must be procedurally separated.
 
 TWR Mazury provides procedural control for Olsztyn/Mazury Airport [EPSY].
 
-When traffic is transfered to TWR Mazury, radar service must be terminated.
+When traffic is transferred to TWR Mazury, radar service must be terminated.
 
 Traffic transferred to TWR Mazury must be procedurally separated.
 
@@ -357,11 +357,11 @@ Transfer of communications shall take place not later than 20 NM before the AoR 
 
 The transferring ATS unit shall make an approval request to the receiving ATS unit about which frequency to be used before the transfer of communications for aircraft that are not equipped with 8.33 kHz spacing capability.
 
-Transfer of radar control may be effected after prior verbal coordination provided the minimum distance between the aircraft does not fall below 5 NM.”
+Transfer of radar control may be effected after prior verbal coordination provided the minimum distance between the aircraft does not fall below 5 NM.
 
 Transfer of radar control may be effected without prior verbal coordination provided the minimum distance between successive aircraft about to be transferred is 10 NM and constant or increasing.
 
-When using mach-number speed control, pilots concerned shall be instructed to report their assigned mach-number to the accepting ATS unit upon initial contact.
+When using Mach number speed control, pilots concerned shall be instructed to report their assigned Mach number to the accepting ATS unit upon initial contact.
 
 ## Bremen FIR
 
@@ -381,9 +381,9 @@ See: Original document available in [CoreVACC](https://cv.plvacc.pl)
 
 For successive traffic on the same route and at the same flight level, the transferring controller shall establish lateral separation of 10 NM or more, remaining constant or increasing. Otherwise, vertical separation shall be established (successive descending traffic on higher levels, successive climbing traffic on lower levels).
 
-EDDB traffic handoff from Warszawa Radar to Bremen Radar shall take place at least 20 nm before sector boundary. Bremen Radar is responsible for clearance of Transition. Warszawa Radar shall ask Bremen Radar which runway is active in EDDB. Bremen Radar shall inform Warszawa Radar in case of a runway change in EDDB.
+EDDB traffic handoff from Warszawa Radar to Bremen Radar shall take place at least 20 NM before sector boundary. Bremen Radar is responsible for clearance of Transition. Warszawa Radar shall ask Bremen Radar which runway is active in EDDB. Bremen Radar shall inform Warszawa Radar in case of a runway change in EDDB.
 
-## Munchen FIR
+## Muenchen FIR
 
 **General information**
 
@@ -391,7 +391,7 @@ LoA signed between Polish VACC and VATSIM Germany on 19 February 2026
 
 Areas of responsibility:
 - Warszawa FIR [GND-FL660]
-- Meunchen FIR [GND-FL660]
+- Muenchen FIR [GND-FL660]
 
 **Sectorization**
 
@@ -423,9 +423,9 @@ Transfer of Control takes place at the Area of Responsibility boundary. A minimu
 
 Transfer of Radar Identification shall take place without prior coordination provided that the minimum distance between two successive flights on the same route and flight level to be transferred is at least 10 NM and constant or increasing.
 
-Hand-off without prior coordination shall be initiated by the releasing ATS unit no later than 2 minutes before the Area of responsibility boundary. Transfer of Radar Identification (Hand-off) shall be accepted by receiving unit only after a successful Transfer of Communications.
+Hand-off without prior coordination shall be initiated by the releasing ATS unit no later than 2 minutes before the Area of Responsibility boundary. Transfer of Radar Identification (Hand-off) shall be accepted by receiving unit only after a successful Transfer of Communications.
 
-Any direct routing which deviates from the flight planned route of the flight to be transferred is indicated in the EuroScope and has been coordinated between the transferring and accepting ATS stations (either by chat or by COPN/COPX tools).
+Any direct routing which deviates from the flight planned route of the flight to be transferred is indicated in EuroScope and has been coordinated between the transferring and accepting ATS stations (either by chat or by COPN/COPX tools).
 
 Any assigned speed or heading has been coordinated between the transferring and accepting ATS stations by chat.
 
@@ -451,13 +451,13 @@ See: Original document available in [CoreVACC](https://cv.plvacc.pl)
 
 **Transfer of control**
 
-Any of non-standard arrivals such as NON-RNAVs etc. should be coordinated manually.
+Any non-standard arrivals, such as non-RNAV, etc., should be coordinated manually.
 
-Transfer of radar control without the systematic use of bidirectional speech facilities may be affected provided the horizontal distance between the aircraft involved is not less than 10 NM within 5 minutes flying time after passing the transfer of control point unless vertical separation exists.
+Transfer of radar control without the systematic use of bidirectional speech facilities may be effected provided the horizontal distance between the aircraft involved is not less than 10 NM within 5 minutes flying time after passing the transfer of control point unless vertical separation exists.
 
 Transfer of Control shall take place at the AoR boundary. 
 
-If the downstream sector in Euro- Scope is set to. break, the procedure of hand-off procedure is suspended, and transfer of communication can ONLY take place after the downstream sector has assumed the flight via the appropriate function of the radar client.
+If the downstream sector in EuroScope is set to “break”, the hand-off procedure is suspended, and transfer of communication can ONLY take place after the downstream sector has assumed the flight via the appropriate function of the radar client.
 
 ## Lviv FIR
 

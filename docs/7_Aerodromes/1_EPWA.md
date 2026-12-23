@@ -8,11 +8,9 @@ slug: /epwa
 
 ## Aerodrome general information
 
-## Aerodrome general information
-
 | ARP                            | Localization                     | Elevation |
 | ------------------------------ | -------------------------------- | --------- |
-| 52° 09' 57'' N 020° 58' 02'’ E | 4.3 NM south-west of city centre | 362 ft    |
+| 52° 09' 57'' N 020° 58' 02'' E | 4.3 NM south-west of city centre | 362 ft    |
 
 Aerodrome category for firefighting: CAT 9 ICAO
 
@@ -72,9 +70,9 @@ Information about it does not have to be issued with departure clearance, but it
 
 Okęcie TWR controller does not require a release from APP Warszawa for departing aircraft.
 
-Runway 11 and 33, which are mostly used for arrivals, are equipped with rapid exit taxiways (S1, S2, S3, N1, N2, N3). They have been created to reduce runway occupancy time and traffic vacating via rapid exit taxiway should have priority in further taxi instructions to not block the taxiway for another traffic.
+Runways 11 and 33, which are mostly used for arrivals, are equipped with rapid exit taxiways (S1, S2, S3, N1, N2, N3). They have been created to reduce runway occupancy time and traffic vacating via rapid exit taxiway should have priority in further taxi instructions to not block the taxiway for other traffic.
 
-If conditions are met, runway reduced separation minima (RRSM) should be applied.
+If conditions are met, reduced runway separation minima (RRSM) should be applied.
 
 Departures and arrivals of helicopters can be performed from intersection of taxiway D and S3 with runway 33 or intersection of taxiway D with runway 11.
 
@@ -95,7 +93,7 @@ The TWR controller is responsible for maintaining the conditions described above
 ### Datalink clearance
 
 In addition to clearances issued via radio, ATS has an option to issue ATC clearance via Datalink Departure Clearance (DCL).
-Departure Clearance Request (RCD) should be initiated: no earlier than **30 minutes** prior to EOBT or CTOT (if CTOT is assigned).
+Departure Clearance Request (RCD) should be initiated no earlier than **30 minutes** prior to EOBT or CTOT (if CTOT is assigned).
 
 ### Minimum runway occupancy time
 
@@ -126,7 +124,7 @@ Delivery controller may, after coordination with Ground controller, issue a star
 - 31 - 42,
 - 71 - 74,
 - 101 - 105,
--  701 - 707.
+- 701 - 707.
 
 Jetway stands are assigned according to flight origin airport and are divided into three groups:
 - flights from the Schengen Zone - stands 1-3 and 17-24,
@@ -135,7 +133,7 @@ Jetway stands are assigned according to flight origin airport and are divided in
 
 Low-cost airline flights and small aircraft should not be parked at jetway stands.
 
-General Aviation traffic should be parked at Apron 1 or Apron 11 (unless pilot request another
+General Aviation traffic should be parked at Apron 1 or Apron 11 (unless the pilot requests another
 stand).
 
 Entry to stands on Apron 5A, 5B and 7A should be performed from TWY M, facing to TWY A.
@@ -158,7 +156,7 @@ When stand 7A is used, STD 7 and 8 are not available.
 
 Taxiways ZO (Zulu Orange) and ZB (Zulu Blue) allow simultaneous taxi in opposite directions of two aircraft with wingspan less than 36 meters.
 
-Taxiway UO (Uniform Orange) allow taxi into stands 3A, 5A and 7A for ACFT with wingspan up to 61 m.
+Taxiway UO (Uniform Orange) allows taxi into stands 3A, 5A and 7A for ACFT with wingspan up to 61 m.
 
 **During aircraft taxiing on TWY Z - TWY Z Orange and TWY Z Blue are closed for taxiing of other aircraft.**
 
@@ -198,9 +196,9 @@ The transponder of a landing aircraft shall be turned on until the aircraft stop
 
 ### Aircraft DE-ICING
 
-The de-icing time shall not be taken into consideration when the TOBT is defined. They are, however, considered in the TSAT calculation based on the request for de-icing. Due to the influence of de-icing on sequencing, it is highly recommended to request de-icing before the TSAT is issued (40 minutes before TOBT).
+The de-icing time shall not be taken into consideration when the TOBT is defined. It is, however, considered in the TSAT calculation based on the request for de-icing. Due to the influence of de-icing on sequencing, it is highly recommended to request de-icing before the TSAT is issued (40 minutes before TOBT).
 
-De-icing of ACFT allowed only on aprons 7A, 10 (stands 55L, 55, 55R) and 13.
+De-icing of ACFT is allowed only on aprons 7A, 10 (stands 55L, 55, 55R) and 13.
 
 Aircraft shall report the necessity for de-icing when requesting ATC clearance to OKĘCIE DELIVERY – FREQ 121.605 MHz.
 
@@ -211,10 +209,10 @@ De-icing position will be assigned depending on air traffic flow and ACFT type, 
 
 Aircraft engine ice shedding is a procedure used to remove ice accumulated on engine fan blades and other inlet components during operation in icing conditions. It typically involves temporarily increasing engine thrust to a specified level, allowing centrifugal forces and airflow to dislodge accumulated ice. The procedure helps prevent excessive engine vibration, performance degradation and potential engine damage. The required thrust setting, duration and frequency are aircraft- and engine-specific and are defined by the manufacturer's operating procedures.
 
-During taxi crews shall inform ATC when ice shedding is required, either due to weather conditions or after the obligatory time interval has elapsed. Ground controller  assigns ice shedding position based on the operational situation at the aerodrome. Ice shedding procedure on taxiways may only be carried out in designated locations. On a taxiway, crews may use up to 70% engine power. On the runway, the ice shedding procedure is allowed without N1 limitation but only after request to ATC expressed **before** line-up.
+During taxi crews shall inform ATC when ice shedding is required, either due to weather conditions or after the obligatory time interval has elapsed. Ground controller assigns ice shedding position based on the operational situation at the aerodrome. Ice shedding procedure on taxiways may only be carried out in designated locations. On a taxiway, crews may use up to 70% engine power. On the runway, the ice shedding procedure is allowed without N1 limitation but only after request to ATC expressed **before** line-up.
 A temporary ice shedding position may be designated only in exceptional circumstances and with ATC clearance.
 
-Designated ice shedding positions are been marked on the additional map layer.
+Designated ice shedding positions are marked on the additional map layer.
 
 
 ### VFR traffic
@@ -234,7 +232,7 @@ At EPWA radar service is provided for airborne traffic. Traffic is controlled ac
 
 ### Low Visibility Procedures (LVP)
 
-LVP operations will be commenced when any of the RVR falls below 550 m and/or the cloud ceiling falls below 200 ft. LVP will be terminated when all of the RVR increase over 550 m and the cloud ceiling reaches 200 ft or more and a continuing improvement is anticipated. Pilots are informed about LVP being in operation via ATIS or by radio, with use of following
+LVP operations will be commenced when any of the RVR values falls below 550 m and/or the cloud ceiling falls below 200 ft. LVP will be terminated when all of the RVR values increase over 550 m and the cloud ceiling reaches 200 ft or more and a continuing improvement is anticipated. Pilots are informed about LVP being in operation via ATIS or by radio, using the following
 phraseology: *“Low visibility procedures in operation.”*
 
 | Phase       | RVR     | Cloud ceiling or VV |
@@ -248,7 +246,7 @@ phraseology: *“Low visibility procedures in operation.”*
 :::caution
 In accordance with NOTAM A2490/26, effective from **28 Sep 2026** to **30 Dec 2026**:
 - LVP operations will be commenced when any of the RVR TDZ falls below 800 m and/or RVR falls below 550 m and/or the cloud ceiling falls to or below 300 ft.
-- LVP will be terminated when RVR TDZ ARR RWY increase to 800 m or more and/or all of the RVR increase to 550 m or more and the cloud ceiling reaches 300 ft or more and a continuing improvement is anticipated.
+- LVP will be terminated when RVR TDZ ARR RWY increase to 800 m or more and/or all of the RVR values increase to 550 m or more and the cloud ceiling reaches 300 ft or more and a continuing improvement is anticipated.
 :::
 
 Departing aircraft may line up:
@@ -259,7 +257,7 @@ Departing aircraft may line up:
 
 During LVP some taxiways cannot be used by arriving traffic:
 - **RWY 11**: TWYs A4, A5, D3, E3;
-- **RWY 33**: TWY D3, O1.
+- **RWY 33**: TWYs D3, O1.
 
 During LVP, take-offs are permitted from all runways, whereas landings are permitted on RWY 11 and RWY 33 only.
 

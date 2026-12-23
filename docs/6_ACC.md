@@ -24,9 +24,9 @@ slug: /acc
 |F L|EPWW_F_CTR|124.275|SFIR (TCJRE)|EPWW_S_CTR|123.625|
 |FG LM|EPWW_FG_CTR|124.925||||
 
-**Sector ownership and topdown coverage**
+**Sector ownership and top-down coverage**
 
-Detailed sectors ownerships and topdown coverage available at (https://plvacc.pl/acc-sectors), or in [appendix](./category/appendix-1-acc-operations-manual) to this manual.
+Detailed sector ownerships and top-down coverage are available at (https://plvacc.pl/acc-sectors), or in [appendix](./category/appendix-1-acc-operations-manual) to this manual.
 
 **CPDLC**
 
@@ -63,7 +63,7 @@ The rules for initiating silent coordination described in [Approach Control Serv
 
 :::warning
 
-This is a temporary procedure that is subject to change in the future
+This is a temporary procedure that is subject to change in the future.
 
 :::
 
@@ -77,7 +77,7 @@ Unless otherwise coordinated, the transfer of control and communication includes
 
 #### Arrivals to FIR EPWW
 
-Arriving traffic shall be transferred to the elementary sector, in which the destination aerodrome is located, shall be made at the highest available level of that elementary sector.
+Arriving traffic shall be transferred to the elementary sector in which the destination aerodrome is located, at the highest available level of that elementary sector.
 
 ### Shortcut coordination
 
@@ -96,7 +96,7 @@ ACC Warszawa issues a STAR clearance when one of the following conditions is met
 - next controller requested direct flight to a point on a STAR,
 - next controller requested to relay STAR clearance.
 
-## Airspace delagation
+## Airspace delegation
 
 **CTA01 and CTA02 to APP Warszawa**
 
@@ -150,7 +150,7 @@ In order to reduce the number of coordinations for air traffic in AWYs, a separa
 
 In order to reduce the number of coordinations for air traffic in AWY P96, a separate area has been established within FIR Warszawa. This designated airspace is delegated to ACC Praha, in which case ACC Praha will be the authority responsible for air traffic control and the provision of flight information services in this area.
 
-**S of KLODZKO to FI LKAA**
+**S of KLODZKO to FIR LKAA**
 
 ![Klodzko](/assets/ACC_Klodzko.jpg)
 

@@ -10,7 +10,7 @@ slug: /krakow
 
 The Kraków TMA is a Class C airspace extending up to FL285. APP Kraków provides radar air traffic control for aircraft arriving and departing from the following airports: Kraków/Balice [EPKK] and Katowice/Pyrzowice [EPKT].
 
-TMA is divided into Upper and Lower sectors. UTMA Krakow is divided into three sectors: Sector A [FL95-FL245], Sector B [FL245-FL285] and Sector C [FL145-FL285].
+TMA is divided into Upper and Lower sectors. UTMA Kraków is divided into three sectors: Sector A [FL95-FL245], Sector B [FL245-FL285] and Sector C [FL145-FL285].
 
 ![KKTMA](/assets/TMA_Krakow_sectors.jpg)
 
@@ -60,7 +60,7 @@ In each of above stated configuration **AKRZ** position can be opened.
 
 **Collaboration between APP and APP E for arrivals:**
 - aircraft arriving at EPKT or EPKK and crossing the boundary of responsibility between the APP and APP E sectors will be descended to 5000 ft AMSL in the downwind position of the respective airport and then handed over to the DIR controller for the appropriate airport.
-- aircraft arriving to EPWR and EPRZ are cleared to descent to FL250
+- aircraft arriving to EPWR and EPRZ are cleared to descend to FL250,
 - other aircraft are cleared to descend to FL150 and handed over to the collaborating controller (APP E → APP or APP → APP E).
 
 |EPKK DEP RWY|SID|Initial Climb|Sector order|
@@ -79,7 +79,7 @@ In each of above stated configuration **AKRZ** position can be opened.
 |26|NAVUR, KURON|FL100|AKK -> AKKE|
 |26|LUMVE, OMFOL, ADADO, TUSIN, BABKO|---|AKK|
 
-The furthest points to which the APP Krakow controller can allow direct flight without coordination with the AKKT/AKKK controller in the case of arrivals are:
+The furthest points to which the APP Kraków controller can allow direct flight without coordination with the AKKT/AKKK controller in the case of arrivals are:
 
 |ARR RWY|AKK -> AKKK/AKKT|AKKE -> AKKK/AKKT|
 |-|-|-|
@@ -154,7 +154,7 @@ APP Kraków controller may also authorize descent directly through ACC Warszawa 
 
 Kraków APP controller provides radar service in CTA09 (TMA Rzeszów) to improve the quality of ATC services for traffic departing and arriving from/to EPRZ.
 
-Departure instructions should be coordinated with APP controller by TWR Rzeszów controller, and departing traffic should be transferred to APP controller immediately after departure. Arriving traffic are transfered to TWR controller once established on final approach.
+Departure instructions should be coordinated with APP controller by TWR Rzeszów controller, and departing traffic should be transferred to APP controller immediately after departure. Arriving traffic is transferred to TWR controller once established on final approach.
 
 ### APP Warszawa
 

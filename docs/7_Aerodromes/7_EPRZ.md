@@ -8,8 +8,6 @@ slug: /eprz
 
 ## Aerodrome general information
 
-## Aerodrome general information
-
 |ARP|Localization|Elevation|
 |-|-|-|
 |50° 06' 36'' N 022° 01' 08'' E|9 NM from city centre|693 ft|
@@ -52,9 +50,9 @@ Aerodrome category for firefighting: CAT 7 ICAO
 
 ## Local aerodrome regulations
 
-The Ground controller determines the departure procedure for the selected aircraft with adjacent controller providing service in TMA controller each time.
+The Ground controller determines the departure procedure for the selected aircraft with the adjacent controller providing service in the TMA each time.
 
-The Ground/Tower Controller provides information about the initial climb, which is 6000 ft. Information is provided only when APP Krakow is online. When APP is offline, initial climb shall be coordinated with TWR for each departing traffic.
+The Ground/Tower Controller provides information about the initial climb, which is 6000 ft. Information is provided only when APP Kraków is online. When APP is offline, initial climb shall be coordinated with TWR for each departing traffic.
 
 ### Datalink clearance
 
@@ -63,7 +61,7 @@ Departure Clearance Request (RCD) should be initiated:
 - no earlier than **30 minutes** prior to EOBT or CTOT (if CTOT is assigned), 
 - no later than **5 minutes** prior to EOBT or CTOT (if CTOT is assigned).
 
-After initiating the datalink process, cews shall continously monitor frequency given in ATIS in the data exchange process in case of any changes.
+After initiating the datalink process, crews shall continuously monitor the frequency given in ATIS in the data exchange process in case of any changes.
 
 ATC clearance can be issued by ATC via radio even after initiating the Departure Clearance Request (RCD) via datalink.
 
@@ -74,24 +72,25 @@ ATC will consider every aircraft at the holding point as able to commence line u
 If the taxi distance between the parking stand and holding position is short, it is suggested to finish the passenger cabin safety procedures demo before vacating the parking stand.
 
 Flight crews should be prepared and ready to accept intersection take-off:
+
 |RWY|LIGHT|MEDIUM TURBOPROP|
 |-|-|-|
 |09|C1 / D1|C1|
 |27|C1 / D1|D1|
 
-Crews unable to accept the reduced take-off intersection, shall inform ATC not later then before startup.
+Crews unable to accept the reduced take-off intersection shall inform ATC no later than before startup.
 
 Unless otherwise specified by ATC, arriving crews should vacate the RWY as soon as possible, via the nearest TWY.
 
 ### Ground movement procedures
 
-Taxiing via TWY G and Z between 30 minutes after sunset to 30 minutes before sunrise available only with the FOLLOW ME assistance.
+Taxiing via TWY G and Z between 30 minutes after sunset to 30 minutes before sunrise is available only with the FOLLOW ME assistance.
 
 ### Aircraft DE-ICING
 
 De-icing is performed on APR 3 (STD 7).
 
-Crews should inform ATC about requrement for de-icing, not later then before startup.
+Crews should inform ATC about the requirement for de-icing no later than before startup.
 
 ### VFR traffic
 
@@ -109,13 +108,13 @@ At EPRZ radar service is provided for airborne traffic. Traffic is controlled ac
 
 ### Low Visibility Procedures (LVP)
 
-LVP operations will be commenced when any of the RVR falls below 550 m and/or the cloud ceiling falls below 200 ft.
+LVP operations will be commenced when any of the RVR values falls below 550 m and/or the cloud ceiling falls below 200 ft.
 
-Pilots are informed about LVP being in operation via ATIS or by radio, with use of following phraseology: *“Low visibility procedures in operation. CAT II in operation”*.
+Pilots are informed about LVP being in operation via ATIS or by radio, using the following phraseology: *“Low visibility procedures in operation. CAT II in operation”*.
 
-If weather conditions does not allow CAT II approaches the following phraseology should be used instead: *“Low visibility procedures in operation. CAT II not available”*.
+If weather conditions do not allow CAT II approaches the following phraseology should be used instead: *“Low visibility procedures in operation. CAT II not available”*.
 
-LVP will be terminated when all of the RVR increase over 600 m and the cloud ceiling reaches 200 ft or more and a continuing improvement is anticipated.
+LVP will be terminated when all of the RVR values increase over 600 m and the cloud ceiling reaches 200 ft or more and a continuing improvement is anticipated.
 
 |Phase|RVR|Cloud ceiling or VV|
 |-|-|-|
@@ -125,7 +124,7 @@ LVP will be terminated when all of the RVR increase over 600 m and the cloud cei
 
 *continuing improvement is anticipated
 
-During LVP for departure and landing only runway 27 should be used. Runway 09 can be used for departure on pilot request. After landing runway should be vacated via taxiway B and reported to ATC.
+During LVP for departure and landing only runway 27 should be used. Runway 09 can be used for departure at pilot request. After landing runway should be vacated via taxiway B and reported to ATC.
 
 Minimum RVR for departure is 350 m.
 

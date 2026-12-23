@@ -8,11 +8,9 @@ slug: /eppo
 
 ## Aerodrome general information
 
-## Aerodrome general information
-
 |ARP|Localization|Elevation|
 |-|-|-|
-|52° 25' 16'' N 016° 49' 35'’ E|2.7 NM east from city centre|309 ft|
+|52° 25' 16'' N 016° 49' 35'' E|2.7 NM east from city centre|309 ft|
 
 Aerodrome category for firefighting: CAT 7 ICAO
 
@@ -53,18 +51,18 @@ Poznań TWR controller does not require clearance from APP Poznań for takeoff p
 
 Unless otherwise instructed by the TWR, aircrews of all departing aircraft shall as soon as possible after departure contact POZNAŃ APP on frequency 128.925 MHz.
 
-It is not recommended to perform take-offs from RWY 10 between 2100-0500 (2000-0400) UTC*
+It is not recommended to perform take-offs from RWY 10 between 2100-0500 (2000-0400) UTC*.
 
-*times indicated in parentheses refer to the central european summer time.
+*times indicated in parentheses refer to the Central European Summer time.
 
 ### Datalink clearance
 
-In addition to clearances issued via radio, ATS has an option to issue ATC clearance via Dalatink Departure Clearance (DCL).
+In addition to clearances issued via radio, ATS has an option to issue ATC clearance via Datalink Departure Clearance (DCL).
 Departure Clearance Request (RCD) should be initiated:
 - no earlier than **30 minutes** prior to EOBT or CTOT (if CTOT is assigned), 
 - no later than **5 minutes** prior to EOBT or CTOT (if CTOT is assigned).
 
-After initiating the datalink process, cews shall continously monitor frequency given in ATIS in the data exchange process in case of any changes.
+After initiating the datalink process, crews shall continuously monitor the frequency given in ATIS in the data exchange process in case of any changes.
 
 ATC clearance can be issued by ATC via radio even after initiating the Departure Clearance Request (RCD) via datalink.
 
@@ -76,7 +74,7 @@ Aircrews unable to comply with these requirements shall inform ATC services as s
 
 ### Ground movement procedures
 
-Delivery controller may, after coordination with Ground controller, issue a startup clearancefor aircraft on stands at Apron 1 and Apron 3 North.
+Delivery controller may, after coordination with Ground controller, issue a startup clearance for aircraft on stands at Apron 1 and Apron 3 North.
 
 Runway 10/28 is equipped with rapid-exit taxiways, for runway 10: TWY R;
 for runway 28: TWY S. The crew should be given an instruction to, if possible, vacate runway via the rapid-exit taxiway.
@@ -100,7 +98,7 @@ Code F aeroplanes shall park on APN 1 stands 18R or 20L or (if push-back procedu
 |TWY|RESTRICTION|REMARKS|
 |-|-|-|
 |F|36 m|Code C acft shall taxi with FOLLOW ME assistance|
-|D2|52 m|between TWY B and TWY S hej|
+|D2|52 m|between TWY B and TWY S|
 |H1, H2|52 m|NIL|
 |N1|36 m|NIL|
 |R|52 m|one-way rapid exit TWY from RWY|
@@ -120,22 +118,22 @@ Aircraft push-back for de-icing on stands No 40 and 40A is carried out with the 
 
 Flights shall take place according to the published VFR routes. Shortcuts, other than published, should not be used for flight planning.
 
-Constant (cruising) altitude and pattern altitude for VFR flights in CTR EPPO is **1500 ft**. It is caused by dense buildings and high obstacles surrounding the airport. Flights shall not take place below that altitude. Flight above that altitude require coordination with APP or ACC controller (if online).
+Constant (cruising) altitude and pattern altitude for VFR flights in CTR EPPO is **1500 ft**. It is caused by dense buildings and high obstacles surrounding the airport. Flights shall not take place below that altitude. Flights above that altitude require coordination with APP or ACC controller (if online).
 
 Descent below 1500 ft is permitted only in close vicinity of the airport, during published holding procedures over VFR reporting points, approaches and runway operations.
 
 During high traffic load, aircraft in VFR flight may be instructed to hold as published in the holding areas:
-— **NORTH** holding area is located between waypoints **GOLF** and **HOTEL**.
-— **SOUTH** holding area is located between waypoints **INDIA** and **FOXTROT**.
+- **NORTH** holding area is located between waypoints **GOLF** and **HOTEL**.
+- **SOUTH** holding area is located between waypoints **INDIA** and **FOXTROT**.
 
 At EPPO radar service is provided for airborne traffic. Traffic is controlled according to PANS-ATM 4444 Chapter 8.
 
 ### Low Visibility Procedures (LVP)
 
-LVP operations will be commenced when any of the RVR falls below 550 m and/or the cloud ceiling falls below 200 ft.
-Pilots are informed about LVP being in operation via ATIS or by radio, with use of following phraseology: *“Low visibility procedures in operation”*.
+LVP operations will be commenced when any of the RVR values falls below 550 m and/or the cloud ceiling falls below 200 ft.
+Pilots are informed about LVP being in operation via ATIS or by radio, using the following phraseology: *“Low visibility procedures in operation”*.
 
-LVP will be terminated when all of the RVR increase over 600 m and the cloud ceiling reaches 200 ft or more and a continuing improvement is anticipated.
+LVP will be terminated when all of the RVR values increase over 600 m and the cloud ceiling reaches 200 ft or more and a continuing improvement is anticipated.
 
 |Phase|RVR|Cloud ceiling or VV|
 |-|-|-|
@@ -145,7 +143,7 @@ LVP will be terminated when all of the RVR increase over 600 m and the cloud cei
 
 *continuing improvement is anticipated
 
-During LVP number of aircraft remaining simultaneously in the maneuvering area within RWY and TWY area between **CAT II stop bars** at **TWY B, H1, G and CAT I/CAT II stop bar at TWY N1** is limited to **one**.
+During LVP the number of aircraft remaining simultaneously in the maneuvering area within RWY and TWY area between **CAT II stop bars** at **TWY B, H1, G and CAT I/CAT II stop bar at TWY N1** is limited to **one**.
 
 During LVP code F ACFT operations are prohibited.
 

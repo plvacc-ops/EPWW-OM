@@ -8,11 +8,9 @@ slug: /epra
 
 ## Aerodrome general information
 
-## Aerodrome general information
-
 |ARP|Localization|Elevation|
 |-|-|-|
-|51° 23' 20'' N 021° 12' 42'’ E|2.2 NM northeast from Radom city centre|625 ft|
+|51° 23' 20'' N 021° 12' 42'' E|2.2 NM northeast from Radom city centre|625 ft|
 
 Aerodrome category for firefighting: CAT 7 ICAO
 
@@ -56,10 +54,10 @@ Datalink clearances at the Radom airport are **not available**.
 
 ### Ground movement procedures
 
-EPRA_M_GND is responsible for military part of the aerodrome maneuvering area during civil
-tower work. The rest of maneuvering area (civil) is controlled by EPRA_TWR.
+EPRA_M_GND is responsible for the military part of the aerodrome maneuvering area during civil
+tower work. The rest of the maneuvering area (civil) is controlled by EPRA_TWR.
 
-Civil part of maneuvering area contains of:
+The civil part of the maneuvering area consists of:
 - taxiways: A, A1, A4, B, D, E;
 - runway 07-25.
 
@@ -70,7 +68,7 @@ Civil part of maneuvering area contains of:
 
 ### VFR traffic
 
-VFR traffic passing through CTR/MCTR Radom or performing aerodrome traffic circuits should fly at altitude not exceeding ***3000 ft** AMSL.
+VFR traffic passing through CTR/MCTR Radom or performing aerodrome traffic circuits should fly at an altitude not exceeding **3000 ft** AMSL.
 
 In case of high air traffic intensity, an aircraft performing a VFR flight may receive, if necessary,
 a holding instruction over the following points:

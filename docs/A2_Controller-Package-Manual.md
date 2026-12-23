@@ -6,7 +6,7 @@ slug: /controller_pack
 
 # PLvACC Controller Pack - EuroScope AeroGNG Sector Manual
 
-## Chaneolog
+## Changelog
 | Change number | Chapter number | Change description                                                        | Changed by                                  | Date       |
 | ------------- | -------------- | ------------------------------------------------------------------------- | ------------------------------------------- | ---------- |
 | 1             |                | Initial release                                                           | Jan ACCPL23, Karol R.                       | 02.10.2025 |
@@ -19,9 +19,9 @@ slug: /controller_pack
 
 ### Pack extraction
 
-The Euroscope package for the controller prepared by PLvACC Operations Department is packed in ZIP file format. It is recommended to create a separate folder for sector files in an easily accessible location (e.g., Documents), where the package will be unpacked.
+The EuroScope package for the controller prepared by PLvACC Operations Department is packed in ZIP file format. It is recommended to create a separate folder for sector files in an easily accessible location (e.g., Documents), where the package will be unpacked.
 
-### Sector loading in Euroscope
+### Sector loading in EuroScope
 
 All basic PRF files, which are loading the sector, relevant settings and ASR display settings files, have been prepared. These files can be duplicated and modified to suit your individual needs.
 
@@ -44,7 +44,7 @@ Then select the **NEWEST SECTOR FILE .SCT** from the list, and when attempting t
 There are two options for downloading the package on the AeroNav GNG website:
 
 - **EPWW Full Package**: downloads the entire package, including default settings, login profiles, and plugins.
-- **EPWW Update Package**: downloads only updated files. Does not change settings. Reccomended when only updating package.
+- **EPWW Update Package**: downloads only updated files. Does not change settings. Recommended when only updating the package.
 
 ### First connection
 
@@ -64,7 +64,7 @@ Replace the `%%` with your initials, enter your Real name, Certificate (VATSIM P
 
 Press **Connect** button and you are ready to go.
 
-After connecting to the network, Voice communication setup dialog should popup, select proper frequency (one you will be listening to) and close it.
+After connecting to the network, Voice communication setup dialog should pop up; select the proper frequency (the one you will be listening to) and close it.
 
 When you open proper ASR file, you will see ground layout of selected airport and network traffic.
 
@@ -83,8 +83,8 @@ Loading the appropriate PRF profile will ensure that the settings are loaded for
 
 The settings are sorted into appropriate folders for each profile. There, they are organized as follows:
 
-- Euroscope main settings files: `TWR/RADARgeneral.txt` (depending on the selected profile),
-- Euroscope screen settings file: `Screen.txt` – for the visual layout of program elements,
+- EuroScope main settings files: `TWR/RADARgeneral.txt` (depending on the selected profile),
+- EuroScope screen settings file: `Screen.txt` – for the visual layout of program elements,
 - plugin settings file: `PLUGINS.txt`,
 - settings files: `TWR/RADAR_Positions.txt` – file storing login profiles for individual positions (depending on the selected profile),
 - frequency file (Ground to Air Voice communications): `VoiceChannels.txt`,
@@ -125,7 +125,7 @@ ASR files are responsible for the display on the screen. They have been prepared
 
 - **EPWW** - displayed elements for the area sector (to be used for APP and ACC controllers),
 - **TWR** - radar preview for TWR position with CTR and TMA boundaries,
-- **GND** - airport apron preview with Surveillance Maneuvering Radar simulation and preview of the area around the airport (using the APP window).
+- **GND** - airport apron preview with Surface Movement Radar simulation and preview of the area around the airport (using the APP window).
 
 ### Lists
 
@@ -420,7 +420,7 @@ The list is a valuable tool for managing wake turbulence separation. It enables 
 
 ![INBOUND](/assets/inbound.png)
 
-The Time To Threshold List displays a list of aircraft approaching that runway. The aircraft are added to the list when they are established on the extended centerline, are less than 30nm from the threshold and at an altitude not more than 5000ft above the airport elevation. The list is sorted according to distance from the threshold, with the closest aircraft at the top.
+The Time To Threshold List displays a list of aircraft approaching that runway. The aircraft are added to the list when they are established on the extended centerline, are less than 30 NM from the threshold and at an altitude not more than 5000 ft above the airport elevation. The list is sorted according to distance from the threshold, with the closest aircraft at the top.
 
 - TTT > Time to threshold (mm:ss) assuming current groundspeed
 - C/S > Callsign
@@ -446,7 +446,7 @@ Login is replaced by the LOGON code from the table in INOP (for ACC sectors usin
 
 ![DCL](/assets/dcl.png)
 
-The Departure Clearance Window is used to issue datalink clearances. It will open only, when a datalink clearance has been requested - the List DCL tag item will show a "RCD" text in yellow.
+The Departure Clearance Window is used to issue datalink clearances. It will open only when a datalink clearance has been requested - the List DCL tag item will show a "RCD" text in yellow.
 
 Fields description:
 
@@ -461,7 +461,7 @@ Fields description:
 
 NFREQ and DFREQ must be filled to send a clearance. Next frequency is the frequency the pilot should contact after receiving their delivery clearance. This frequency can be Delivery (if active) to get transferred to Ground controller for startup or pushback according to TSAT (if CDM is in use or CTOT is assigned).
 
-RMK can be filled with TSAT if CDM is in use, i.e. "TSAT 1941z".
+RMK can be filled with TSAT if CDM is in use, e.g. "TSAT 1941z".
 
 The buttons are as follows:
 
@@ -477,17 +477,17 @@ The "Send MSG" button is available only when a clearance can be sent (all requir
 
 #### Sector Inbound List
 
-The Sector Inbound List shows aircraft which route crosses controller's area of responsibility.
+The Sector Inbound List shows aircraft whose route crosses the controller's area of responsibility.
 
 #### Sector Exit List
 
-The Sector Exit List shows aircraft which are currently assumed by controller - they are within his area of responsibility.
+The Sector Exit List shows aircraft which are currently assumed by the controller - they are within their area of responsibility.
 
 #### Departure List
 
 The Departure List shows you all aircraft currently on the ground on your active departure airport(s). It is a little bit simplified version of list used by AGC controllers.
 
-These three lists are sticked together and their length is adjusted automatically depending on the amount of content they contain.
+These three lists are stuck together and their length is adjusted automatically depending on the amount of content they contain.
 
 ![COMBINED RADAR](/assets/inbd_exit_dep.png)
 
@@ -507,7 +507,7 @@ The Arrival List shows all inbounds that are closer than 10 NM to their destinat
 
 **Main display**
 
-Main display (`EPWW.asr`) is based on the TopSky Plugin, which adjust the display according to current position and other controllers (eg. if logged in as EPWW_CTR and EPWA_APP is online, elements within TMA Warszawa will not be displayed). Elements appear on the display dynamically - based on current zoom level.
+Main display (`EPWW.asr`) is based on the TopSky Plugin, which adjusts the display according to current position and other controllers (e.g. if logged in as EPWW_CTR and EPWA_APP is online, elements within TMA Warszawa will not be displayed). Elements appear on the display dynamically - based on current zoom level.
 
 Below stated elements are displayed by default:
 
@@ -530,11 +530,11 @@ Ground display is based on Ground Radar plugin display, the same which is used i
 
 **TopSky Maps file structure**
 
-TopSky Maps file contain all defined display elements. They are divided by TMAs and by the element type. Controllers should not make any changes in this file.
+TopSky Maps file contains all defined display elements. They are divided by TMAs and by the element type. Controllers should not make any changes in this file.
 
-Some elements appear in the file or TopSky Maps menu few times, it is made intentionally, as the display depends on controller's position.
+Some elements appear in the file or TopSky Maps menu several times; this is intentional, as the display depends on controller's position.
 
-Additional elements (eg. boundary fixes, tactical directs) are grouped as "EPWW MISC".
+Additional elements (e.g. boundary fixes, tactical directs) are grouped as "EPWW MISC".
 
 **TopSky Maps menu**
 
@@ -545,7 +545,7 @@ TopSky Maps menu can be toggled via the Radar Menu (right-click on TopSky gray s
 
 **TopSky CARD**
 
-TopSky plugin offers a function - window to monitor conflict risk, which help controller plan the traffic flow.
+TopSky plugin offers a function - window to monitor conflict risk, which helps the controller plan the traffic flow.
 
 ![CARD](/assets/card.png)
 
@@ -579,11 +579,11 @@ The default TAG Family for APP/ACC configuration is named P21-APP. It has been u
 
 ![TAG LABEL](/assets/TAG_RADAR.png)
 ![LOT1234 1](/assets/LOT1234.png)
-![LOT1234 2](/assets//LOT1234_1.png)
+![LOT1234 2](/assets/LOT1234_1.png)
 
 | Tag item        | Description                                              | Left click                                 | Right click                               |
 | --------------- | -------------------------------------------------------- | ------------------------------------------ | ----------------------------------------- |
-| ERROR INDICATOR | Shows alert messages (eg. SQ, EMER, MTCD)                | -                                          | (SQ error) Open ASSR Menu                 |
+| ERROR INDICATOR | Shows alert messages (e.g. SQ, EMER, MTCD)                | -                                          | (SQ error) Open ASSR Menu                 |
 | SI              | Sector Indicator - shows current or next sector ID/freq  | Open handoff popup menu                    | Toggle sector ID/freq                     |
 | CALLSIGN        | -                                                        | Open Callsign menu                         | Toggle route draw                         |
 | /RT             | Communication type (r - receive, t - text, none - voice) | -                                          | Open communication type popup             |
@@ -605,17 +605,17 @@ Heading drawing function is also implemented from TopSky plugin. To assign headi
 
 ### Customization
 
-TopSky plugin can be customized for controller needs. All modifications made by controller, which differ from the published package must be made in local settings file (`TopSkySettingsLocal.txt`). Everything stated in this file will overwrite, settings defined in `TopSkySettings.txt` file, which contains official setup.
+TopSky plugin can be customized for controller needs. All modifications made by controller, which differ from the published package must be made in local settings file (`TopSkySettingsLocal.txt`). Everything stated in this file will overwrite settings defined in `TopSkySettings.txt` file, which contains official setup.
 
 In pack you can find CCAMS plugin, its functionality is only to enable ability to display Mode S EHS List. You can load the plugin and turn on the list, if necessary.
 
-We do not recommend to change anything except windows location.
+We do not recommend changing anything except window locations.
 
 ## Plugins
 
 ### Ground Radar Plugin
 
-The Ground Radar Plugin (author: Jula Holopainen – VATSIM Scandinavia; abbreviated as GRP/GRPlugin) simulates the SAAB A3000 A-SMGCS system. In the vFIR EPWW package, it is responsible for generating an overview of the airport apron and radar monitoring of the space around the airport. Additionally, it enables automatic assignment of parking stands. It selects them according to the type of aircraft (wingspan, assignment of callsigns to appropriate stands, etc.) SP and types of stands (Schengen/non-Schengen). They are assigned to the ARRIVAL LIST from the "STND" column. The plugin documentation can be found in the GRPlugin folder.
+The Ground Radar Plugin (author: Jula Holopainen – VATSIM Scandinavia; abbreviated as GRP/GRPlugin) simulates the SAAB A3000 A-SMGCS system. In the vFIR EPWW package, it is responsible for generating an overview of the airport apron and radar monitoring of the space around the airport. Additionally, it enables automatic assignment of parking stands. It selects them according to the type of aircraft (wingspan, assignment of callsigns to appropriate stands, etc.) and types of stands (Schengen/non-Schengen). They are assigned to the ARRIVAL LIST from the "STND" column. The plugin documentation can be found in the GRPlugin folder.
 
 ### TopSky
 

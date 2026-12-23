@@ -37,7 +37,7 @@ In FIR Warszawa surveillance systems are available at the following positions:
 - TWR Okęcie,
 - TWR Poznań,
 - TWR Wrocław,
-- TWR Rzeszów.
+- TWR Rzeszów*.
 
  \* Only within CTR Rzeszów to use as assistance for VFR flights. In absence of APP Kraków after leaving CTR Rzeszów TWR controller must terminate radar service.
 
@@ -80,7 +80,7 @@ GND may delay the taxi of an aircraft departing from a runway other than the run
 
 **Departure separation**
 
-Clearance for take-off may only be issued when no other aircraft is in front of the departing aircraft on the runway. Final positions that must be reached by arriving aircraft (A) or departing aircraft (B or C) before an arriving aircraft can be cleared to land of a runway in use or a departing aircraft can be cleared for take-off: 
+Clearance for take-off may only be issued when no other aircraft is in front of the departing aircraft on the runway. Final positions that must be reached by arriving aircraft (A) or departing aircraft (B or C) before an arriving aircraft can be cleared to land on the runway in use or a departing aircraft can be cleared for take-off: 
 
 ![Departure separation](/assets/ADC_dep_sep.jpg)
 
@@ -113,7 +113,7 @@ In addition to standard established separations, an important factor is the cons
 
 - The same starting point of the take-off run:
 
-| Preceding  | Suceeding  | Separation |
+| Preceding  | Succeeding | Separation |
 | ---------- | ---------- | ---------- |
 | SUPER (J)  | HEAVY (H)  | 2 min      |
 | SUPER (J)  | MEDIUM (M) | 3 min      |
@@ -124,7 +124,7 @@ In addition to standard established separations, an important factor is the cons
 
 - Succeeding aircraft commences take-off from an intermediate part of the runway
   
-| Preceding  | Suceeding  | Separation |
+| Preceding  | Succeeding | Separation |
 | ---------- | ---------- | ---------- |
 | SUPER (J)  | HEAVY (H)  | 3 min      |
 | SUPER (J)  | MEDIUM (M) | 4 min      |
@@ -135,13 +135,13 @@ In addition to standard established separations, an important factor is the cons
 
 **Landing clearance**
 
-All operations must receive clearance as soon as possible, no later than 2 NM from runway threshold (IFR flights). Once crew has received an information about expected late landing clearance, it can be issued just before touchdown. For VFR flights clearance should be given not later than over runway threshold.
+All operations must receive clearance as soon as possible, no later than 2 NM from runway threshold (IFR flights). Once the crew has received information about expected late landing clearance, it can be issued just before touchdown. For VFR flights clearance should be given not later than over runway threshold.
 
 **Arrival wake turbulence separation**
 
 In addition to standard established separations, an important factor is the consideration of wake turbulence of arriving aircraft of different categories:
 
-| Preceding  | Suceeding  | Separation |
+| Preceding  | Succeeding | Separation |
 | ---------- | ---------- | ---------- |
 | SUPER (J)  | HEAVY (H)  | 2 min      |
 | SUPER (J)  | MEDIUM (M) | 3 min      |
@@ -150,7 +150,7 @@ In addition to standard established separations, an important factor is the cons
 | HEAVY (H)  | LIGHT (L)  | 3 min      |
 | MEDIUM (M) | LIGHT (L)  | 3 min      |
 
-If the succeeding aircraft is flying VFR, it is possible to order the pilot to maintain his own separation with caution to wake turbulence. It is then mandatory to specify the wake turbulence category of the preceding aircraft.
+If the succeeding aircraft is flying VFR, it is possible to order the pilot to maintain their own separation with caution to wake turbulence. It is then mandatory to specify the wake turbulence category of the preceding aircraft.
 
 **Missed approach**
 

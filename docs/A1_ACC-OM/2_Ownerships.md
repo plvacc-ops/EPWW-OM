@@ -9,7 +9,7 @@ slug: /ownerships
 | Sector                     | Frequency (MHz) | Sector                   | Frequency (MHz) |
 | -------------------------- | --------------- | ------------------------ | --------------- |
 | ALLFIR LM   (EPWW_ALL_CTR) | 125.450         | G L   (EPWW_G_CTR)       | 129.075         |
-| ALLFIR H    (EPWW_ALH_CTR) | 132.700         | JL   (EPWW_J_CTR)        | 124.625         |
+| ALLFIR H    (EPWW_ALH_CTR) | 132.700         | J L  (EPWW_J_CTR)        | 124.625         |
 | C L   (EPWW_C_CTR)         | 133.475         | JR LM   (EPWW_JR_CTR)    | 130.875         |
 | D L   (EPWW_D_CTR)         | 134.225         | NE LMH   (EPWW_NE_CTR)   | 127.450         |
 | DB+T LM   (EPWW_DBT_CTR)   | 127.025         | T LM   (EPWW_TM_CTR)     | 130.625         |
@@ -19,7 +19,7 @@ slug: /ownerships
 | F L   (EPWW_F_CTR)         | 124.275         | SFIR   (EPWW_S_CTR)      | 123.625         |
 | FG LM   (EPWW_FG_CTR)      | 124.925         |                          |                 |
 
-Each position AoR is briefly described below and more detabiled ownership can be found [here](https://plvacc.pl/acc-sectors/)
+Each position AoR is briefly described below and more detailed ownership can be found [here](https://plvacc.pl/acc-sectors/)
 
 ## EPWW_ALL_CTR
 
@@ -47,7 +47,7 @@ EPWW_ALH_CTR offline also covers HIGH part of the airspace.
 **Description:** C LOW sector, by default covers LOW part of C sector, but when no other station
 online (EPWW_TCJ_CTR, EPWW_DTC_CTR, EPWW_E_CTR, EPWW_N_CTR, EPWW_S_CTR,
 EPWW_ALH_CTR) also covers MID and HIGH part of C sector airspace. When online together
-with EPWW_ALL CTR, still covers three levels of C sector.
+with EPWW_ALL_CTR, still covers three levels of C sector.
 
 :::caution
 In HIGH part sector C has different horizontal borders than in LOW and MID part.
@@ -62,7 +62,7 @@ In HIGH part sector C has different horizontal borders than in LOW and MID part.
 **Description:** D LOW sector, by default covers LOW part of D sector, but when no other station
 online (EPWW_DBT_CTR, EPWW_DBF_CTR, EPWW_DT_CTR, EPWW_DTC_CTR,
 EPWW_N_CTR, EPWW_ALH_CTR) also covers MID and HIGH part of D sector airspace. When
-online together with EPWW_ALL CTR, still covers three levels of D sector.
+online together with EPWW_ALL_CTR, still covers three levels of D sector.
 
 ## EPWW_DBT_CTR
 
@@ -70,8 +70,8 @@ online together with EPWW_ALL CTR, still covers three levels of D sector.
 
 **Frequency:** 127.025 MHz
 
-**Description:** Covers DB+T sectors in LOW and MID parts. When no other station online (EPWW_
-N_CTR, EPWW_N_CTR, EPWW_S_CTR, EPWW_ALH_CTR) also covers HIGH part of these
+**Description:** Covers DB+T sectors in LOW and MID parts. When no other station online (EPWW_N_CTR,
+EPWW_N_CTR, EPWW_S_CTR, EPWW_ALH_CTR) also covers HIGH part of these
 sectors. EPWW_DBT_CTR is not superior position in T sector.
 
 ## EPWW_DBF_CTR
@@ -81,7 +81,7 @@ sectors. EPWW_DBT_CTR is not superior position in T sector.
 **Frequency:** 133.180 MHz
 
 **Description:** Covers DBF+G sectors in LOW and MID parts. When no other station online
-(EPWW_N_CTR, EPWW_ALH_CTR) also cover HIGH part of these sectors. EPWW_DBF_CTR is
+(EPWW_N_CTR, EPWW_ALH_CTR) also covers HIGH part of these sectors. EPWW_DBF_CTR is
 not superior position in G sector.
 
 ## EPWW_DT_CTR
@@ -110,7 +110,7 @@ these sectors.
 
 **Description:** F LOW sector, by default covers LOW part of F sector, but when no other station
 online (EPWW_FG_CTR, EPWW_DBF_CTR, EPWW_N_CTR, EPWW_ALH_CTR) also covers MID
-and HIGH part of F sector airspace. When online together with EPWW_ALL CTR, still covers
+and HIGH part of F sector airspace. When online together with EPWW_ALL_CTR, still covers
 three levels of F sector.
 
 ## EPWW_G_CTR
@@ -121,7 +121,7 @@ three levels of F sector.
 
 **Description:** G LOW sector, by default covers LOW part of G sector, but when no other station
 online (EPWW_FG_CTR, EPWW_DBF_CTR, EPWW_N_CTR, EPWW_ALH_CTR) also covers MID
-and HIGH part of G sector airspace. When online together with EPWW_ALL CTR, still covers
+and HIGH part of G sector airspace. When online together with EPWW_ALL_CTR, still covers
 three levels of G sector.
 
 ## EPWW_FG_CTR
@@ -132,7 +132,7 @@ three levels of G sector.
 
 **Description:** Covers F and G sectors in LOW and MID parts. When no other
 station online (EPWW_DBF_CTR, EPWW_N_CTR, EPWW_ALH_CTR) also covers HIGH part.
-When online together with EPWW_ALL CTR, still covers three levels of F and G sectors.
+When online together with EPWW_ALL_CTR, still covers three levels of F and G sectors.
 
 ## EPWW_J_CTR
 
@@ -142,8 +142,8 @@ When online together with EPWW_ALL CTR, still covers three levels of F and G sec
 
 **Description:** J LOW sector, by default covers LOW part of J sector, but when no other station
 online (EPWW_JR_CTR, EPWW_TCJ_CTR, EPWW_S_CTR, EPWW_E_CTR, EPWW_ALH_CTR)
-also covers MID and HIGH part of J sector airspace. When online together with EPWW_ALL
-CTR, still covers three levels of J sector.
+also covers MID and HIGH part of J sector airspace. When online together with EPWW_ALL_CTR,
+still covers three levels of J sector.
 
 ## EPWW_JR_CTR
 
@@ -153,7 +153,7 @@ CTR, still covers three levels of J sector.
 
 **Description:** Covers J and R sectors in LOW and MID parts. When no other station online
 (EPWW_S_CTR, EPWW_E_CTR, EPWW_ALH_CTR) also covers HIGH part. When online
-together with EPWW_ALL CTR, still covers three levels of J and R sectors.
+together with EPWW_ALL_CTR, still covers three levels of J and R sectors.
 
 ## EPWW_NE_CTR
 
@@ -171,7 +171,7 @@ together with EPWW_ALL CTR, still covers three levels of J and R sectors.
 
 **Description:** Covers T sector in LOW and MID part. When no other station online
 (EPWW_TCJ_CTR, EPWW_DTC_CTR, EPWW_DT_CTR, EPWW_S_CTR, EPWW_ALH_CTR) also
-covers HIGH part. When online together with EPWW_ALL CTR, still covers three levels of T
+covers HIGH part. When online together with EPWW_ALL_CTR, still covers three levels of T
 sector.
 
 ## EPWW_TCJ_CTR
@@ -181,7 +181,7 @@ sector.
 **Frequency:** 134.875 MHz
 
 **Description:** Covers TC+J sectors in LOW and MID parts. When no other station online
-(EPWW_DTC_CTR, EPWW_DT_CTR, EPWW_S_CTR, EPWW_ALH_CTR) also cover HIGH part of
+(EPWW_DTC_CTR, EPWW_DT_CTR, EPWW_S_CTR, EPWW_ALH_CTR) also covers HIGH part of
 these sectors. EPWW_TCJ_CTR is not superior position in J sector.
 
 ## EPWW_E_CTR
@@ -212,7 +212,7 @@ these sectors. EPWW_TCJ_CTR is not superior position in J sector.
 Detailed sector ownerships should be based on below stated precedence rules and [here](https://plvacc.pl/acc-sectors/).
 :::
 
-# Sector ownership precendence rule
+# Sector ownership precedence rule
 
 ## SECTOR LOW
 
@@ -256,7 +256,7 @@ Detailed sector ownerships should be based on below stated precedence rules and 
 | 1   | EPWW_FG_CTR  | EPWW_JR_CTR  | EPWW_NE_CTR  | EPWW_JR_CTR  | EPWW_TM_CTR  |
 | 2   | EPWW_N_CTR   | EPWW_S_CTR   | EPWW_N_CTR   | EPWW_E_CTR   | EPWW_DT_CTR  |
 | 3   | EPWW_DBF_CTR | EPWW_TCJ_CTR | EPWW_E_CTR   | EPWW_S_CTR   | EPWW_TCJ_CTR |
-| 4   | EPWW_ALH_CTR | EPWW_E_FIR   | EPWW_ALH_CTR | EPWW_ALH_CTR | EPWW_DTC_CTR |
+| 4   | EPWW_ALH_CTR | EPWW_E_CTR   | EPWW_ALH_CTR | EPWW_ALH_CTR | EPWW_DTC_CTR |
 | 5   | EPWW_G_CTR   | EPWW_ALH_CTR | EPWW_ALL_CTR | EPWW_ALL_CTR | EPWW_DBT_CTR |
 | 6   | EPWW_ALL_CTR | EPWW_J_CTR   | -            | -            | EPWW_S_CTR   |
 | 7   | -            | EPWW_ALL_CTR | -            | -            | EPWW_ALH_CTR |
@@ -286,7 +286,7 @@ Detailed sector ownerships should be based on below stated precedence rules and 
 | 7   | -            | EPWW_ALL_CTR | -            | -            | EPWW_DBT_CTR |
 | 8   | -            | -            | -            | -            | EPWW_ALL_CTR |
 
-## TMA topdown rules
+## TMA top-down rules
 
 | No. | TMA Warszawa | TMA Gdańsk   | TMA Poznań N | TMA Poznań S |
 | --- | ------------ | ------------ | ------------ | ------------ |

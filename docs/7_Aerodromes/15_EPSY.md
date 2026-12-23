@@ -36,7 +36,7 @@ Aerodrome category for firefighting: CAT 5 ICAO
 |Airspace designations|Vertical limits|Airspace classification|ATS unit|Transition altitude|
 |-|-|-|-|-|
 |Olsztyn-Mazury CTR|GND - 1500 ft|D|MAZURY TOWER (118.030 MHz)|6500 ft|
-|OLSZTYN/Mazury ATZ|GND - 5500 ft|G|MAZURY INFORMATION (118.030 MHz)|6500ft|
+|OLSZTYN/Mazury ATZ|GND - 5500 ft|G|MAZURY INFORMATION (118.030 MHz)|6500 ft|
 
 ## Radio navigation and landing aids
 
@@ -64,18 +64,18 @@ Aircraft de-icing is available on APN 1 - not more than **one** aircraft at the 
 ### VFR traffic
 
 During high traffic load, aircraft in VFR flight may be instructed to hold on one of the published holdings:
-— on the east side of the aerodrome **ECHO**,
-— on the west side of the aerodrome **WHISKEY**.
+- on the east side of the aerodrome **ECHO**,
+- on the west side of the aerodrome **WHISKEY**.
 
 ### Low Visibility Procedures (LVP)
 
-LVP operations will be commenced when any of the RVR falls below 550 m and/or the cloud ceiling falls below 200 ft.
+LVP operations will be commenced when any of the RVR values falls below 550 m and/or the cloud ceiling falls below 200 ft.
 
-Pilots are informed about LVP being in operation via ATIS or by radio, with use of following phraseology: *“Low visibility procedures in operation. CAT II in operation”*. 
+Pilots are informed about LVP being in operation via ATIS or by radio, using the following phraseology: *“Low visibility procedures in operation. CAT II in operation”*. 
 
-If weather conditions does not allow CAT II approaches the following phraseology should be used instead: *“Low visibility procedures in operation. CAT II not available”*. 
+If weather conditions do not allow CAT II approaches the following phraseology should be used instead: *“Low visibility procedures in operation. CAT II not available”*. 
 
-LVP will be terminated when all of the RVR increase over 600 m and the cloud ceiling reaches 200 ft or more and a continuing improvement is anticipated.
+LVP will be terminated when all of the RVR values increase over 600 m and the cloud ceiling reaches 200 ft or more and a continuing improvement is anticipated.
 
 |Phase|RVR|Cloud ceiling or VV|
 |-|-|-|

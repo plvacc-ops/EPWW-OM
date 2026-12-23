@@ -223,7 +223,7 @@ Used when an aircraft will pass close to the AoR boundary of another unit withou
 > **Receiving:** "Request LOT3901 on my frequency now."<br/>
 > **Transferring:** "LOT3901 is coming to you now."
 
-> **Receiving:** "Request to keep LOT3901 on your frequency until further, I am busy. I will call you."<br/>
+> **Receiving:** "Request to keep LOT3901 on your frequency until further notice, I am busy. I will call you."<br/>
 > **Transferring:** "Keep LOT3901, wilco."
 
 > **Receiving:** "Request LOT3901 stop descent FL170, unable to accept at FL150."<br/>
@@ -265,7 +265,7 @@ Revision (when the estimate changes by 3 minutes or more, or the level/route cha
 
 ### Airspace delegation and takeover
 
-Notifications concerning delegated airspace (e.g. CTA01, CTA02, CTA05, CTA08) shall be made at least 5 minutes in advance (see [Area Control Service - Airspace delegation](./acc#airspace-delagation)).
+Notifications concerning delegated airspace (e.g. CTA01, CTA02, CTA05, CTA08) shall be made at least 5 minutes in advance (see [Area Control Service - Airspace delegation](./acc#airspace-delegation)).
 
 > **ACC:** "Warszawa Approach, sector D. I will take over CTA01 and CTA02 at time 40."<br/>
 > **APP:** "CTA01 and CTA02 to you at time 40, correct. Currently no traffic in the CTAs."<br/>
