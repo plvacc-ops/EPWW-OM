@@ -14,6 +14,7 @@ APP Poznań provides radar air traffic control for arriving and departing aircra
 - Poznań/Ławica Airport [EPPO],
 - Poznań/Krzesiny Airport [EPKS],
 - Wrocław/Strachowice Airport [EPWR],
+
 as well as initial radar descent for Zielona Góra Airport [EPZG].
 
 In the event that the TWR Zielona Góra controller is offline, APP Poznań ensures procedural control within TMA Zielona Góra.
@@ -42,7 +43,7 @@ The Southern sector is responsible for air traffic control within the vicinity o
 In the case of a single-sector configuration, the active frequency is that of the northern station (128.925 MHz). Both sectors (northern and southern) fall under the control of the ANPO controller.
 
 :::caution
-The controller should pay special attention to any aircraft movements at EPWR (Wrocław/ Strachowice Airport), as the crew may not be aware that the airport is under the control of the ANPO controller.
+The controller should pay special attention to any aircraft movements at EPWR (Wrocław/Strachowice Airport), as the crew may not be aware that the airport is under the control of the ANPO controller.
 :::
 
 ![POTMA](/assets/TMA_Poznan_sectors.jpg)
@@ -64,7 +65,7 @@ The ANPO and ASPO controllers may use the following tactical points for a shorte
     - WR702 (ILS 29, RNP 29), WR392 (VOR 29),
     - WR602 (RNP 11), WR492 (VOR 11).
 
-SID EPPO and EPWR does not specify an initial climb altitude. Flight crews must be informed as soon as possible to climb initially to 6000 ft altitude.
+EPPO and EPWR SIDs do not specify an initial climb altitude. Flight crews must be informed as soon as possible to climb initially to 6000 ft altitude.
 
 Special attention is recommended when coordinating arrivals through the **XIDNA** point to avoid conflicts with departures via XIDNA.
 

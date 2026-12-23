@@ -6,7 +6,7 @@ slug: /
 
 # Welcome to vFIR Warszawa Operations Manual
 
-This document constitutes the updated version of all local procedures applicable within our virtual airspace. Should you identify any discrepancies or issues, please do not hesitate to report them via [Issues on GitHub](https://github.com/plvacc-ops/EPWW-OM/issues)
+This document constitutes the updated version of all local procedures applicable within our virtual airspace. Should you identify any discrepancies or issues, please do not hesitate to report them via [Issues on GitHub](https://github.com/plvacc-ops/EPWW-OM/issues).
 
 :::danger
 

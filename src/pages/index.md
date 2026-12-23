@@ -6,7 +6,7 @@ slug: /
 
 # Welcome to vFIR Warszawa Operations Manual
 
-This document constitutes the updated version of all local procedures applicable within our virtual airspace. Should you identify any discrepancies or issues, please do not hesitate to report them via [Issues on GitHub](https://github.com/plvacc-ops/EPWW-OM/issues)
+This document constitutes the updated version of all local procedures applicable within our virtual airspace. Should you identify any discrepancies or issues, please do not hesitate to report them via [Issues on GitHub](https://github.com/plvacc-ops/EPWW-OM/issues).
 
 :::danger
 
@@ -19,4 +19,5 @@ This document constitutes the updated version of all local procedures applicable
 - [AIRAC 2609/1](/docs/2609)
 - [AIRAC 2610/1](/docs/2610)
 - [AIRAC 2612/1](/docs/2612)
-- [AIRAC 2613/1 - next](/docs/next)
+- [AIRAC 2613/1](/docs/2613)
+- [AIRAC 2701/1 - next](/docs/next)

@@ -17,7 +17,7 @@ Final director position is responsible for control of flight in their final phas
 
 **PROCEDURAL TOWER [TWR]**
 
-In TMAs where control takes place under procedural control rules, the TWR is responsible to provide ATC service.
+In TMAs where control takes place under procedural control rules, the TWR is responsible for providing ATC service.
 
 ## Approach Procedural Control procedures
 
@@ -31,7 +31,7 @@ In procedural airspace, flight can only be performed according to published proc
 
 **Lateral - longitudinal separation:** 
 - based on time:
-  - between two aircraft on the same track, over the same navigational points aid, must take at least 10 minutes,
+  - between two aircraft on the same track, over the same navigational aid, must take at least 10 minutes,
   - when preceding aircraft is at least 20 kts faster, separation can be reduced to 5 minutes,
   - if speed difference is greater than 40 kts, separation is reduced to 3 minutes.
 - based on DME distance:
@@ -39,13 +39,13 @@ In procedural airspace, flight can only be performed according to published proc
   - separation can be reduced to 10 NM when preceding aircraft is at least 20 kts faster.
 
 **Separation on approach:**
-The approach clearance for proceeding traffic can be given, when:
+The approach clearance for succeeding traffic can be given, when:
 - preceding traffic is seen by controller from TWR and there is reasonable certainty that a normal landing can be made, or
 - approaches occur after each other and the preceding traffic has passed a specified point towards the airport and there is reasonable assurance that a normal landing can be made.
 
 ### IFR training flights during top-down coverage
 
-To establish a baseline capacity for IFR training flights, if no other operational limitations apply, during top-down coverage the vATC is expected to be able to handle **1 IFR training flight** in procedural airspace. vATC are encouraged to handle more IFR training flights, workload permitting.
+To establish a baseline capacity for IFR training flights, if no other operational limitations apply, during top-down coverage the vATC is expected to be able to handle **1 IFR training flight per each procedural TMA** covered top-down (e.g. a vATC covering two procedural TMAs top-down is expected to handle 1 IFR training flight in each of them). vATC are encouraged to handle more IFR training flights, workload permitting.
 
 During high workload, vATC may delay or deny IFR training approaches. Priority shall be given to aircraft arriving to or departing from the airport.
 
@@ -58,9 +58,9 @@ identified aircraft in order to ensure:
 - radar vectoring to avoid traffic or shorten the route,
 - assistance for aircraft in distress,
 - coordination of different types of air traffic, additionally, in case of radar service in approach control service:
-- radar vectoring to a position, from which final instrument approach can be conducted,
-- radar vectoring to a position, from which visual approach can be conducted,
-- monitoring instrument approach procedures and visual approaches.
+  - radar vectoring to a position, from which final instrument approach can be conducted,
+  - radar vectoring to a position, from which visual approach can be conducted,
+  - monitoring instrument approach procedures and visual approaches.
 
 **Separation in surveillance control**
 
@@ -68,14 +68,14 @@ Horizontal separation: 5 NM
 
 Vertical separation:
 
-- below FL280: 1000 ft
-- above FL280: 2000 ft*
+- below FL285: 1000 ft
+- above FL285: 2000 ft*
   
 \* except for RVSM airspace, mentioned in [this section](./airspace).
 
 Separation in wake turbulence conditions
 
-|Preceding|Suceeding|Separation|
+|Preceding|Succeeding|Separation|
 |-|-|-|
 |SUPER (J)|HEAVY (H)|5 NM|
 |HEAVY (H)|HEAVY (H)|4 NM|
@@ -103,7 +103,7 @@ Lateral separation may be reduced to 3 NM when aircraft is:
 
 Transfer of control shall take place at point and altitude, established for individual coordination points between sectors.
 
-If traffic is transfered according to standard operating procedures, there is no need for extra coordination. Otherwise it should be coordinated with every controller that may be affected with that traffic.
+If traffic is transferred according to standard operating procedures, there is no need for extra coordination. Otherwise it should be coordinated with every controller that may be affected by that traffic.
 
 **Coordination initiation**
 
@@ -132,7 +132,7 @@ communication with the next controller,
     It is interpreted as:
    - confirmation of establishing two-way communication at the designated frequency.
 
-Use of “REFUSE” function shall make controllers to contact with each other to explain reason for initiating this function.
+Use of “REFUSE” function requires the controllers to contact each other to explain the reason for initiating this function.
 
 The above mentioned procedure is also used when transferring aircraft established on final approach to a Tower controller that is using surveillance systems for aircraft identification. 
 
@@ -140,7 +140,7 @@ The above mentioned procedure is also used when transferring aircraft establishe
 
 Traffic release allows controller to change current flight path of an aircraft before it gets into their airspace. 
 
-Controller issuing an release will determine, in which aspects the release is valid. 
+The controller issuing a release will determine in which aspects the release is valid. 
 
 The traffic can be released for:
 - climb,
@@ -148,13 +148,13 @@ The traffic can be released for:
 - turns (no more than 45 degrees),
 - speed control.
   
-Transfer from APP to ACC and between ACC sectors is equivalent with release for:
+Transfer from APP to ACC and between ACC sectors is equivalent to a release for:
 - climb and descent,
 - turns,
 - speed control.
   
 :::note
 
-Given releases are only applicable within FIR Warszawa. Any other defined standard releases between units outside FIR Warszawa will be included in relevant Letter of Agreement.
+Given releases are only applicable within FIR Warszawa. Any other defined standard releases between units outside FIR Warszawa will be included in the relevant Letter of Agreement.
 
 :::

@@ -39,7 +39,7 @@ Aerodrome category for firefighting: CAT 9 ICAO
 |Type|ID|Frequency/channel|
 |-|-|-|
 |DME 31|SZC|CH 42X|
-|DVOR/DME|SCE|114.750 MHz / CH94Y|
+|DVOR/DME|SCE|114.750 MHz / CH 94Y|
 |ILS GP 31|-|329.600 MHz|
 |ILS LOC 31|SZC|110.500 MHz|
 
@@ -56,12 +56,12 @@ Constant (cruising) altitude and pattern altitude for VFR flights in CTR EPSC is
 Descent below 1500 ft is permitted only in close vicinity of the airport, during published holding procedures over VFR reporting points, approaches and runway operations.
 
 During high traffic load, aircraft in VFR flight may be instructed to hold on one of the published holdings:
-— on the east side of the aerodrome **NOVEMBER**,
-— on the west side of the aerodrome **SIERRA**.
+- on the east side of the aerodrome **NOVEMBER**,
+- on the west side of the aerodrome **SIERRA**.
 
 ### Low Visibility Procedures (LVP)
 
-LVP operations will be commenced when any of the RVR falls below 550 m and/or the cloud ceiling falls below 200 ft. Pilots are informed about LVP being in operation via ATIS or by radio, with use of following phraseology: *“Low visibility procedures in operation.”* 
+LVP operations will be commenced when any of the RVR values falls below 550 m and/or the cloud ceiling falls below 200 ft. Pilots are informed about LVP being in operation via ATIS or by radio, using the following phraseology: *“Low visibility procedures in operation.”* 
 LVP will be terminated when all RVRs increase to 550 m or above and ceiling rises above 200 ft and a continuing improvement is anticipated.
 
 |Phase|RVR|Cloud ceiling or VV|
@@ -76,7 +76,7 @@ During LVP operations RWY 13/31, TWYs B, C, H, R, J are available.
 
 Minimum RVR for departure is 125 m.
 
-Minimums for landing depends on the approach type chosen by PIC. After vacating the runway, pilot is obliged to report it to TWR controller. 
+Landing minima depend on the approach type and are determined by the PIC, not by ATC. During LVP the TWR controller shall obtain a runway vacated report from each landing aircraft.
 
 |Operation|RVR|
 |-|-|

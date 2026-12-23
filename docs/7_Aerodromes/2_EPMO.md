@@ -10,7 +10,7 @@ slug: /epmo
 
 | ARP                            | Localization                                                       | Elevation |
 | ------------------------------ | ------------------------------------------------------------------ | --------- |
-| 52° 27' 04'' N 020° 39' 07'' E | 3.2 NM from Nowy Dwór Mazowiecki 18.4 NM from Warszawa city centre | 344 ft    |
+| 52° 27' 04'' N 020° 39' 07'' E | 3.2 NM from Nowy Dwór Mazowiecki, 18.4 NM from Warszawa city centre | 344 ft    |
 
 Aerodrome category for firefighting: CAT 7 ICAO
 
@@ -51,15 +51,15 @@ Initial climb in EPMO is 4000 ft and the value is published on the charts. Infor
 
 Modlin TWR controller does require clearance from APP Warszawa for takeoff permission (the “departure release” is required), unless APP controller decides otherwise.
 
-Due to the potential infringement of the ILS critical area by aircraft taxiing on TWY E, in particular in the vicinity of the ILS GP/DME installation, the **RNP RWY 08** approach is **preffered** as the primary approach procedure for RWY 08 at EPMO.
+Due to the potential infringement of the ILS critical area by aircraft taxiing on TWY E, in particular in the vicinity of the ILS GP/DME installation, the **RNP RWY 08** approach is **preferred** as the primary approach procedure for RWY 08 at EPMO.
 
 The ILS CAT I RWY 08 approach may be used in unusual or emergency situations, or upon prior coordination.
 
-IFR omnidirectional departure procedures are determined for the purpose of case when an instrument departure via SID is impossible or undesirable. Expect ATC to use phraseology of *“IFR OMNIDIRECTIONAL DEPARTURE RUNWAY XX TURN LEFT/RIGHT HDG XXX”**, which is to be read back including *“IFR OMNIDIRECTIONAL”* part.
+IFR omnidirectional departure procedures are determined for the purpose of case when an instrument departure via SID is impossible or undesirable. Expect ATC to use phraseology of *“IFR OMNIDIRECTIONAL DEPARTURE RUNWAY XX TURN LEFT/RIGHT HDG XXX”*, which is to be read back including *“IFR OMNIDIRECTIONAL”* part.
 
 Omnidirectional departures for the purpose of airport capacity enhancement are not permitted between 2100 and 0500 (2000 and 0400) UTC*.
 
-*times indicated in parentheses refer to the central european summer time.
+*times indicated in parentheses refer to the Central European Summer time.
 
 ATC clearance to execute an omnidirectional departure may be issued only upon initiative of the ATC and accepted by the pilot.
 
@@ -72,15 +72,13 @@ Use of non-standard departures requires prior coordination with APP Warszawa. Th
 ### Datalink clearance
 
 In addition to clearances issued via radio, ATS has an option to issue ATC clearance via Datalink Departure Clearance (DCL).
-Departure Clearance Request (RCD) should be initiated: no earlier than **30 minutes** prior to EOBT or CTOT (if CTOT is assigned).
+Departure Clearance Requests (RCD) should be accepted no earlier than **30 minutes** prior to EOBT or CTOT (if CTOT is assigned).
 
 ### Minimum runway occupancy time
 
 ATC will consider every aircraft at the holding point as able to commence line up and take-off roll after clearance issued with no delay.
 
-Where possible, cockpit checks and cabin readiness shall be completed before line-up and any actions requiring completion on the runway shall be minimised.
-
-If the taxi distance between the parking stand and holding position is short, it is suggested to finish the passenger cabin safety procedures demo before vacating the parking stand.
+ATC may expect crews to have completed cockpit checks and cabin preparation before line-up. An aircraft whose crew has reported not being ready should not be cleared to line up.
 
 ### Aircraft DE-ICING
 
@@ -94,17 +92,17 @@ During periods of high air traffic intensity, an aircraft operating under VFR ma
 - point **INDIA** - Approach from point HOTEL or YANKEE. Perform holding on the north side of point INDIA.
 - point **UNIFORM** - Approach from points VICTOR or JULIETT. Perform holding without crossing the north side of the Vistula River.
 
-Aircraft performing traffic circuits, must not fly beyond the INDIA and UNIFORM holding points.
+Aircraft performing traffic circuits must not fly beyond the INDIA and UNIFORM holding points.
 
 At EPMO radar service is provided for airborne traffic. Traffic is controlled according to PANS-ATM 4444 Chapter 8.
 
 ### Low Visibility Procedures (LVP)
 
-LVP operations will be commenced when any of the RVR falls below 550 m and/or the cloud ceiling falls below 200 ft.
-Pilots are informed about LVP being in operation via ATIS or by radio, with use of following phraseology: *“Low visibility procedures in operation. CAT II in operation”*.
-If weather conditions does not allow CAT II approaches the following phraseology should be used instead: *“Low visibility procedures in operation. CAT II not available”*.
+LVP operations will be commenced when any of the RVR values falls below 550 m and/or the cloud ceiling falls below 200 ft.
+Pilots are informed about LVP being in operation via ATIS or by radio, using the following phraseology: *“Low visibility procedures in operation. CAT II in operation”*.
+If weather conditions do not allow CAT II approaches the following phraseology should be used instead: *“Low visibility procedures in operation. CAT II not available”*.
 
-LVP will be terminated when all of the RVR increase over 600 m and the cloud ceiling reaches 200 ft or more and a continuing improvement is anticipated.
+LVP will be terminated when all of the RVR values increase over 600 m and the cloud ceiling reaches 200 ft or more and a continuing improvement is anticipated.
 
 | Phase       | RVR     | Cloud ceiling or VV |
 | ----------- | ------- | ------------------- |
@@ -115,7 +113,7 @@ LVP will be terminated when all of the RVR increase over 600 m and the cloud cei
 
 *continuing improvement is anticipated
 
-During LVP both RWY 08 and RWY 26 can be used for departure. After landing pilot should vacate the runway via TWY B or TWY C and taxi via TWY A.
+During LVP both RWY 08 and RWY 26 can be used for departure. After landing pilots should vacate the runway via TWY B or TWY C and taxi via TWY A.
 
 Minimum RVR for departure is 150 m.
 

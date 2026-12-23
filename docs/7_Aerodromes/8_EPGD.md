@@ -8,8 +8,6 @@ slug: /epgd
 
 ## Aerodrome general information
 
-## Aerodrome general information
-
 |ARP|Localization|Elevation|
 |-|-|-|
 |54° 22' 39'' N 018° 27' 58'' E|5.4 NM west from city centre|488 ft|
@@ -50,18 +48,18 @@ Aerodrome category for firefighting: CAT 7 ICAO
 
 ## Local aerodrome regulations
 
-The Ground/Tower Controller provides information about the initial climb, which is 5000 ft. Information is not provided when further ATC (APP Gdansk/ACC Warszawa) is offline.
+The Ground/Tower Controller provides information about the initial climb, which is 5000 ft. Information is not provided when further ATC (APP Gdańsk/ACC Warszawa) is offline.
 
 Gdańsk TWR controller does not require clearance from APP Gdańsk for takeoff permission (the “departure release” is not required).
 
 ### Datalink clearance
 
 In addition to clearances issued via radio, ATS has an option to issue ATC clearance via Datalink Departure Clearance (DCL).
-Departure Clearance Request (RCD) should be initiated:
+Departure Clearance Requests (RCD) should be accepted:
 - no earlier than **30 minutes** prior to EOBT or CTOT (if CTOT is assigned), 
 - no later than **5 minutes** prior to EOBT or CTOT (if CTOT is assigned).
 
-After initiating the datalink process, cews shall continously monitor frequency given in ATIS in the data exchange process in case of any changes.
+Once a crew has initiated the datalink process, they are expected to monitor the frequency given in ATIS. The controller shall use that frequency to inform the crew of any changes.
 
 ATC clearance can be issued by ATC via radio even after initiating the Departure Clearance Request (RCD) via datalink.
 
@@ -69,9 +67,7 @@ ATC clearance can be issued by ATC via radio even after initiating the Departure
 
 ATC will consider every aircraft at the holding point as able to commence line up and take-off roll after clearance issued with no delay.
 
-Where possible, cockpit checks and cabin readiness shall be completed before line-up and any actions requiring completion on the runway shall be minimised.
-
-If the taxi distance between the parking stand and holding position is short, it is suggested to finish the passenger cabin safety procedures demo before vacating the parking stand.
+ATC may expect crews to have completed cockpit checks and cabin preparation before line-up. An aircraft whose crew has reported not being ready should not be cleared to line up.
 
 ### Ground movement procedures
 
@@ -91,22 +87,22 @@ The crew should be given an instruction to, if possible, vacate runway via the r
 
 TWY R is mainly used to serve aircraft stands 8-11. However, it can be also used by aircraft with a wingspan not greater than 36 m for taxiing between TWY M and TWY L.
 
-Because simulating FOLLOW ME on VATSIM is not permitted, when issuing clearance requring FOLLOW ME assistance, phrase “taxi into stand with own discretion” is mandatory.
+Because simulating FOLLOW ME on VATSIM is not permitted, when issuing clearance requiring FOLLOW ME assistance, phrase “taxi into stand at own discretion” is mandatory.
 
 Stands: 5-13, 20-28, 31, 34, 37 - push-back procedure is applicable.
 Stands: 5-13, 20-28  - the turning of aircraft on its own thrust is prohibited.
 
 ### Ground Traffic Surveillance
 
-Gdansk Airport is equipped with a ground traffic surveillance system using mode S.
+Gdańsk Airport is equipped with a ground traffic surveillance system using mode S.
 
-Departing aircraft shall select the assigned code (squawk) and activate Mode S before commencing push-back at the latest or, when push-back is not necessary, before commencing taxi. TCAS shall not be activated before obtaining a line-up clearance.
+Controllers should expect departing aircraft to have the assigned code (squawk) set and Mode S active before push-back or, when push-back is not necessary, before taxi. If the aircraft is not correctly displayed by then, the controller should instruct the crew to check the transponder. TCAS is not expected to be active before line-up clearance is issued.
 
-The transponder of a landing aircraft shall be turned on until the aircraft stops at the parking position. TCAS shall be deactivated immediately upon vacating the RWY.
+Landing aircraft should remain visible to the system until they stop at the parking position. If the track is lost earlier, the controller should ask the crew to keep the transponder on. TCAS is expected to be switched off once the aircraft has vacated the RWY.
 
 ### Aircraft DE-ICING
 
-Deicing is performed at Apron 5, at stands 50, 51 (for aircraft with wingspan not greater than 36 m) and stand 50A (for aircraft with wingspan grater than 36 m). When stand 50A is used, stands 50 and 51 can not be used.
+Deicing is performed at Apron 5, at stands 50, 51 (for aircraft with wingspan not greater than 36 m) and stand 50A (for aircraft with wingspan greater than 36 m). When stand 50A is used, stands 50 and 51 cannot be used.
 
 ### VFR traffic
 
@@ -114,10 +110,10 @@ Flights shall take place according to the published VFR routes. Shortcuts, other
 
 Constant (cruising) altitude and pattern altitude for VFR flights in CTR EPGD is **1500 ft**. 
 
-It is caused by dense buildings and high obstacles surrounding the airport. Flights shall not take place below that altitude. Flight above that altitude require coordination with APP or ACC controller (if online).
+It is caused by dense buildings and high obstacles surrounding the airport. Flights shall not take place below that altitude. Flights above that altitude require coordination with APP or ACC controller (if online).
 
 Descent below 1500 ft is permitted only in close vicinity of the airport, during published holding procedures over VFR reporting points, approaches and runway operations. During high traffic load, aircraft in VFR flight may be instructed to hold as published over the following points:
-- point **NOVEMBER** – Arrival from MIKE or INDIA. Holding on the north side
+- point **NOVEMBER** – arrival from MIKE or INDIA. Holding on the north side
 of NOVEMBER,
 - point **SIERRA** – arrival from XRAY or ZULU. Holding on the south side of SIERRA.
 
@@ -125,13 +121,13 @@ At EPGD radar service is provided for airborne traffic. Traffic is controlled ac
 
 ### Low Visibility Procedures (LVP)
 
-LVP operations will be commenced when any of the RVR falls below 550 m and/or the cloud ceiling falls below 200 ft.
+LVP operations will be commenced when any of the RVR values falls below 550 m and/or the cloud ceiling falls below 200 ft.
 
-Pilots are informed about LVP being in operation via ATIS or by radio, with use of following phraseology: *“Low visibility procedures in operation”*.
+Pilots are informed about LVP being in operation via ATIS or by radio, using the following phraseology: *“Low visibility procedures in operation”*.
 
-If weather conditions does not allow CAT II approaches the following phraseology should be used instead: *“Low visibility procedures in operation. CAT II/III not available”*.
+If weather conditions do not allow CAT II approaches the following phraseology should be used instead: *“Low visibility procedures in operation. CAT II/III not available”*.
 
-LVP will be terminated when all of the RVR increase over 600 m and the cloud ceiling reaches 200 ft or more and a continuing improvement is anticipated.
+LVP will be terminated when all of the RVR values increase over 600 m and the cloud ceiling reaches 200 ft or more and a continuing improvement is anticipated.
 
 |Phase|RVR|Cloud ceiling or VV|
 |-|-|-|
@@ -143,7 +139,7 @@ LVP will be terminated when all of the RVR increase over 600 m and the cloud cei
 
 During LVP for landing only runway 29 should be used. After landing runway should be vacated via taxiway E, G or H and reported to ATC.
 
-During LVP/LVTO, RWY 11 and RWY 29 will be used for take-off for departing aircraft. RWY 29 may be accessed via TWY A1, B or C, and RWY 11 via TWY H
+During LVP/LVTO, RWY 11 and RWY 29 will be used for take-off for departing aircraft. RWY 29 may be accessed via TWY A1, B or C, and RWY 11 via TWY H.
 
 Minimum RVR for departure is 125 m.
 

@@ -10,7 +10,7 @@ slug: /epzg
 
 |ARP|Localization|Elevation|
 |-|-|-|
-|52° 08' 14'' N 015° 46' 11'’ E|18.3 NM northeast from city centre|194 ft|
+|52° 08' 14'' N 015° 46' 11'' E|18.3 NM northeast from city centre|194 ft|
 
 Aerodrome category for firefighting: CAT 5 ICAO
 
@@ -59,5 +59,5 @@ Apron 3 – dedicated to civilian, commercial aircraft.
 ### VFR traffic
 
 During high traffic load, aircraft in VFR flight may be instructed to hold on one of the published holdings:
-— on the north side of the aerodrome **NOVEMBER**,
-— on the south side of the aerodrome **SIERRA**.
+- on the north side of the aerodrome **NOVEMBER**,
+- on the south side of the aerodrome **SIERRA**.

@@ -41,7 +41,7 @@ Aerodrome category for firefighting: CAT 7 ICAO
 |Type|ID|Frequency/channel|
 |-|-|-|
 |DME 26|BYD|CH 28X|
-|DVOR/DME|BYZ|112.700 MHz / CH74X|
+|DVOR/DME|BYZ|112.700 MHz / CH 74X|
 |ILS GP 26|-|331.400 MHz|
 |ILS LOC 26|BYD|109.100 MHz|
 
@@ -73,16 +73,16 @@ Constant (cruising) altitude and pattern altitude for VFR flights in CTR EPBY is
 Descent below 1500 ft is permitted only in close vicinity of the airport, during published holding procedures over VFR reporting points, approaches and runway operations.
 
 During high traffic load, aircraft in VFR flight may be instructed to hold on one of the published holdings:
-— on the north side of the aerodrome **ROMEO** and **NOVEMBER**,
-— on the south side of the aerodrome **SIERRA**.
+- on the north side of the aerodrome **ROMEO** and **NOVEMBER**,
+- on the south side of the aerodrome **SIERRA**.
 
 ### Low Visibility Procedures (LVP)
 
-LVP operations will be commenced when any of the RVR falls below 550 m and/or the cloud ceiling falls below 200 ft.
+LVP operations will be commenced when any of the RVR values falls below 550 m and/or the cloud ceiling falls below 200 ft.
 
-Pilots are informed about LVP being in operation via ATIS or by radio, with use of following phraseology: *“Low visibility procedures in operation”*.
+Pilots are informed about LVP being in operation via ATIS or by radio, using the following phraseology: *“Low visibility procedures in operation”*.
 
-LVP will be terminated when all of the RVR increase over 550 m and the cloud ceiling reaches 200 ft or more and a continuing improvement is anticipated.
+LVP will be terminated when all of the RVR values increase over 550 m and the cloud ceiling reaches 200 ft or more and a continuing improvement is anticipated.
 
 |Phase|RVR|Cloud ceiling or VV|
 |-|-|-|

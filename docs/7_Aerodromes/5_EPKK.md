@@ -8,8 +8,6 @@ slug: /epkk
 
 ## Aerodrome general information
 
-## Aerodrome general information
-
 |ARP|Localization|Elevation|
 |-|-|-|
 |50° 04' 40'' N 019° 47' 05'' E|5.9 NM west from city centre|791 ft|
@@ -54,16 +52,16 @@ Kraków TWR controller does not require clearance from APP Kraków for takeoff p
 
 Visual approaches are prohibited at the aerodrome between 2100-0500 (2000-0400) UTC*.
 
-*times indicated in parentheses refer to the central european summer time.
+*times indicated in parentheses refer to the Central European Summer time.
 
 ### Datalink clearance
 
 In addition to clearances issued via radio, ATS has an option to issue ATC clearance via Datalink Departure Clearance (DCL).
-Departure Clearance Request (RCD) should be initiated:
+Departure Clearance Requests (RCD) should be accepted:
 - no earlier than **30 minutes** prior to EOBT or CTOT (if CTOT is assigned), 
 - no later than **5 minutes** prior to EOBT or CTOT (if CTOT is assigned).
 
-After initiating the datalink process, cews shall continously monitor frequency given in ATIS in the data exchange process in case of any changes.
+Once a crew has initiated the datalink process, they are expected to monitor the frequency given in ATIS. The controller shall use that frequency to inform the crew of any changes.
 
 ATC clearance can be issued by ATC via radio even after initiating the Departure Clearance Request (RCD) via datalink.
 
@@ -71,7 +69,7 @@ ATC clearance can be issued by ATC via radio even after initiating the Departure
 
 Delivery controller may, after coordination with Ground controller, issue a startup clearance for aircraft on stands, which do not require push-back. 
 
-TWY E not available for aircraft due to lack of edge lights and bad condition of surface.
+TWY E is not available for aircraft due to lack of edge lights and bad condition of surface.
 
 De-icing for code letter A, B and C ACFT is designated on stands 22 and 26-30. For code letter D and E ACFT de-ice is possible on TWY W1.
 
@@ -88,14 +86,14 @@ Stands 24L, 24, 24R, 25L, 25, 25R are available for skid-based helicopters.
 
 Between 2100-0500 (2000-0400) UTC* engine tests are completely prohibited at the aerodrome.
 
-*times indicated in parentheses refer to the central european summer time.
+*times indicated in parentheses refer to the Central European Summer time.
 
 ### Aircraft DE-ICING
 
 De-icing of aircraft ICAO Code A, B and C is designated on stands 22 and 26-30.
 De-icing of aircraft ICAO Code D and E is possible on TWY W1.
 
-Crews requiring de-icing, should report that request prior to startup or pushback clearance.
+The controller should establish whether an aircraft requires de-icing before issuing startup or pushback clearance.
 
 ### VFR traffic
 
@@ -109,11 +107,11 @@ Arrivals/departures to/from KRAKÓW/Balice aerodrome from the south are possible
 
 Holding procedure over KILO point shall be performed to the west of the point, without crossing the motorway running east of the KILO point.
 
-At EPKK radar service is provided for airborne traffic. Traffic is controlled according to PANS-ATM 4444 Chapter 8
+At EPKK radar service is provided for airborne traffic. Traffic is controlled according to PANS-ATM 4444 Chapter 8.
 
 ### Low Visibility Procedures (LVP)
 
-LVP operations will be commenced when any of the RVR falls below 550 m and/or the cloud ceiling falls below 200 ft. Pilots are informed about LVP being in operation via ATIS or by radio, with use of following phraseology: *“Low visibility procedures in operation.”* 
+LVP operations will be commenced when any of the RVR values falls below 550 m and/or the cloud ceiling falls below 200 ft. Pilots are informed about LVP being in operation via ATIS or by radio, using the following phraseology: *“Low visibility procedures in operation.”* 
 LVP will be terminated when all RVRs increase to 550 m or above and ceiling rises above 200 ft and a continuing improvement is anticipated.
 
 |Phase|RVR|Cloud ceiling or VV|
@@ -136,7 +134,7 @@ Take-offs, landings and movement of skid-based helicopters on the movement area 
 
 Minimum RVR for departure is 350 m.
 
-Minimums for landing depends on the approach type chosen by PIC. After vacating the runway, pilot is obliged to report it to TWR controller. 
+Landing minima depend on the approach type and are determined by the PIC, not by ATC. During LVP the TWR controller shall obtain a runway vacated report from each landing aircraft.
 
 |Operation|RVR|
 |-|-|

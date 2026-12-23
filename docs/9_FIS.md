@@ -17,8 +17,8 @@ slug: /fis
 | EPSY_I_APP  | Warszawa Information | 118.775         |
 | EPWA_IW_APP | Warszawa Information | 128.575         |
 | EPWA_IE_APP | Warszawa Information | 119.450         |
-| EPKK_I_APP  | Krakow Information   | 119.275         |
-| EPKK_IE_APP | Krakow Information   | 119.950         |
+| EPKK_I_APP  | Kraków Information   | 119.275         |
+| EPKK_IE_APP | Kraków Information   | 119.950         |
 | EPGD_I_APP  | Gdańsk Information   | 125.275         |
 | EPGD_IE_APP | Gdańsk Information   | 127.150         |
 | EPPO_I_APP  | Poznań Information   | 126.300         |
@@ -49,7 +49,7 @@ The alerting service consists of three phases:
 - alert phase (ALERFA),
 - distress phase (DETRESFA).
 
-Due to the specific nature of VATSIM (logouts, simulator crashes, errors, etc.), the simulation of the alerting service is not practical and is therefore not simulated in the VATSIM network.
+Due to the specific nature of VATSIM (logouts, simulator crashes, errors, etc.), the simulation of the alerting service is not practical and is therefore not simulated on the VATSIM network.
 
 **Radar service**
 
@@ -68,7 +68,7 @@ Radar service provided by the FIS officer is terminated when:
 
 **Radio Communication Mandatory Zone (RMZ)**
 
-In the vFIR Warszawa 12 Radio Communication Mandatory Zones (RMZ) have been
+In the vFIR Warszawa 13 Radio Communication Mandatory Zones (RMZ) have been
 established:
 - RMZ Bydgoszcz (EPBY),
 - RMZ Gdańsk (EPGD),
@@ -108,7 +108,7 @@ All RMZ:
 
 **Transponder Mandatory Zone [TMZ]**
 
-In vFIR Warszawa 4 Transponder Mandatory Zones have been established:
+In vFIR Warszawa 5 Transponder Mandatory Zones have been established:
 - TMZ Gdańsk (EPGD),
 - TMZ Poznań North (EPPO),
 - TMZ Poznań South (EPWR),
@@ -123,7 +123,7 @@ TMZs coincide with controlled airspace boundaries and therefore do not apply in 
 
 **Flight Plan Mandatory Areas (FPL)**
 
-In vFIR Warszawa 5 Flight Plan Mandatory Zones have been established:
+In vFIR Warszawa 6 Flight Plan Mandatory Zones have been established:
 - FPL Gdańsk (CTR/TMA Gdańsk),
 - FPL Kraków (CTR/TMA Kraków and CTR Katowice),
 - FPL Poznań (CTR Poznań and TMA Poznań North),
@@ -137,7 +137,7 @@ In vFIR Warszawa 5 Flight Plan Mandatory Zones have been established:
 
 ## Aerodrome Flight Information Service (AFIS)
 
-In vFIR Warszawa, the Aerodrome Flight Information Service (AFIS) is provided at Warszawa-Babice (EPBC) and Mielec (EPML) within the boundaries of their Aerodrome Traffic Zones(ATZ).
+In vFIR Warszawa, the Aerodrome Flight Information Service (AFIS) is provided at Warszawa-Babice (EPBC) and Mielec (EPML) within the boundaries of their Aerodrome Traffic Zones (ATZ).
 
 Within AFIS, both the Flight Information Service and the Alerting Service are provided. As a result, the AFIS officer (AFISO) cannot issue clearances or instructions. The primary tool of an AFISO is traffic information.
 
@@ -154,7 +154,7 @@ At Warszawa-Babice (EPBC), non-standard traffic patterns are in effect:
 - southern circuit at 1,200 ft AMSL.
 
 When runway 15 at EPWA is in use for arrivals:
--the southern circuit is unavailable,
+- the southern circuit is unavailable,
 - the northern circuit altitude is limited to 1,500 ft AMSL,
 - the maximum flight altitude in ATZ Babice A is restricted to 1,300 ft AMSL.
 
@@ -238,7 +238,7 @@ On the VATSIM network, the following positions have been designated for managing
 | EPZR - Żar                  | EPZR_R_TWR | Zar Radio          | 122.805         |
 | EPZW - Zawiszyn             | EPZW_R_TWR | Zawiszyn Radio     | 120.060         |
 
-Director of flights does not provide any air traffic services (ATS). However, the purpose of the director of flights is to ensure the safe flow of air traffic within the aerodrome's ATZ.
+The director of flights does not provide any air traffic services (ATS). However, the purpose of the director of flights is to ensure the safe flow of air traffic within the aerodrome's ATZ.
 
 ### ATZ activation
 

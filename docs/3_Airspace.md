@@ -57,7 +57,7 @@ Virtual ATC of FIR Warszawa is provided with a pool of transponder codes based o
 System automatically selects and sends a code to the controller requesting assignment of the code, based on the available information of flight route and aircraft equipment. It monitors code use to ensure safe and efficient operation, ensures a code conflict-free trajectory for the flight, allowing the code to be retained during the flight.
 
 ### VFR
-The default code for VFR flights is 7000. An aircraft flying with this code may be identified by radar by the controller in controlled airspace and provided with FIS/AFIS in Class G airspace using radar surveillance, but only if the controller has a reasonable certainty regarding SP
+The default code for VFR flights is 7000. An aircraft flying with this code may be identified by radar by the controller in controlled airspace and provided with FIS/AFIS in Class G airspace using radar surveillance, but only if the controller has a reasonable certainty regarding aircraft
 identification (no other traffic with the same transponder code within 20 NM). If there is no such certainty, the controller may assign a transponder code from the pool of FIS units 7401 - 7477, or use other methods of identification. The individually assigned unique transponder code should not be changed regardless of the aircraft's future route. 
 
 For flights with HEMS status controllers should assign code 0001, for LPR IFR training flights codes from the pool are used and for VFR training flights code 7000 or from the FIS pool.
@@ -65,11 +65,11 @@ For flights with HEMS status controllers should assign code 0001, for LPR IFR tr
 For flights operating within flexible airspace structures managed by the AMC (TRA, TSA; on VATSIM managed using the [vLARA](https://lara.lusep.fi/) tool) controllers should assign code 0002.
 
 ## Altimeter setting procedure
-The transition altitude (TA) throughout the Warszawa vFIR is 6500 ft AMSL. Aircraft operating at or below the transition altitude shall use the applicable QNH.
+The transition altitude (TA) throughout vFIR Warszawa is 6500 ft AMSL. Aircraft operating at or below the transition altitude shall use the applicable QNH.
 
 Altimeter setting values shall be expressed in hectopascals (hPa).
 ### Transition level
-If the QNH at one of the controlled airports in the vFIR Warszawa is below **995 hPa**, the transition level in the Warsaw FIR is set at **FL 90**.
+If the QNH at one of the controlled airports in the vFIR Warszawa is below **995 hPa**, the transition level in the vFIR Warszawa is set at **FL 90**.
 
 If the QNH at all controlled airports in the vFIR Warszawa is equal to or greater than **995 hPa**, the transition level in the vFIR Warszawa is set at **FL 80**.
 ### Terminal control areas (TMA)

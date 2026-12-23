@@ -14,7 +14,7 @@ The TMA Warszawa is Class C airspace, extending up to FL225 (with permanently de
 
 Additionally, it provides radar control:
 - down to 6000 ft in TMA Łódź (within CTA03),
-- down to FL095 in TMA Radom (within CTA08),
+- down to FL095 in TMA Radom (within CTA08).
 
 Within its VATSIM Area of Responsibility, procedural control is provided in TMA Łódź and TMA Radom, as well as Aerodrome Flight Information Service (AFIS) in ATZ Babice. MCTR/MTMA Mińsk Mazowiecki and MCTR/MTMA Łask are not simulated in the VATSIM network and remain Class G airspace, where only traffic information is provided, and no military air traffic control is performed.
 
@@ -39,11 +39,11 @@ Horizontal boundaries:
 
 ![AWA horizontal](/assets/TMA_Warszawa_APP.jpg)
 
-Scope of resposibility:
+Scope of responsibility:
 
 The AWA controller is responsible for the initial control of departures and their identification in accordance with surveillance identification procedures.
 
-TWR controller transfers control and communication AWA controller immediately after departure.
+The TWR controller transfers control and communication to the AWA controller immediately after departure.
 
 The AWA controller manages the initial climb of departing aircraft up to FL120. The transfer of control of a climbing aircraft to the mentioned levels includes release for further climb.
 
@@ -65,7 +65,7 @@ The ANWA controller is responsible for air traffic control of arrivals and depar
 
 The ASWA controller is responsible for air traffic control of arrivals and departures at Łódź [EPLL] and Radom [EPRA] airports.
 
-### FWA Sectors
+### FWA Sector
 
 Vertical boundaries: lower boundary of TMA - FL125
 
@@ -104,13 +104,13 @@ Clearance for further climb may be issued by the AWA controller if the aircraft 
 
 - arrivals RWY 29
 
-    ![4SEC 15](/assets/TMA_Warszawa_config29.jpg)
+    ![4SEC 29](/assets/TMA_Warszawa_config29.jpg)
 
 - arrivals RWY 33
 
-    ![4SEC 15](/assets/TMA_Warszawa_config33.jpg)
+    ![4SEC 33](/assets/TMA_Warszawa_config33.jpg)
 
-The ANWA and ASWA controller descends arriving aircraft to EPWA to FL130. The transfer of control of an aircraft from the ANWA/ASWA controller to the AWA controller includes release for further descent.
+The ANWA and ASWA controllers descend arriving aircraft to EPWA to FL130. The transfer of control of an aircraft from the ANWA/ASWA controller to the AWA controller includes release for further descent.
 
 AWA controller may shorten the arrival routes of aircraft using RNAV waypoints. The maximum shortcuts - waypoints to which controllers can allow direct flight without coordination with the next controller are:
 
@@ -121,15 +121,15 @@ AWA controller may shorten the arrival routes of aircraft using RNAV waypoints. 
 |29|ENZAM, FOLFA|HALFI|NAHPA, DINVA|
 |33|ENZAM, FOLFA|MENCI|SOFUZ, VEKPE|
 
-AWA controller is required to manage traffic in such a way that the FWA controller has no more than 8 aircraft arriving at EPWA in his sector at any given time. As a standard procedure, AWA controller descends arriving aircraft to EPWA to **6000 ft**. The initiation of the HAND OFF function and the transfer of communication for aircraft directly entering the FWA sector between the AWA and FWA controllers should occur no earlier than 10 NM before the FWA sector boundary, or no later than at its boundary. In practice, when traffic follows STAR, the transfer to the FWA controller should occur before the aircraft reaches the “downwind” position. Upon a justified request from the DIR controller, the AWA/ANWA/ASWA controller will place aircraft in holding patterns located within the TMA Warszawa.
+AWA controller is required to manage traffic in such a way that the FWA controller has no more than 8 aircraft arriving at EPWA in their sector at any given time. As a standard procedure, AWA controller descends arriving aircraft to EPWA to **6000 ft**. The initiation of the HAND OFF function and the transfer of communication for aircraft directly entering the FWA sector between the AWA and FWA controllers should occur no earlier than 10 NM before the FWA sector boundary, or no later than at its boundary. In practice, when traffic follows STAR, the transfer to the FWA controller should occur before the aircraft reaches the “downwind” position. Upon a justified request from the DIR controller, the AWA/ANWA/ASWA controller will place aircraft in holding patterns located within the TMA Warszawa.
 
-Aircraft arriving at EPWA should be transfered to the FWA controller at a speed of **220 IAS**. This value may be adjusted upon a valid and clear instruction from the FWA controller.
+Aircraft arriving at EPWA should be transferred to the FWA controller at a speed of **220 IAS**. This value may be adjusted upon a valid and clear instruction from the FWA controller.
 
 The FWA sector controller, where possible, should apply the following speed control technique:
 - no less than 200 kt/MCS (“Minimum Clean Speed”) up to 15 NM from the runway threshold in use;
 - no less than 150 kt up to 4 NM from the runway threshold in use.
 
-Conditions for the transfer of control between AWA and FWA controllers are established through current coordination
+Conditions for the transfer of control between AWA and FWA controllers are established through current coordination.
 
 #### three-sector: AWA, ANWA, FWA:
 
@@ -179,9 +179,9 @@ All responsibilities are taken over by the AWA position.
 |ANWA + AWA|24|
 |AWA|16|
 
-All operation limits are for EPWA and EPMO arrivals (summed up)
+All operation limits are for EPWA and EPMO arrivals (summed up).
 
-When EPWA SINGLE RWY is in use, below sectors capacity are estabilished for all configurations according to runway in use:
+When EPWA SINGLE RWY is in use, the sector capacities below are established for all configurations according to runway in use:
 - RWY 11 - 23 op/h
 - RWY 15 - 21 op/h
 - RWY 29 - 22 op/h
@@ -230,7 +230,7 @@ The APP/DIR controller is responsible for maintaining speed and separation betwe
 
 The appropriate controllers responsible for arrivals to EPWA remain in constant coordination with TWR Okęcie controller.
 
-TWR Okęcie controller designate active runways for the respective airports based on the runway selection methods outlined in the [Aerodrome Traffic Control Chapter of this instruction](./aerodrome).
+TWR Okęcie controller designates active runways for the respective airports based on the runway selection methods outlined in the [Aerodrome Traffic Control Chapter of this instruction](./aerodrome).
 
 It is stipulated that a change of active runways should occur no earlier than 30 minutes after notifying the APP controller of the need for a change. The APP controller will then begin adjusting the arrival sequence for the new runway.
 
@@ -246,7 +246,7 @@ APP Warszawa provides TWR Modlin with information about the current sector confi
 - single-sector configuration - to the AWA sector, frequency 128.805 MHz,
 - other configurations - to the ANWA sector, frequency 125.055 MHz.
 
-TWR Modlin controller designate active runways for the respective airports based on the runway selection methods outlined in the [Aerodrome Traffic Control Chapter of this instruction](./aerodrome).
+TWR Modlin controller designates active runways for the respective airports based on the runway selection methods outlined in the [Aerodrome Traffic Control Chapter of this instruction](./aerodrome).
 
 It is stipulated that a change of active runways should occur no earlier than 30 minutes after notifying the APP controller of the need for a change. The APP controller will then begin adjusting the arrival sequence for the new runway.
 

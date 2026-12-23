@@ -22,11 +22,11 @@ In the absence of military ATC services, MCTR and MTMA are downgraded to uncontr
 
 **Departure and arrival at a military airport**
 
-Aircraft conducting GAT flights should use the appropriate entry/exit fixes published in the SID/STAR procedures. If these are unavailable, any fix within a 50 NM radius from the ARP may be used. The selected exit fix should allow a seamless transition into the flight route without additional maneuvers.
+When issuing clearances, controllers should verify that GAT flights have filed the appropriate entry/exit fixes published in the SID/STAR procedures. If these are unavailable, any fix within a 50 NM radius from the ARP may be accepted. The exit fix should allow a seamless transition into the flight route without additional maneuvers.
 
-When using FRA, the entry/exit point should be any FRA INTERMEDIATE point within a 50 NM radius from the ARP.
+For flights using FRA, the controller may accept as the entry/exit point any FRA INTERMEDIATE point within a 50 NM radius from the ARP.
 
-Aircraft conducting OAT flights should use OAT coordination points specific to the respective military airport as entry/exit points. The list of OAT coordination points is available in AIP MIL ENR 2.3.0.
+For OAT flights, the entry/exit points should be the OAT coordination points specific to the respective military airport. The list of OAT coordination points is available in AIP MIL ENR 2.3.0.
 
 ## Minima for VFR flight within Military Controlled Airspace
 
@@ -43,9 +43,9 @@ The minimum meteorological conditions for conducting VFR flights in MTMA are:
 |below FL100 <br/> above 3000 ft|5 km|300 m/1000 ft|1500 m|not required|
 |below 3000 ft|5 km|N/A|N/A|required|
 
-- during night
+- during night:
 
-|Flight level|Visibility|Horizontal distance from clouds|Vertical distance from clouds|Clouds ceiling|
+|Flight level|Visibility|Horizontal distance from clouds|Vertical distance from clouds|Cloud ceiling|
 |-|-|-|-|-|
 |above FL100|8 km|300 m/1000 ft|1500 m|1500 ft|
 |below FL100 <br/> above 3000 ft|5 km|300 m/1000 ft|1500 m|1500 ft|
@@ -55,7 +55,7 @@ The minimum meteorological conditions for conducting VFR flights in MTMA are:
 
 The minimum meteorological conditions for conducting VFR flights in MCTR are:
 
-|Time of day|Aircraft type|Aircraft ownership|Visibility|Clouds ceiling|
+|Time of day|Aircraft type|Aircraft ownership|Visibility|Cloud ceiling|
 |-|-|-|-|-|
 |day|airplane|civil|1500 m|180 m/600 ft|
 |day|airplane|military|2000 m|150 m/500 ft|
@@ -106,7 +106,7 @@ If the overhead pattern cannot be executed or for separation from other air traf
 
 |Full name|ARP|Localization|Elevation|
 |-|-|-|-|
-|Deblin Military Airport|51°33'04''N 021°53'31''E|1.2 NM from Deblin city|394 ft|
+|Dęblin Military Airport|51°33'04''N 021°53'31''E|1.2 NM from Dęblin city|394 ft|
 
 **Aerodrome control service positions**
 
@@ -182,15 +182,15 @@ As a standard, all maneuvers in the CLOSED PATTERN should be performed northward
 
 Taxi instructions for landing aircraft are issued not to a specific stand but to the apron.
 
-Departures and arrivals of helicopters can be performed on helipad between taxiways A and F.
+Departures and arrivals of helicopters can be performed on the helipad between taxiways A and F.
 
 **VFR traffic**
 
 VFR flights transiting through MCTR Krzesiny or performing aerodrome traffic circuits should maintain a constant cruising altitude of 1500 ft.
 
-Aircraft departing from Żerniki airstrip, which is located within MCTR, are required to file a flight plan and obtain clearance from the TWR Krzesiny controller before departure.
+The TWR Krzesiny controller issues clearances to aircraft departing from Żerniki airstrip, which is located within MCTR. The clearance must be issued before departure and requires a filed flight plan.
 
-Unless otherwise specified in the clearance, the aircraft shall proceed to point ROMEO after takeoff from Żerniki.
+Unless the clearance specifies otherwise, the controller should expect the aircraft to proceed to point ROMEO after takeoff from Żerniki.
 
 MCTR Krzesiny is **Class D** airspace.
 

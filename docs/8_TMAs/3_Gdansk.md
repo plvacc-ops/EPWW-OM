@@ -35,7 +35,7 @@ The TMA Gdańsk airspace can be divided into a maximum of two sectors:
 
 **Gdańsk Approach Sector Low [EPGD_L_APP; callsign: "Gdańsk Approach"]**, designated as LGD, covers the airspace within LTMA Gdańsk up to FL135 and is responsible for ensuring initial separation for departing traffic and for final approach sequencing within the vicinity of EPGD.
 
-Regardless of the runway in use, the APP Gdańsk controller descends arriving aircraft to **FL130**. Aircraft approaching EPGD should be handed over to the LGD sector controller at an indicated airspeed (IAS) of **250 knot**s. This value may be adjusted based on a justified and explicit instruction from the relevant sector controller.
+Regardless of the runway in use, the APP Gdańsk controller descends arriving aircraft to **FL130**. Aircraft approaching EPGD should be handed over to the LGD sector controller at an indicated airspeed (IAS) of **250 knots**. This value may be adjusted based on a justified and explicit instruction from the relevant sector controller.
 
 The furthest points to which the APP Gdańsk controller can allow direct flight without coordination with the LGD controller in the case of arrivals are:
 
@@ -79,7 +79,7 @@ An aircraft may be vectored only within controlled airspace and above the MRVA i
 
 The APP Gdańsk controller remains in constant coordination with TWR Gdańsk controller.
 
-TWR controller designate active runways for the respective airports based on the runway selection methods outlined in the [Aerodrome Traffic Control Chapter of this instruction](./aerodrome).
+TWR controller designates active runways for the respective airports based on the runway selection methods outlined in the [Aerodrome Traffic Control Chapter of this instruction](./aerodrome).
 
 It is stipulated that a change of active runways should occur no earlier than 30 minutes after notifying the APP controller of the need for a change. The APP controller will then begin adjusting the arrival sequence for the new runway.
 

@@ -13,7 +13,7 @@ The document was created solely for the needs of VATSIM network and cannot be us
 ## Document's Contents
 
 You should learn from and understand this document as follows:
-- **general information** relating to specific types of control (Aerodrome Control Service, Approach Control Service, Area Control Service and related procedural and surveillancebased control procedures),
+- **general information** relating to specific types of control (Aerodrome Control Service, Approach Control Service, Area Control Service and related procedural and surveillance-based control procedures),
 - **detailed information** relating to individual Aerodromes and TMAs. The included information is structured as follows:
     - **information about airports**,
     - **information about the TMA airspace**,
@@ -32,7 +32,7 @@ This document was created on the basis of the following legal bases, used and fo
 
 ## Content Liability
 
-This document is edited and updated by the Polish VACC Board. The main responsible for the document is the Member of the PL-VACC Board responsible for operational changes in vFIR Warszawa or — in the absence thereof — the Director of Polish VACC.
+This document is edited and updated by the Polish VACC Board. The person mainly responsible for the document is the Member of the PL-VACC Board responsible for operational changes in vFIR Warszawa or — in the absence thereof — the Director of Polish VACC.
 
 :::tip
 
@@ -44,4 +44,4 @@ Check Polish VACC Board structure
 
 ## ATC Responsibilities
 
-Pursuant to the provisions of Art. 12 of Polish VACC Policy, especially point 2a of this article, person providing control at vFIR Warszawa is obliged to follow the procedures set by the relevant members of the Polish vACC Board, therefore knowledge of this document and its application in practice within the scope of their position is mandatory.
+Pursuant to the provisions of Art. 12 of Polish VACC Policy, especially point 2a of this article, any person providing control within vFIR Warszawa is obliged to follow the procedures set by the relevant members of the Polish VACC Board, therefore knowledge of this document and its application in practice within the scope of their position is mandatory.
