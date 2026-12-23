@@ -196,7 +196,11 @@ Information about an already issued instruction (the receiving controller only a
 
 ### Missed approach (TWR – APP)
 
-Unless otherwise coordinated, the aircraft follows the published missed approach procedure. The TWR informs APP immediately:
+Unless otherwise coordinated, the aircraft follows the published missed approach procedure. The TWR informs APP immediately, either with the *Missed Approach* function of GRPlugin or by voice.
+
+If the TWR activates the *Missed Approach* function (`MissedApp` in the [Callsign menu](./controller_pack#p21-twr-tag-grp)) and the aircraft follows the published missed approach procedure after an unsuccessful approach, there is no need to call APP to report the go-around. In all other cases (e.g. non-standard instructions or an approach without a published missed approach procedure), the go-around shall be coordinated by voice.
+
+Voice report:
 
 > **TWR:** "Approach, Tower. LOT3901 going around, runway 33, standard missed approach."<br/>
 > **APP:** "LOT3901, thank you."
@@ -206,7 +210,7 @@ If APP issues non-standard instructions:
 > **APP:** "LOT3901, after the go-around climb 4000 feet, turn left heading 240, transfer to me as soon as possible."<br/>
 > **TWR:** "4000 feet, heading 240, LOT3901."
 
-After the missed approach, the TWR shall obtain a release for the next departure.
+After the missed approach, the TWR shall obtain a release for the next departure, regardless of how the go-around was reported.
 
 ### Point-out and traffic information
 
@@ -307,7 +311,7 @@ Radio failure:
 | Release                               | "Request release for (scope) for (callsign)."         | "(callsign) released for (scope)."  |
 | Departure release                     | "Request release (callsign), runway (rwy), (SID)."    | "(callsign) released."              |
 | Non-standard transfer                 | "Request (callsign) on heading/speed/level (...)."    | "(callsign) heading/speed/level (...), approved." |
-| Missed approach                       | "(callsign) going around, runway (rwy), (instructions)." | "(callsign), thank you."         |
+| Missed approach                       | "(callsign) going around, runway (rwy), (instructions)." | "(callsign), thank you." Call not required if the GRPlugin *Missed Approach* function is used and the published procedure is followed. |
 | Point-out                             | "Point-out (callsign), (position), (level), (intentions)." | "(callsign) identified."       |
 | Estimate                              | "Estimate (callsign), squawk, type, route, (point) at time (time), (level)." | Readback of point, time and level. |
 | Revision                              | "Revision (callsign), (new data)."                    | Readback of new data.               |
